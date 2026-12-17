@@ -6,6 +6,12 @@
   color-scheme: light;
 }
 
+/* Edge draws its own reveal eye on password fields; the app has its own toggle. */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
 html {
   scroll-behavior: smooth;
 }

@@ -94,3 +94,24 @@ def test_other_users_cannot_use_a_result(client, result_id):
     tok = client.post("/api/v1/auth/login", json={"email": "other@example.com", "password": "other1234"}).json()["access_token"]
     r = client.post("/api/v1/resume/improve", json={"result_id": result_id}, headers={"Authorization": f"Bearer {tok}"})
     assert r.status_code == 404
+
+
+def test_ai_cannot_add_bullets(monkeypatch):
+    parsed = run_parser_agent(str(SAMPLES / "sample-resume.pdf"), use_llm=False)
+    first = writer._entries(parsed)[0]
+    extra = first["bullets"] + ["Designed a user-friendly interface for everyone"]
+    monkeypatch.setattr(writer, "llm_chat", lambda *a, **k: '{"summary": "S", "entries": [{"id": "%s", "bullets": %s}]}'
+                        % (first["id"], __import__("json").dumps(extra)))
+    item = writer.improve_resume(parsed)["items"][0]
+    assert len(item["after"]) == len(item["before"])
+    assert "Designed a user-friendly interface for everyone" not in item["after"]
+
+
+def test_summary_buzzwords_removed():
+    s = writer.strip_buzzwords("Results-driven software developer with a passionate interest in APIs")
+    assert s == "Software developer with an interest in APIs"
+    assert writer.strip_buzzwords("A highly skilled engineer") == "An engineer"
+
+
+def test_buzzword_strip_leaves_other_articles():
+    assert writer.strip_buzzwords("Studied at a university") == "Studied at a university"

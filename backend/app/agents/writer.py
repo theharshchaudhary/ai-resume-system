@@ -150,6 +150,20 @@ def _facts(parsed: dict) -> str:
     return json.dumps(keep, ensure_ascii=False)[:8000]
 
 
+BUZZ = (r"(?:results[- ]driven|results[- ]oriented|highly[- ]skilled|highly[- ]motivated|self[- ]motivated|"
+        r"detail[- ]oriented|passionate|dynamic|hard[- ]?working|motivated)")
+
+
+def strip_buzzwords(text: str) -> str:
+    """Small models ignore "no buzzwords"; drop the empty adjectives they still write."""
+    def with_article(m):  # "a highly skilled engineer" -> "an engineer"
+        word = "an" if m.group(2)[0].lower() in "aeiou" else "a"
+        return (word.capitalize() if m.group(1)[0].isupper() else word) + " " + m.group(2)
+    out = re.sub(r"\b(an?)\s+" + BUZZ + r"\s+(\w)", with_article, text, flags=re.I)
+    out = re.sub(r"\b" + BUZZ + r"\s+", "", out, flags=re.I)
+    return out[:1].upper() + out[1:]
+
+
 def _ai_improve(entries: list[dict], parsed: dict, jd: str) -> dict | None:
     payload = [{"id": e["id"], "title": e["title"], "bullets": e["bullets"]} for e in entries]
     prompt = f"""You are an expert resume editor. Rewrite each entry's bullets so they are stronger.
@@ -157,7 +171,8 @@ def _ai_improve(entries: list[dict], parsed: dict, jd: str) -> dict | None:
 Rules:
 - Keep every fact, number, tool and name. NEVER invent numbers, tools, results or experience.
 - A number must keep its meaning: "a library of 4,000 books" must NOT become "processed 4,000 issues".
-- Start each bullet with a strong past-tense action verb (Built, Cut, Led, Designed...).
+- Start each bullet with a strong past-tense action verb (Built, Cut, Led, Designed...). If a bullet starts
+  with a noun, add the verb: "Stock tracking for a small shop" -> "Built stock tracking for a small shop".
 - One idea per bullet, at most 30 words, no full stop at the end, no first person.
 - Return the same number of bullets or fewer for each id.
 - Also write "summary": 2-3 sentences for the top of the resume. Name the candidate's real title or degree
@@ -182,7 +197,7 @@ Reply with JSON only, exactly this shape:
     if not isinstance(data, dict):
         log_agent("Writer", "AI rewrite unavailable, using rules")
         return None
-    result = {"summary": str(data.get("summary") or "").strip()[:800], "entries": {}}
+    result = {"summary": strip_buzzwords(str(data.get("summary") or "").strip())[:800], "entries": {}}
     for item in data.get("entries") or []:
         if not isinstance(item, dict):
             continue
@@ -200,7 +215,9 @@ def improve_resume(parsed: dict, jd: str = "") -> dict:
 
     items = []
     for e in entries:
-        after = (ai or {}).get("entries", {}).get(e["id"]) or [polish_bullet(b) for b in e["bullets"]]
+        ai_after = (ai or {}).get("entries", {}).get(e["id"])
+        # never more bullets than the CV had: extra ones are things the AI made up
+        after = [polish_bullet(b) for b in ai_after[:len(e["bullets"]) or None]] if ai_after else [polish_bullet(b) for b in e["bullets"]]
         items.append({
             "id": e["id"],
             "section": e["section"],
