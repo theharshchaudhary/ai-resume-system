@@ -8,8 +8,8 @@ API_V1_PREFIX = "/api/v1"
 
 MAX_FILE_SIZE_MB = 5
 MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024
-ALLOWED_EXTENSIONS = [".pdf"]
-ALLOWED_MIME_TYPES = ["application/pdf"]
+ALLOWED_EXTENSIONS = [".pdf", ".docx"]  # checked in app/utils/files.py
+ALLOWED_MIME_TYPES = ["application/pdf", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"]
 UPLOAD_DIR = "uploads"
 PROFILE_PICTURE_DIR = "uploads/profiles"
 

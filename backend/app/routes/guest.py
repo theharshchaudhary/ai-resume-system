@@ -9,10 +9,6 @@ router = APIRouter(prefix="/guest", tags=["Guest"])
 @limiter.limit(RATE_LIMIT_GUEST)
 async def guest_analyze(request: Request, file: UploadFile = File(...)):
     """No history is saved. Critique, recommendations, and chat require signing up."""
-    if not file.filename.endswith(".pdf"):
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Only PDF files are allowed"
-        )
+    # File type (PDF or .docx, by its real bytes) is checked in process_guest_resume.
     result = await process_guest_resume(file)
     return result

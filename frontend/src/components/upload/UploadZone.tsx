@@ -10,17 +10,24 @@ interface UploadZoneProps {
   subtitle?: string;
 }
 
-const ACCEPTED = '.pdf,application/pdf';
+const ACCEPTED = '.pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
-export function UploadZone({ onUpload, loading = false, maxSizeMB = 5, title = 'Drop your resume here', subtitle = 'PDF files only, up to 5MB' }: UploadZoneProps) {
+export function isResumeFile(name: string) {
+  return /\.(pdf|docx)$/i.test(name);
+}
+
+export function UploadZone({ onUpload, loading = false, maxSizeMB = 5, title = 'Drop your resume here', subtitle = 'PDF or Word (.docx), up to 5MB. Scanned PDFs work too.' }: UploadZoneProps) {
   const [file, setFile] = useState<File | null>(null);
   const [dragging, setDragging] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const validate = (f: File): string | null => {
-    if (f.type !== 'application/pdf' && !f.name.toLowerCase().endsWith('.pdf')) {
-      return 'Only PDF files are accepted.';
+    if (/\.doc$/i.test(f.name)) {
+      return 'Old .doc files aren\u2019t supported. In Word use File > Save As > .docx (or PDF).';
+    }
+    if (!isResumeFile(f.name)) {
+      return 'Upload a PDF or a Word (.docx) file.';
     }
     if (f.size > maxSizeMB * 1024 * 1024) {
       return `File is too large. Maximum size is ${maxSizeMB}MB.`;
@@ -99,7 +106,7 @@ export function UploadZone({ onUpload, loading = false, maxSizeMB = 5, title = '
           ref={inputRef}
           type="file"
           accept={ACCEPTED}
-          aria-label="Choose a resume PDF file"
+          aria-label="Choose a resume file (PDF or Word)"
           tabIndex={-1}
           className="hidden"
           onChange={(e) => pick(e.target.files?.[0] ?? null)}

@@ -5,27 +5,19 @@ import asyncio
 from sqlalchemy.orm import Session
 from fastapi import HTTPException, status, UploadFile
 from app.models.resume import Resume, AnalysisResult
-from app.agents.parser import run_parser_agent, extract_text_from_pdf
+from app.agents.parser import run_parser_agent
 from app.agents.profiler import run_profiler_agent
 from app.agents.critique import run_critique_agent
 from app.agents.recommendation import run_recommendation_agent
 from app.crew import run_full_pipeline_async
 from app.constants import MAX_FILE_SIZE_BYTES, ALLOWED_MIME_TYPES, UPLOAD_DIR, AGENT_TIMEOUT_SECONDS
-from app.utils.files import sanitize_filename, sniff_mime
+from app.utils.files import sanitize_filename, resume_extension
 from app.services.audit_service import record_event
 
 UPLOAD_DIR = "uploads"
 MAX_FILE_SIZE_MB = 5
 
 async def save_resume_file(file: UploadFile, user_id: int) -> str:
-    # Validate extension
-    if not file.filename.lower().endswith(".pdf"):
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Only PDF files are allowed"
-        )
-
-    # Read contents
     contents = await file.read()
 
     # Validate file size
@@ -35,13 +27,11 @@ async def save_resume_file(file: UploadFile, user_id: int) -> str:
             detail=f"File size exceeds {MAX_FILE_SIZE_BYTES // (1024*1024)}MB limit"
         )
 
-    # Validate MIME type
-    mime_type = sniff_mime(contents)
-    if mime_type not in ALLOWED_MIME_TYPES:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail=f"Invalid file type: {mime_type}. Only PDF files allowed."
-        )
+    # PDF or .docx, checked by the real bytes (not the spoofable name/header)
+    try:
+        resume_extension(file.filename, contents)
+    except ValueError as e:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
 
     # Save file
     os.makedirs(UPLOAD_DIR, exist_ok=True)
@@ -287,8 +277,11 @@ async def process_guest_resume(file: UploadFile) -> dict:
     import tempfile
     import os
 
-    # Save to temp file
     contents = await file.read()
+    try:
+        ext = resume_extension(file.filename, contents)
+    except ValueError as e:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
 
     # Check size
     size_mb = len(contents) / (1024 * 1024)
@@ -299,7 +292,7 @@ async def process_guest_resume(file: UploadFile) -> dict:
         )
 
     # Write to temp file
-    with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+    with tempfile.NamedTemporaryFile(delete=False, suffix=ext) as tmp:
         tmp.write(contents)
         tmp_path = tmp.name
 

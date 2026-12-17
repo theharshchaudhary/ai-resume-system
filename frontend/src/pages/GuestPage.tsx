@@ -69,12 +69,12 @@ export function GuestPage() {
           </button>
           <h1 className="text-2xl md:text-3xl font-bold text-slate-900">Guest Resume Analysis</h1>
           <p className="text-slate-500 mt-2 text-sm max-w-md mx-auto">
-            Try ResumeAI without creating an account. Upload a PDF resume and get instant AI analysis.
+            Try ResumeAI without creating an account. Upload a resume (PDF or Word) and get instant AI analysis.
           </p>
         </div>
 
         <Card className="p-6 md:p-8">
-          <UploadZone onUpload={handleUpload} loading={loading} title="Drop your resume here" subtitle="PDF only, up to 5MB" />
+          <UploadZone onUpload={handleUpload} loading={loading} title="Drop your resume here" subtitle="PDF or Word (.docx), up to 5MB" />
         </Card>
 
         {error && !loading && (

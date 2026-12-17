@@ -20,9 +20,10 @@ python-jose==3.5.0
 passlib==1.7.4
 bcrypt==4.0.1
 
-# Reading resumes (file types are checked by their first bytes, see app/utils/files.py)
+# Reading resumes: PDF, scanned PDF (OCR) and Word .docx (see app/utils/resume_text.py)
 pdfplumber==0.11.9
 python-docx==1.2.0
+rapidocr==3.10.1            # OCR for scanned PDFs; its models ship inside the package
 
 # Matching and the AI agents
 scikit-learn==1.9.0

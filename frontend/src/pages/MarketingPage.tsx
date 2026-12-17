@@ -212,7 +212,7 @@ export function MarketingPage() {
         <div className="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-24">
           <Reveal className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl font-bold text-slate-900">How it works</h2>
-            <p className="mt-3 text-slate-500">From PDF to interview-ready in four steps.</p>
+            <p className="mt-3 text-slate-500">From PDF or Word file to interview-ready in four steps.</p>
           </Reveal>
           <Reveal>
             <HowItWorksFlow />

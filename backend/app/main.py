@@ -48,6 +48,15 @@ app.add_middleware(
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, rate_limit_exceeded_handler)
 
+from app.utils.resume_text import UnreadableResume
+
+
+@app.exception_handler(UnreadableResume)
+async def unreadable_resume_handler(request: Request, exc: UnreadableResume):
+    # A file we can't get text out of (blank scan, broken .docx): say so plainly.
+    return JSONResponse(status_code=422, content={"detail": str(exc)})
+
+
 # Global error handler
 @app.exception_handler(Exception)
 async def global_exception_handler(request: Request, exc: Exception):

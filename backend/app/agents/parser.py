@@ -1,4 +1,4 @@
-import pdfplumber
+from app.utils.resume_text import extract_text
 import json
 import re
 import time
@@ -135,27 +135,8 @@ def call_llm_with_retry(messages: list) -> str:
 # ─── PDF Extraction ───────────────────────────────────────────────────────────
 
 def extract_text_from_pdf(file_path: str) -> str:
-    text = ""
-    hyperlinks = []
-
-    with pdfplumber.open(file_path) as pdf:
-        for page in pdf.pages:
-            page_text = page.extract_text()
-            if page_text:
-                text += page_text + "\n"
-
-            if page.annots:
-                for annot in page.annots:
-                    uri = annot.get("uri") or annot.get("URI")
-                    if uri and isinstance(uri, str):
-                        hyperlinks.append(uri)
-
-    if hyperlinks:
-        text += "\nLINKS FOUND IN DOCUMENT:\n"
-        for link in hyperlinks:
-            text += f"{link}\n"
-
-    return text
+    """Kept for older scripts: any resume file (PDF, scanned PDF, .docx)."""
+    return extract_text(file_path)
 
 # ─── Section Detection ────────────────────────────────────────────────────────
 
@@ -703,9 +684,12 @@ def extract_experience_rules(experience_text: str) -> list:
         # internal commas like "(Infra, Iron, Khadya)") both reject outright,
         # silently losing the whole entry — including its bullet text —
         # rather than just failing to find a date.
-        if "—" in line or " - " in line:
-            sep = "—" if "—" in line else " - "
-            em_parts = [p.strip() for p in line.split(sep, 1)]
+        # The hyphen inside a date range ("Jun 2024 - Sep 2024") is not a
+        # Company/Title separator, so look for one outside the date only.
+        line_wo_date = line.replace(duration, " ") if duration else line
+        if "—" in line_wo_date or " - " in line_wo_date:
+            sep = "—" if "—" in line_wo_date else " - "
+            em_parts = [p.strip() for p in line_wo_date.split(sep, 1)]
             if len(em_parts) == 2:
                 def _clean_side(side: str) -> str:
                     side = re.sub(r'\(.*?\)', '', side).strip()
@@ -1066,7 +1050,7 @@ def apply_descriptions(projects: list, experiences: list, descriptions: dict) ->
 def run_parser_agent(file_path: str) -> dict:
     log_agent("Parser", f"Processing: {file_path}")
 
-    text = extract_text_from_pdf(file_path)
+    text = extract_text(file_path)
     log_agent("Parser", f"Extracted {len(text)} characters")
 
     sections = extract_sections_text(text)

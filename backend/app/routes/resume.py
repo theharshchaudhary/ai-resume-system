@@ -13,7 +13,7 @@ from app.services.resume_service import (
     run_with_timeout
 )
 from app.crew import run_full_pipeline_async
-from app.agents.parser import extract_text_from_pdf
+from app.utils.resume_text import extract_text
 from app.middleware.rate_limit import limiter
 from app.constants import (
     RATE_LIMIT_UPLOAD, RATE_LIMIT_AGENT, RATE_LIMIT_AUTH,
@@ -180,7 +180,7 @@ async def crew_analyze(
     # on an `async def` route blocks the event loop for every other request
     # in flight, unlike the upload paths which already offload via this
     # helper.
-    resume_text = await run_with_timeout(extract_text_from_pdf, resume.file_path)
+    resume_text = await run_with_timeout(extract_text, resume.file_path)
 
     trait_scores = {
         "leadership": result.leadership_score,
