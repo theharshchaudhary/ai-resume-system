@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, UploadFile, File, Request, HTTPException, status, Query
 from sqlalchemy.orm import Session, joinedload
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from app.database import get_db
 from app.utils.auth import verify_token
 from app.services.resume_service import (
@@ -201,3 +201,103 @@ async def crew_analyze(
         "message": "CrewAI pipeline completed",
         "result": crew_result
     }
+
+# ─── Writing help: improve bullets, cover letter, Word downloads ────────────
+
+DOCX_MEDIA = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+
+def _owned_parsed(result_id: int, current_user: dict, db: Session) -> dict:
+    from app.services.resume_service import get_owned_result, get_resume_by_id, get_parsed_data
+    result = get_owned_result(result_id, int(current_user["sub"]), db)
+    return get_parsed_data(get_resume_by_id(result.resume_id, db))
+
+
+def _docx_response(data: bytes, parsed: dict, suffix: str):
+    import re as _re
+    from fastapi.responses import Response
+    name = (parsed.get("personal_info") or {}).get("name") or "resume"
+    slug = _re.sub(r"[^A-Za-z0-9]+", "-", name).strip("-").lower() or "resume"
+    return Response(data, media_type=DOCX_MEDIA,
+                    headers={"Content-Disposition": f'attachment; filename="{slug}-{suffix}.docx"'})
+
+
+class ImproveRequest(BaseModel):
+    result_id: int
+    job_description: str = Field(default="", max_length=20000)
+
+
+@router.post("/improve", summary="Rewrite resume bullets and summary (AI, with a rule-based fallback)")
+@limiter.limit(RATE_LIMIT_AGENT)
+def improve_resume(
+    request: Request,
+    body: ImproveRequest,
+    db: Session = Depends(get_db),
+    current_user: dict = Depends(get_current_user)
+):
+    from app.agents.writer import improve_resume as run_improve
+    return run_improve(_owned_parsed(body.result_id, current_user, db), body.job_description)
+
+
+class EditedEntry(BaseModel):
+    id: str = Field(max_length=20)
+    text: str = Field(max_length=5000)
+
+
+class ResumeDocxRequest(BaseModel):
+    result_id: int
+    summary: str = Field(default="", max_length=2000)
+    entries: list[EditedEntry] = Field(default_factory=list, max_length=60)
+
+
+@router.post("/improve/docx", summary="Download the improved resume as a Word file")
+@limiter.limit(RATE_LIMIT_AUTH)
+def improved_resume_docx(
+    request: Request,
+    body: ResumeDocxRequest,
+    db: Session = Depends(get_db),
+    current_user: dict = Depends(get_current_user)
+):
+    from app.agents.writer import resume_docx
+    parsed = _owned_parsed(body.result_id, current_user, db)
+    data = resume_docx(parsed, body.summary, {e.id: e.text for e in body.entries})
+    return _docx_response(data, parsed, "resume")
+
+
+class CoverLetterRequest(BaseModel):
+    result_id: int
+    job_description: str = Field(default="", max_length=20000)
+    company: str = Field(default="", max_length=120)
+    role: str = Field(default="", max_length=120)
+    tone: str = Field(default="professional", max_length=20)
+
+
+@router.post("/cover-letter", summary="Write a cover letter (AI, with a template fallback)")
+@limiter.limit(RATE_LIMIT_AGENT)
+def write_cover_letter(
+    request: Request,
+    body: CoverLetterRequest,
+    db: Session = Depends(get_db),
+    current_user: dict = Depends(get_current_user)
+):
+    from app.agents.writer import cover_letter
+    parsed = _owned_parsed(body.result_id, current_user, db)
+    return cover_letter(parsed, body.job_description, body.company, body.role, body.tone)
+
+
+class LetterDocxRequest(BaseModel):
+    result_id: int
+    text: str = Field(min_length=1, max_length=8000)
+
+
+@router.post("/cover-letter/docx", summary="Download a cover letter as a Word file")
+@limiter.limit(RATE_LIMIT_AUTH)
+def cover_letter_docx(
+    request: Request,
+    body: LetterDocxRequest,
+    db: Session = Depends(get_db),
+    current_user: dict = Depends(get_current_user)
+):
+    from app.agents.writer import letter_docx
+    parsed = _owned_parsed(body.result_id, current_user, db)
+    return _docx_response(letter_docx(body.text), parsed, "cover-letter")

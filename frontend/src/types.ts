@@ -218,3 +218,20 @@ export interface RankResult {
   candidates: RankedCandidate[];
   failed: { file: string; error: string }[];
 }
+
+/** Fix-my-resume: one experience or project entry, before and after. */
+export interface ImproveItem {
+  id: string;
+  section: 'experience' | 'project';
+  title: string;
+  before: string[];
+  after: string[];
+  tips: string[];
+}
+
+export interface ImproveResult {
+  ai: boolean;
+  summary: string;
+  items: ImproveItem[];
+  missing: string[];
+}

@@ -76,10 +76,12 @@ interface RequestOptions {
   isFormData?: boolean;
   skipAuth?: boolean;
   signal?: AbortSignal;
+  /** Return the body as a Blob (file downloads). */
+  asBlob?: boolean;
 }
 
 async function request<T>(path: string, opts: RequestOptions = {}): Promise<T> {
-  const { method = 'GET', body = null, headers = {}, isFormData = false, skipAuth = false, signal } = opts;
+  const { method = 'GET', body = null, headers = {}, isFormData = false, skipAuth = false, signal, asBlob = false } = opts;
   const finalHeaders: Record<string, string> = { ...headers };
   if (!isFormData && body && !(body instanceof FormData)) {
     finalHeaders['Content-Type'] = 'application/json';
@@ -129,6 +131,7 @@ async function request<T>(path: string, opts: RequestOptions = {}): Promise<T> {
 
   // Handle 204 No Content
   if (res.status === 204) return {} as T;
+  if (asBlob) return (await res.blob()) as unknown as T;
   const contentType = res.headers.get('content-type') || '';
   if (contentType.includes('application/json')) {
     return (await res.json()) as T;
@@ -344,6 +347,34 @@ export const api = {
     return request<import('../types').Recommend>('/resume/recommend', {
       method: 'POST',
       body: JSON.stringify({ result_id }),
+    });
+  },
+
+  // Writing help
+  improveResume(result_id: number, job_description = '') {
+    return request<import('../types').ImproveResult>('/resume/improve', {
+      method: 'POST',
+      body: JSON.stringify({ result_id, job_description }),
+    });
+  },
+  improvedResumeDocx(result_id: number, summary: string, entries: { id: string; text: string }[]) {
+    return request<Blob>('/resume/improve/docx', {
+      method: 'POST',
+      body: JSON.stringify({ result_id, summary, entries }),
+      asBlob: true,
+    });
+  },
+  coverLetter(result_id: number, job_description: string, company: string, role: string, tone: string) {
+    return request<{ ai: boolean; text: string }>('/resume/cover-letter', {
+      method: 'POST',
+      body: JSON.stringify({ result_id, job_description, company, role, tone }),
+    });
+  },
+  coverLetterDocx(result_id: number, text: string) {
+    return request<Blob>('/resume/cover-letter/docx', {
+      method: 'POST',
+      body: JSON.stringify({ result_id, text }),
+      asBlob: true,
     });
   },
 

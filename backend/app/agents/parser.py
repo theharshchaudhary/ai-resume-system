@@ -445,8 +445,10 @@ def clean_skills(skills: list) -> list:
             if not _is_known_skill(s):
                 continue
 
-            if s_lower not in seen:
-                seen.add(s_lower)
+            # "React" and "React.js" are one skill: keep whichever came first
+            key = re.sub(r'\.?js$', '', s_lower.replace(" ", "")) or s_lower
+            if key not in seen:
+                seen.add(key)
                 cleaned.append(s)
 
     return cleaned

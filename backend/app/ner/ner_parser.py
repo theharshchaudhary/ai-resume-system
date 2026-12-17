@@ -109,7 +109,7 @@ SKILL_DEFINITIONS = [
     ("MIS Reporting",   ["mis reporting", "mis"]),
     ("Payroll",         ["payroll"]),
     ("Bookkeeping",     ["bookkeeping"]),
-    ("Bank Reconciliation", ["bank reconciliation", "reconciliation"]),
+    ("Bank Reconciliation", ["bank reconciliation"]),
     ("KYC/AML",         ["kyc/aml", "kyc", "aml"]),
     ("Credit Analysis", ["credit analysis", "credit appraisal"]),
     ("Financial Reporting", ["financial reporting"]),

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, UserPlus, FileText, BarChart3, MessageSquare, Briefcase, ListChecks, Lock, PlayCircle, GraduationCap, Download } from 'lucide-react';
+import { ArrowLeft, UserPlus, FileText, BarChart3, MessageSquare, Briefcase, ListChecks, Lock, PlayCircle, GraduationCap, Download, Wand2, Mail } from 'lucide-react';
 import { useResult } from '@/context/ResultContext';
 import { useAuth } from '@/context/AuthContext';
 import { useRouter, type Route } from '@/context/RouterContext';
@@ -14,6 +14,8 @@ import { CritiqueTab } from './results/CritiqueTab';
 import { JobsTab } from './results/JobsTab';
 import { ChatbotTab } from './results/ChatbotTab';
 import { InterviewPrepTab } from './results/InterviewPrepTab';
+import { ImproveTab } from './results/ImproveTab';
+import { CoverLetterTab } from './results/CoverLetterTab';
 import { PrintReport } from './results/PrintReport';
 import type { Critique, JobRecommendation, InterviewPrep } from '@/types';
 
@@ -34,12 +36,14 @@ function LockedFeatureCard({ label, onSignUp }: { label: string; onSignUp: () =>
   );
 }
 
-type TabKey = 'summary' | 'traits' | 'critique' | 'jobs' | 'interview' | 'chatbot';
+type TabKey = 'summary' | 'traits' | 'critique' | 'improve' | 'letter' | 'jobs' | 'interview' | 'chatbot';
 
 const TABS: { key: TabKey; label: string; icon: typeof FileText }[] = [
   { key: 'summary', label: 'Summary', icon: FileText },
   { key: 'traits', label: 'Trait Scores', icon: BarChart3 },
   { key: 'critique', label: 'Critique', icon: ListChecks },
+  { key: 'improve', label: 'Fix My Resume', icon: Wand2 },
+  { key: 'letter', label: 'Cover Letter', icon: Mail },
   { key: 'jobs', label: 'Job Matches', icon: Briefcase },
   { key: 'interview', label: 'Interview Prep', icon: GraduationCap },
   { key: 'chatbot', label: 'Chatbot', icon: MessageSquare },
@@ -212,6 +216,12 @@ export function ResultsPage({ source }: ResultsPageProps) {
           {tab === 'critique' && (guestMode
             ? <LockedFeatureCard label="Critique" onSignUp={() => navigate({ name: 'landing' })} />
             : <CritiqueTab resultId={result.result_id} />)}
+          {tab === 'improve' && (guestMode
+            ? <LockedFeatureCard label="Fix My Resume" onSignUp={() => navigate({ name: 'landing' })} />
+            : <ImproveTab resultId={result.result_id} candidateName={result.parsed_data.personal_info.name} />)}
+          {tab === 'letter' && (guestMode
+            ? <LockedFeatureCard label="Cover Letter" onSignUp={() => navigate({ name: 'landing' })} />
+            : <CoverLetterTab resultId={result.result_id} candidateName={result.parsed_data.personal_info.name} />)}
           {tab === 'jobs' && (guestMode
             ? <LockedFeatureCard label="Job Matches" onSignUp={() => navigate({ name: 'landing' })} />
             : <JobsTab resultId={result.result_id} />)}
