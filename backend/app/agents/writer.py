@@ -207,6 +207,11 @@ Reply with JSON only, exactly this shape:
     return result
 
 
+def _numbers(text: str) -> set[str]:
+    """Numbers in a text, "4,000" and "4000" alike."""
+    return {n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
+
+
 def improve_resume(parsed: dict, jd: str = "") -> dict:
     """Before/after for every experience and project entry, plus a summary."""
     jd = (jd or "").strip()
@@ -216,6 +221,9 @@ def improve_resume(parsed: dict, jd: str = "") -> dict:
     items = []
     for e in entries:
         ai_after = (ai or {}).get("entries", {}).get(e["id"])
+        if ai_after and not _numbers(" ".join(ai_after)) <= _numbers(" ".join(e["bullets"])):
+            log_agent("Writer", f"AI changed a number in {e['id']}, keeping the original bullets")
+            ai_after = None
         # never more bullets than the CV had: extra ones are things the AI made up
         after = [polish_bullet(b) for b in ai_after[:len(e["bullets"]) or None]] if ai_after else [polish_bullet(b) for b in e["bullets"]]
         items.append({

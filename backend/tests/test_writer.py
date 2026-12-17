@@ -115,3 +115,14 @@ def test_summary_buzzwords_removed():
 
 def test_buzzword_strip_leaves_other_articles():
     assert writer.strip_buzzwords("Studied at a university") == "Studied at a university"
+
+
+def test_ai_cannot_change_numbers(monkeypatch):
+    parsed = run_parser_agent(str(SAMPLES / "sample-resume.pdf"), use_llm=False)
+    first = writer._entries(parsed)[0]
+    changed = ["Optimized PostgreSQL queries to cut the nightly job time by 87%"]
+    monkeypatch.setattr(writer, "llm_chat", lambda *a, **k: '{"summary": "S", "entries": [{"id": "%s", "bullets": %s}]}'
+                        % (first["id"], __import__("json").dumps(changed)))
+    item = writer.improve_resume(parsed)["items"][0]
+    assert not any("87%" in b for b in item["after"])
+    assert len(item["after"]) == len(item["before"])
