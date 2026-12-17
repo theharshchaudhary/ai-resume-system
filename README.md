@@ -394,7 +394,7 @@ An earlier internal evaluation on a **4-resume convenience sample** (software-en
 </tr>
 </table>
 
-Full diagram set (including per-agent workflow diagrams, activity diagram, and Gantt chart) is in the [final report](documentations/MajorProjectFinalReport.docx).
+Full diagram set (including per-agent workflow diagrams, activity diagram, and Gantt chart) is in the [documentations](documentations/) folder.
 
 ---
 
@@ -465,7 +465,7 @@ Designed and implemented the four AI agents, the behavioral trait-scoring and TF
 
 </div>
 
-Full technical detail — literature review, per-agent algorithm derivations, SDLC breakdown, and the complete evaluation writeup — is in the [final report](documentations/MajorProjectFinalReport.docx) (Word). The [documentations](documentations/) folder also has the proposal; both double as templates for your own project report.
+Full technical detail — literature review, per-agent algorithm derivations, SDLC breakdown, and the complete evaluation writeup — is summarised above. The [documentations](documentations/) folder has blank Word templates for the [proposal](documentations/MajorProjectProposalReport.docx) and [final report](documentations/MajorProjectFinalReport.docx): same chapter structure, with placeholders and a short guide under each heading, ready for your own final year project.
 
 ---
 
