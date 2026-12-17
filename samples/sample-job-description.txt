@@ -1,0 +1,23 @@
+Junior Backend Developer (Python) - Example Tech, Kathmandu (on-site / hybrid)
+
+About the role
+We are hiring a junior backend developer to build and maintain APIs for our
+school-fee payment platform used by 200+ schools in Nepal.
+
+Requirements
+- Bachelor's degree in Computer Science, Software Engineering or a related field
+- Good knowledge of Python and one web framework (Django or FastAPI)
+- Experience with REST APIs and relational databases (PostgreSQL or MySQL)
+- Comfortable with Git and code reviews
+- Basic understanding of Docker and Linux servers
+
+Nice to have
+- Redis or Celery for background jobs
+- Unit testing with pytest
+- Experience with payment gateways (eSewa, Khalti)
+- AWS or any cloud platform
+
+What you will do
+- Build new API endpoints and improve slow database queries
+- Write tests and fix production bugs with the team
+- Take part in code reviews and sprint planning

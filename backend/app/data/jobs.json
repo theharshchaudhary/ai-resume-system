@@ -1,0 +1,4302 @@
+[
+  {
+    "id": 1,
+    "title": "Python Backend Developer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "We are looking for a Python Backend Developer with experience in FastAPI, Django, REST APIs, MySQL, PostgreSQL, Docker, and AWS. Must have strong problem-solving skills and experience with microservices architecture. Team leadership experience is a plus."
+  },
+  {
+    "id": 2,
+    "title": "React Frontend Developer",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a React.js Frontend Developer with experience in JavaScript, TypeScript, Redux, Tailwind CSS, REST API integration, and responsive web design. Experience with Next.js and performance optimization is preferred."
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Full Stack Developer proficient in React.js, Node.js, PHP, Laravel, MySQL, REST APIs, and Git. Must have experience building scalable web applications and working in agile teams."
+  },
+  {
+    "id": 4,
+    "title": "PHP Laravel Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for PHP Laravel Developer with strong knowledge of Laravel framework, MySQL, REST APIs, MVC architecture, and JavaScript. Experience with Vue.js or React.js is a plus."
+  },
+  {
+    "id": 5,
+    "title": "AI/ML Engineer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking an AI/ML Engineer with experience in Python, TensorFlow, PyTorch, scikit-learn, NLP, computer vision, and model deployment. Experience with LLMs, LangChain, and vector databases is highly preferred."
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Looking for a DevOps Engineer with experience in Docker, Kubernetes, AWS, CI/CD pipelines, Linux, Terraform, and monitoring tools like Grafana and Prometheus."
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Developer",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking a Mobile Developer with experience in Flutter, Dart, React Native, REST API integration, Firebase, and app deployment on Play Store and App Store."
+  },
+  {
+    "id": 8,
+    "title": "Database Administrator",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Database",
+    "description": "Looking for a Database Administrator with expertise in MySQL, PostgreSQL, MongoDB, database optimization, backup strategies, replication, and query performance tuning."
+  },
+  {
+    "id": 9,
+    "title": "Software QA Engineer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Seeking a QA Engineer with experience in manual and automated testing, Selenium, Jest, Postman, API testing, bug tracking, and test case documentation."
+  },
+  {
+    "id": 10,
+    "title": "Junior Web Developer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Junior Web Developer with basic knowledge of HTML, CSS, JavaScript, PHP, MySQL, and Git. Fresh graduates from software engineering programs welcome to apply."
+  },
+  {
+    "id": 11,
+    "title": "Node.js Backend Developer",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Node.js Developer with experience in Express.js, REST APIs, MongoDB, PostgreSQL, JWT authentication, and microservices. Experience with TypeScript is preferred."
+  },
+  {
+    "id": 12,
+    "title": "Data Analyst",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Science",
+    "description": "Looking for a Data Analyst with experience in Python, SQL, Excel, Power BI, Tableau, data visualization, and statistical analysis. Experience with machine learning is a plus."
+  },
+  {
+    "id": 13,
+    "title": "Cybersecurity Analyst",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Seeking a Cybersecurity Analyst with knowledge of network security, penetration testing, OWASP, firewalls, SIEM tools, vulnerability assessment, and incident response."
+  },
+  {
+    "id": 14,
+    "title": "UI/UX Designer",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Looking for a UI/UX Designer with proficiency in Figma, Adobe XD, user research, wireframing, prototyping, and design systems. Experience with HTML and CSS is a plus."
+  },
+  {
+    "id": 15,
+    "title": "Software Engineering Intern",
+    "company": "Nepal College of Information Technology",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Internship opportunity for Software Engineering students. Looking for candidates with basic knowledge of any programming language, willingness to learn, and passion for software development. HTML, CSS, JavaScript, Python, or PHP knowledge preferred."
+  },
+  {
+    "id": 16,
+    "title": "Next.js Full Stack Developer",
+    "company": "Yomari Inc",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Next.js Full Stack Developer with strong experience in React.js, Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB, and REST API development. Experience with Docker and CI/CD is a plus."
+  },
+  {
+    "id": 17,
+    "title": "FastAPI Python Developer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Python developer with FastAPI experience, SQLAlchemy, PostgreSQL, JWT authentication, Docker, and RESTful API design. Knowledge of async programming and microservices preferred."
+  },
+  {
+    "id": 18,
+    "title": "React Native Mobile Developer",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Looking for a React Native developer with JavaScript, TypeScript, Redux, REST API integration, Firebase, AsyncStorage, and Play Store deployment experience."
+  },
+  {
+    "id": 19,
+    "title": "Data Scientist",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking a Data Scientist with expertise in Python, pandas, NumPy, scikit-learn, TensorFlow, PyTorch, NLP, and statistical modeling. Experience with LLMs and RAG pipelines is highly valued."
+  },
+  {
+    "id": 20,
+    "title": "Cloud Infrastructure Engineer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Looking for a Cloud Engineer with AWS, Azure, or GCP experience, Terraform, Ansible, Docker, Kubernetes, and Linux administration skills. AWS certification preferred."
+  },
+  {
+    "id": 21,
+    "title": "Laravel PHP Full Stack Developer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Laravel developer with PHP, MySQL, Vue.js or React.js, REST API, MVC architecture, Git, and Docker knowledge. Experience with payment gateway integration is a plus."
+  },
+  {
+    "id": 22,
+    "title": "TypeScript Node.js Developer",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a TypeScript Node.js developer with Express.js, NestJS, PostgreSQL, Redis, JWT, Docker, and microservices architecture experience."
+  },
+  {
+    "id": 23,
+    "title": "Flutter Mobile Developer",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking a Flutter developer with Dart, BLoC state management, REST API integration, Firebase, SQLite, and Play Store and App Store deployment experience."
+  },
+  {
+    "id": 24,
+    "title": "Machine Learning Engineer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for an ML Engineer with Python, TensorFlow, PyTorch, Keras, computer vision, NLP, model training, evaluation, and deployment on cloud platforms experience."
+  },
+  {
+    "id": 25,
+    "title": "Senior Software Engineer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Senior Software Engineer with 3+ years experience in Python or Node.js, microservices, Docker, Kubernetes, AWS, PostgreSQL, and team leadership. Strong system design skills required."
+  },
+  {
+    "id": 26,
+    "title": "WordPress Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a WordPress Developer with PHP, MySQL, WooCommerce, custom theme development, plugin development, Elementor, and SEO optimization experience."
+  },
+  {
+    "id": 27,
+    "title": "Angular Frontend Developer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking an Angular developer with TypeScript, RxJS, NgRx, REST API integration, HTML5, CSS3, Sass, and responsive design experience."
+  },
+  {
+    "id": 28,
+    "title": "Blockchain Developer",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Blockchain",
+    "description": "Looking for a Blockchain Developer with Solidity, Ethereum, Web3.js, smart contract development, DeFi protocols, and Node.js or Python backend experience."
+  },
+  {
+    "id": 29,
+    "title": "Network Engineer",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Networking",
+    "description": "Seeking a Network Engineer with Cisco routing and switching, CCNA certification, firewall configuration, VPN setup, network monitoring, and Linux administration experience."
+  },
+  {
+    "id": 30,
+    "title": "AI Research Engineer",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for an AI Research Engineer with deep learning, transformer models, BERT, GPT fine-tuning, NLP, Python, PyTorch, and research paper implementation experience."
+  },
+  {
+    "id": 31,
+    "title": "Vue.js Frontend Developer",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Vue.js developer with JavaScript, TypeScript, Vuex, Pinia, REST API integration, Tailwind CSS, and responsive web design experience."
+  },
+  {
+    "id": 32,
+    "title": "Salesforce Developer",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "CRM",
+    "description": "Looking for a Salesforce Developer with Apex, Visualforce, Lightning Web Components, Salesforce administration, SOQL, and CRM integration experience."
+  },
+  {
+    "id": 33,
+    "title": "Backend API Developer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a backend developer with Django REST Framework, Python, PostgreSQL, Redis, Celery, Docker, JWT authentication, and API documentation experience."
+  },
+  {
+    "id": 34,
+    "title": "Game Developer",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Game Development",
+    "description": "Looking for a Game Developer with Unity, C#, game physics, 3D modeling integration, multiplayer networking, and mobile game deployment experience."
+  },
+  {
+    "id": 35,
+    "title": "Technical Support Engineer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Seeking a Technical Support Engineer with Linux administration, networking basics, customer communication, troubleshooting, SQL, and ticketing system experience."
+  },
+  {
+    "id": 36,
+    "title": "Junior AI Engineer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a Junior AI Engineer with Python, scikit-learn, pandas, NumPy, basic NLP, and machine learning fundamentals. Fresh graduates with strong Python skills welcome."
+  },
+  {
+    "id": 37,
+    "title": "Embedded Systems Engineer",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hardware",
+    "description": "Seeking an Embedded Systems Engineer with C, C++, Arduino, Raspberry Pi, IoT protocols, MQTT, and hardware interfacing experience."
+  },
+  {
+    "id": 38,
+    "title": "React.js Intern",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Internship for React.js developers. Looking for candidates with HTML, CSS, JavaScript, React.js basics, Git, and eagerness to learn. Tailwind CSS knowledge is a plus."
+  },
+  {
+    "id": 39,
+    "title": "Python Data Engineer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Engineering",
+    "description": "Looking for a Data Engineer with Python, Apache Spark, Airflow, PostgreSQL, AWS S3, ETL pipelines, and data warehouse experience."
+  },
+  {
+    "id": 40,
+    "title": "iOS Developer",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking an iOS Developer with Swift, Xcode, UIKit, SwiftUI, Core Data, REST API integration, and App Store deployment experience."
+  },
+  {
+    "id": 41,
+    "title": "Full Stack Django Developer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Django Full Stack Developer with Python, Django, DRF, PostgreSQL, React.js or Vue.js, Docker, AWS, and REST API experience."
+  },
+  {
+    "id": 42,
+    "title": "NLP Engineer",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking an NLP Engineer with Python, BERT, GPT, spaCy, NLTK, text classification, named entity recognition, and transformer fine-tuning experience."
+  },
+  {
+    "id": 43,
+    "title": "Kubernetes DevOps Engineer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Looking for a Kubernetes expert with Docker, Helm, AWS EKS, CI/CD pipelines, Terraform, monitoring with Prometheus and Grafana experience."
+  },
+  {
+    "id": 44,
+    "title": "Business Intelligence Developer",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Science",
+    "description": "Seeking a BI Developer with Power BI, Tableau, SQL, data modeling, ETL processes, DAX, and business analytics experience."
+  },
+  {
+    "id": 45,
+    "title": "Software Architect",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Software Architect with 5+ years experience in system design, microservices, cloud architecture, API design, database design, and team technical leadership."
+  },
+  {
+    "id": 46,
+    "title": "Graphic Designer",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Seeking a Graphic Designer with Adobe Photoshop, Illustrator, InDesign, Figma, brand identity design, social media content creation, and typography experience."
+  },
+  {
+    "id": 47,
+    "title": "E-commerce Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for an E-commerce Developer with Shopify, WooCommerce, PHP, JavaScript, payment gateway integration, inventory management, and SEO experience."
+  },
+  {
+    "id": 48,
+    "title": "CrewAI Multi-Agent Developer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking a developer with experience in CrewAI, LangChain, Ollama, LLaMA, Python, FastAPI, multi-agent systems, prompt engineering, and LLM integration."
+  },
+  {
+    "id": 49,
+    "title": "spaCy NLP Developer",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a developer with spaCy, Python, NER model training, text classification, named entity recognition, transformer models, and NLP pipeline development experience."
+  },
+  {
+    "id": 50,
+    "title": "Junior Software Developer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Fresh graduate position for junior developers. Looking for candidates with any programming language knowledge, Git, problem-solving skills, and passion for software development. React.js, Python, PHP, or Java knowledge preferred."
+  },
+  {
+    "id": 51,
+    "title": "Java Spring Boot Developer",
+    "company": "Verisk Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Java Spring Boot developer with experience in microservices, Hibernate, REST APIs, MySQL, PostgreSQL, Docker, and AWS. Knowledge of Kafka is a plus."
+  },
+  {
+    "id": 52,
+    "title": "Svelte Frontend Developer",
+    "company": "Logpoint Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Svelte developer with TypeScript, SvelteKit, Tailwind CSS, REST API integration, state management, and responsive design. Experience with Svelte stores preferred."
+  },
+  {
+    "id": 53,
+    "title": "Rust Systems Developer",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Rust developer with experience in systems programming, WebAssembly, performance optimization, and concurrency. Knowledge of Python or C++ is a plus."
+  },
+  {
+    "id": 54,
+    "title": "Android Developer",
+    "company": "Khalti Digital Wallet",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Looking for an Android developer with Kotlin, Jetpack Compose, MVVM, REST API integration, Firebase, and Play Store deployment. Experience with payment gateway integration is highly preferred."
+  },
+  {
+    "id": 55,
+    "title": "Payment Gateway Integration Engineer",
+    "company": "eSewa",
+    "location": "Kathmandu, Nepal",
+    "domain": "Fintech",
+    "description": "Seeking a Payment Gateway Engineer with experience in PHP, Node.js, REST APIs, SOAP, encryption standards, PCI compliance, and banking integrations. Knowledge of ConnectIPS is a plus."
+  },
+  {
+    "id": 56,
+    "title": "IT Project Manager",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Project Management",
+    "description": "Looking for an IT Project Manager with 5+ years experience in agile methodologies, JIRA, stakeholder management, risk assessment, and team leadership. PMP or Scrum Master certification preferred."
+  },
+  {
+    "id": 57,
+    "title": "MERN Stack Developer",
+    "company": "Javra Software",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a MERN Stack developer with MongoDB, Express.js, React.js, Node.js, Redux, REST APIs, JWT authentication, and Git. Experience with Next.js and TypeScript is a plus."
+  },
+  {
+    "id": 58,
+    "title": "Data Warehouse Engineer",
+    "company": "Aloi",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Engineering",
+    "description": "Looking for a Data Warehouse Engineer with experience in Snowflake, Redshift, ETL pipelines, dbt, SQL, Python, and data modeling. Knowledge of Airflow and Looker is preferred."
+  },
+  {
+    "id": 59,
+    "title": "Shopify Developer",
+    "company": "Sastodeal",
+    "location": "Kathmandu, Nepal",
+    "domain": "E-commerce",
+    "description": "Seeking a Shopify developer with Liquid, JavaScript, React.js, Shopify APIs, custom app development, theme customization, and payment gateway integration. Experience with headless Shopify is a plus."
+  },
+  {
+    "id": 60,
+    "title": "SEO Specialist",
+    "company": "Daraz Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Digital Marketing",
+    "description": "Looking for an SEO Specialist with experience in keyword research, on-page and off-page SEO, Google Analytics, Search Console, SEMrush, and content strategy. Knowledge of e-commerce SEO is highly valued."
+  },
+  {
+    "id": 61,
+    "title": "Hamro Patro App Developer",
+    "company": "Hamro Patro",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking a Flutter or React Native developer to maintain and enhance Nepal's most popular lifestyle app. Experience with calendar systems, event reminders, and Nepali date conversion is highly preferred."
+  },
+  {
+    "id": 62,
+    "title": "Elixir Phoenix Developer",
+    "company": "Techmind",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for an Elixir developer with Phoenix framework, PostgreSQL, real-time features (WebSockets), fault-tolerant systems, and API development. Knowledge of Erlang is a plus."
+  },
+  {
+    "id": 63,
+    "title": "Power Platform Developer",
+    "company": "BrainDigit",
+    "location": "Lalitpur, Nepal",
+    "domain": "Low-code Development",
+    "description": "Seeking a Power Platform developer with Power Apps, Power Automate, Power BI, SharePoint, and Dataverse experience. Knowledge of C# or JavaScript for custom connectors is a plus."
+  },
+  {
+    "id": 64,
+    "title": "GIS Developer",
+    "company": "International Centre for Integrated Mountain Development (ICIMOD)",
+    "location": "Kathmandu, Nepal",
+    "domain": "Geospatial",
+    "description": "Looking for a GIS developer with experience in Leaflet, OpenLayers, GeoServer, PostGIS, Python, and web mapping applications. Knowledge of QGIS and raster data processing preferred."
+  },
+  {
+    "id": 65,
+    "title": "Computer Vision Engineer",
+    "company": "Axial",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking a Computer Vision engineer with OpenCV, Python, deep learning (YOLO, Detectron2), image segmentation, object detection, and model deployment on edge devices."
+  },
+  {
+    "id": 66,
+    "title": "RPA Developer",
+    "company": "Sochware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Automation",
+    "description": "Looking for an RPA developer with UiPath or Automation Anywhere, Python scripting, OCR tools, workflow automation, and API integration. Experience with SAP automation is a plus."
+  },
+  {
+    "id": 67,
+    "title": "IT Support Specialist",
+    "company": "NCIT",
+    "location": "Lalitpur, Nepal",
+    "domain": "Technical Support",
+    "description": "Seeking an IT Support Specialist with Windows and Linux administration, hardware troubleshooting, networking basics, Active Directory, and ticketing systems. CompTIA A+ or N+ certification preferred."
+  },
+  {
+    "id": 68,
+    "title": "Technical Writer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Documentation",
+    "description": "Looking for a Technical Writer with experience in API documentation, user manuals, software development lifecycle, Markdown, Swagger, and Git. Knowledge of docs-as-code tools like Docusaurus is a plus."
+  },
+  {
+    "id": 69,
+    "title": "Product Manager",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Product Management",
+    "description": "Seeking a Product Manager with 4+ years in AI/ML products, agile development, user story mapping, market research, and analytics tools. CSPO certification preferred."
+  },
+  {
+    "id": 70,
+    "title": "Go Backend Developer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Go (Golang) developer with experience in building scalable microservices, REST APIs, gRPC, PostgreSQL, Redis, Docker, and Kubernetes. Knowledge of concurrency patterns is highly valued."
+  },
+  {
+    "id": 71,
+    "title": "Digital Marketing Specialist",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Marketing",
+    "description": "Seeking a Digital Marketing Specialist with experience in Google Ads, Facebook Ads, SEO, content marketing, email campaigns, and Google Analytics. Meta Blueprint certification is a plus."
+  },
+  {
+    "id": 72,
+    "title": "C# .NET Developer",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a C# .NET developer with ASP.NET Core, Entity Framework, REST APIs, SQL Server, Azure, and microservices architecture. Experience with Blazor is preferred."
+  },
+  {
+    "id": 73,
+    "title": "Data Engineer (Azure)",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Data Engineering",
+    "description": "Seeking an Azure Data Engineer with Azure Data Factory, Databricks, Synapse Analytics, Python, SQL, ETL pipelines, and Power BI integration. Experience with Delta Lake is a plus."
+  },
+  {
+    "id": 74,
+    "title": "System Administrator",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Infrastructure",
+    "description": "Looking for a System Administrator with Linux (Ubuntu/CentOS) and Windows Server experience, virtualization (VMware), backups, security hardening, and shell scripting. RHCSA or MCSA preferred."
+  },
+  {
+    "id": 75,
+    "title": "NEXT.js Developer (E-commerce)",
+    "company": "Sastodeal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Next.js developer for high-traffic e-commerce platform. Requires React, TypeScript, Tailwind CSS, SSR/ISR, SEO optimization, Stripe/Khalti integration, and headless CMS experience."
+  },
+  {
+    "id": 76,
+    "title": "TensorFlow Model Developer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a TensorFlow specialist to develop and deploy deep learning models for computer vision and NLP tasks. Experience with TF Serving, TFLite, and model quantization preferred."
+  },
+  {
+    "id": 77,
+    "title": "IT Auditor",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Seeking an IT Auditor with experience in ISO 27001, SOC2, risk assessment, vulnerability scanning, compliance frameworks, and internal audit reporting. CISA certification is highly preferred."
+  },
+  {
+    "id": 78,
+    "title": "Prompt Engineer",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a Prompt Engineer with experience in LLMs (GPT-4, Claude, LLaMA), LangChain, few-shot learning, chain-of-thought prompting, and evaluation frameworks. Python knowledge required."
+  },
+  {
+    "id": 79,
+    "title": "Low-code Developer (OutSystems)",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking an OutSystems developer with experience in web and mobile app development, integrations (REST/SOAP), SQL, and Agile delivery. OutSystems certification preferred."
+  },
+  {
+    "id": 80,
+    "title": "Scrum Master",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Project Management",
+    "description": "Looking for a certified Scrum Master with experience in facilitating agile ceremonies, removing impediments, coaching teams, JIRA/Confluence, and SAFe or LeSS framework. CSM or PSM certification required."
+  },
+  {
+    "id": 81,
+    "title": "Kotlin Multiplatform Developer",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking a Kotlin Multiplatform developer to share code between Android and iOS. Requires Kotlin, Compose Multiplatform, iOS interoperability, and experience with Ktor and SQLDelight."
+  },
+  {
+    "id": 82,
+    "title": "Django REST API Specialist",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Django REST Framework expert with Python, DRF, PostgreSQL, JWT/OAuth, API versioning, throttling, and documentation (Swagger/OpenAPI). Experience with Django Channels is a plus."
+  },
+  {
+    "id": 83,
+    "title": "IT Sales Executive",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Seeking an IT Sales Executive with experience in B2B software sales, lead generation, client relationship management, CRM tools, and closing deals in Nepal's IT market. Knowledge of government procurement is a plus."
+  },
+  {
+    "id": 84,
+    "title": "SAP ABAP Developer",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Enterprise Software",
+    "description": "Looking for an SAP ABAP developer with experience in RICEFW objects, ALV reporting, interfaces (IDoc, RFC, BAPI), enhancements (BADI, user exits), and SAP Fiori basics. SAP certification preferred."
+  },
+  {
+    "id": 85,
+    "title": "Community Manager",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Marketing",
+    "description": "Seeking a Community Manager for Nepal's tech community. Experience with social media management, event coordination, content creation, Slack/Discord communities, and developer relations."
+  },
+  {
+    "id": 86,
+    "title": "Redis Cache Administrator",
+    "company": "Khalti Digital Wallet",
+    "location": "Kathmandu, Nepal",
+    "domain": "Database",
+    "description": "Looking for a Redis administrator with experience in cluster setup, replication, persistence, performance tuning, and monitoring. Knowledge of Redis Streams and Lua scripting is a plus."
+  },
+  {
+    "id": 87,
+    "title": "UX Researcher",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Seeking a UX Researcher with experience in user interviews, usability testing, surveys, journey mapping, persona development, and tools like UserTesting or Maze. Background in psychology is a plus."
+  },
+  {
+    "id": 88,
+    "title": "Head of Engineering",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Leadership",
+    "description": "Looking for a Head of Engineering with 10+ years experience, technical strategy, team building, product delivery, budget management, and stakeholder communication. AI/ML background highly valued."
+  },
+  {
+    "id": 89,
+    "title": "IT Recruiter",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Human Resources",
+    "description": "Seeking an IT recruiter with experience in sourcing tech talent, technical screening, using LinkedIn Recruiter, job boards, and ATS like Workday or Lever. Knowledge of Nepal's IT job market required."
+  },
+  {
+    "id": 90,
+    "title": "Figma UI Designer",
+    "company": "Yomari Inc",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Looking for a UI designer proficient in Figma, design systems, component libraries, auto layout, prototyping, and developer handoff. Experience with Framer or Webflow is a plus."
+  },
+  {
+    "id": 91,
+    "title": "PostgreSQL DBA",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Database",
+    "description": "Seeking a PostgreSQL DBA with expertise in replication (streaming, logical), partitioning, vacuum tuning, backup/restore (pg_dump, pg_basebackup), high availability (Patroni), and pgBouncer."
+  },
+  {
+    "id": 92,
+    "title": "AI Product Manager",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Product Management",
+    "description": "Looking for an AI Product Manager with experience in ML lifecycle, data labeling, model evaluation metrics, and working with data science teams. Knowledge of LLM-based products is highly preferred."
+  },
+  {
+    "id": 93,
+    "title": "GitHub Actions CI/CD Engineer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Seeking a CI/CD engineer specialized in GitHub Actions, self-hosted runners, workflow optimization, secrets management, and deployment to AWS/GCP. Experience with GitHub Packages and security scanning."
+  },
+  {
+    "id": 94,
+    "title": "Chatbot Developer (Rasa)",
+    "company": "Sochware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a Rasa developer to build conversational AI. Requires Python, NLU training, custom actions, slot filling, story management, and integration with messaging platforms (Facebook Messenger, WhatsApp)."
+  },
+  {
+    "id": 95,
+    "title": "Salesforce Administrator",
+    "company": "Aloi",
+    "location": "Kathmandu, Nepal",
+    "domain": "CRM",
+    "description": "Seeking a Salesforce Administrator with experience in user management, report/dashboard creation, workflow rules, process builder, and security settings. Salesforce Admin certification required."
+  },
+  {
+    "id": 96,
+    "title": "Apache Kafka Engineer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Streaming",
+    "description": "Looking for a Kafka expert with experience in cluster setup, topic partitioning, consumer groups, Kafka Streams, Connectors (Debezium), and monitoring with Prometheus. Knowledge of Schema Registry."
+  },
+  {
+    "id": 97,
+    "title": "IT Trainer",
+    "company": "Nepal College of Information Technology",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Seeking an IT trainer to teach full-stack development (MERN/Python). Requires 2+ years industry experience, strong communication, curriculum development, and mentorship skills. Teaching experience preferred."
+  },
+  {
+    "id": 98,
+    "title": "Hardware Networking Instructor",
+    "company": "NCIT",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Looking for a hardware and networking instructor with CCNA certification, hands-on experience with routers/switches, server configuration, and lab setup. Teaching experience at +2 or bachelor level preferred."
+  },
+  {
+    "id": 99,
+    "title": "Video Editor",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Multimedia",
+    "description": "Seeking a video editor for tech content. Requires Premiere Pro, After Effects, DaVinci Resolve, motion graphics, color grading, and sound design. Experience with YouTube SEO is a plus."
+  },
+  {
+    "id": 100,
+    "title": "Terraform Infrastructure Engineer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Looking for a Terraform specialist to manage infrastructure as code on AWS/Azure. Experience with modules, remote state, terragrunt, CI/CD integration, and multi-environment setups. HashiCorp certified preferred."
+  },
+  {
+    "id": 101,
+    "title": "Web Accessibility Specialist",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Seeking a Web Accessibility specialist with WCAG 2.1 knowledge, assistive technology testing (screen readers), ARIA implementation, and accessibility audits. IAAP certification is a plus."
+  },
+  {
+    "id": 102,
+    "title": "NoSQL Database Engineer (MongoDB)",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Database",
+    "description": "Looking for a MongoDB engineer with sharding, replica sets, aggregation pipelines, indexing strategies, Ops Manager, and Atlas experience. Knowledge of change streams and transactions preferred."
+  },
+  {
+    "id": 103,
+    "title": "Technical Account Manager",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Customer Success",
+    "description": "Seeking a Technical Account Manager with IT background, client relationship management, understanding of cloud/AI services, and ability to translate technical requirements. Experience with SLAs and renewals."
+  },
+  {
+    "id": 104,
+    "title": "GraphQL API Developer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a GraphQL developer (Apollo/Relay) with Node.js or Python backend, schema design, resolvers, federation, and performance optimization. Experience with REST to GraphQL migration."
+  },
+  {
+    "id": 105,
+    "title": "IT Procurement Officer",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Seeking an IT procurement officer with knowledge of hardware/software sourcing, vendor negotiation, licensing (Microsoft, Adobe, AWS), inventory management, and compliance with Nepal's tax regulations."
+  },
+  {
+    "id": 106,
+    "title": "Electronics Engineer (IoT)",
+    "company": "Axial",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hardware",
+    "description": "Looking for an IoT electronics engineer with PCB design (Altium/Eagle), sensor integration, microcontroller programming (ESP32, STM32), wireless protocols (LoRa, Zigbee), and firmware development."
+  },
+  {
+    "id": 107,
+    "title": "LangChain Application Developer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking a LangChain developer to build LLM-powered applications. Experience with agents, chains, retrievers, vector stores (Pinecone, Chroma), memory, and streaming. Python required."
+  },
+  {
+    "id": 108,
+    "title": "IT Risk Analyst",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Looking for an IT Risk Analyst with experience in risk assessment frameworks (ISO 31000, NIST), business impact analysis, control testing, and risk register maintenance. Financial services background preferred."
+  },
+  {
+    "id": 109,
+    "title": "React Native Performance Engineer",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Mobile Development",
+    "description": "Seeking a React Native specialist focused on performance optimization: reducing APK size, optimizing re-renders, Hermes engine, Flipper debugging, and native module integration. Experience with Reanimated."
+  },
+  {
+    "id": 110,
+    "title": "Elasticsearch Engineer",
+    "company": "Logpoint Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Data Search",
+    "description": "Looking for an Elasticsearch engineer for log analytics and search. Requires cluster setup, indexing mappings, query DSL, Kibana dashboards, Logstash pipelines, and security configuration."
+  },
+  {
+    "id": 111,
+    "title": "PHP Symfony Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Symfony developer with PHP 8+, Doctrine ORM, Twig, REST APIs, dependency injection, and testing (PHPUnit). Experience with API Platform and Mercure is a plus."
+  },
+  {
+    "id": 112,
+    "title": "Technical Support (Night Shift)",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Looking for a night-shift technical support engineer for US clients. Requires excellent English communication, troubleshooting Windows/Linux, basic SQL, and ticketing system (Zendesk). Shift: 9 PM - 6 AM NST."
+  },
+  {
+    "id": 113,
+    "title": "Figma to HTML/CSS Developer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Frontend Development",
+    "description": "Seeking a pixel-perfect frontend developer to convert Figma designs into responsive HTML/CSS. Requires semantic HTML5, CSS3 (Flexbox, Grid), SCSS, and cross-browser compatibility. Basic JavaScript is a plus."
+  },
+  {
+    "id": 114,
+    "title": "Data Labeling Specialist",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Annotation",
+    "description": "Looking for a data labeling specialist for AI/ML projects. Experience with bounding boxes, segmentation, transcription, and tools like Labelbox or CVAT. Attention to detail and quality assurance required."
+  },
+  {
+    "id": 115,
+    "title": "Apache Airflow DAG Developer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Engineering",
+    "description": "Seeking an Airflow specialist to build and maintain DAGs for ETL pipelines. Requires Python, scheduling best practices, XComs, operators (S3, SQL, Spark), and monitoring with Flower."
+  },
+  {
+    "id": 116,
+    "title": "IT Business Analyst",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business Analysis",
+    "description": "Looking for an IT Business Analyst with experience in requirement gathering, BRD/FRD documentation, user stories, UML diagrams, stakeholder management, and Agile tools (JIRA). CBAP preferred."
+  },
+  {
+    "id": 117,
+    "title": "Nepali Unicode Font Developer",
+    "company": "Hamro Patro",
+    "location": "Kathmandu, Nepal",
+    "domain": "Typography",
+    "description": "Seeking a font designer specializing in Nepali Unicode. Experience with font creation tools (FontForge, Glyphs), OpenType features, hinting, and compatibility with major OS platforms. Knowledge of Nepali typography."
+  },
+  {
+    "id": 118,
+    "title": "Lead Generation Specialist (IT)",
+    "company": "Javra Software",
+    "location": "Lalitpur, Nepal",
+    "domain": "Sales",
+    "description": "Looking for a lead generation specialist for IT services. Experience with LinkedIn Sales Navigator, Apollo.io, email campaigns, cold outreach, and CRM (HubSpot). Target market: USA and Europe."
+  },
+  {
+    "id": 119,
+    "title": "Technical Documentation Intern",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Documentation",
+    "description": "Internship for technical writing. Looking for English/Communication graduates with interest in software documentation, basic Markdown, and ability to learn from developers. Knowledge of Git is a plus."
+  },
+  {
+    "id": 120,
+    "title": "Azure DevOps Engineer",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Seeking an Azure DevOps engineer with experience in Azure Pipelines (YAML), ARM templates, Azure Repos, Artifacts, and integration with Kubernetes (AKS). Knowledge of Azure Monitor and Log Analytics."
+  },
+  {
+    "id": 121,
+    "title": "Drupal Developer",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Drupal developer with PHP, Symfony components, custom module development, Drush, Views, and theming (Twig). Experience with Drupal 9/10 migration and Composer."
+  },
+  {
+    "id": 122,
+    "title": "IT Compliance Officer",
+    "company": "eSewa",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Seeking an IT compliance officer for payment services. Requires knowledge of PCI DSS, GDPR, NRB directives, data privacy laws, audit coordination, and policy drafting. CIPP or CISA preferred."
+  },
+  {
+    "id": 123,
+    "title": "Flask Web Developer",
+    "company": "Sochware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Flask developer with Python, Jinja2 templates, SQLAlchemy, blueprints, authentication (Flask-Login), and REST API extensions (Flask-RESTful). Experience with Celery for background tasks."
+  },
+  {
+    "id": 124,
+    "title": "IT Infrastructure Manager",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Infrastructure",
+    "description": "Seeking an IT Infrastructure Manager with 8+ years experience, team leadership, network design, server management (on-prem/cloud), disaster recovery planning, and vendor management."
+  },
+  {
+    "id": 125,
+    "title": "Content Writer (Tech)",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Content",
+    "description": "Looking for a tech content writer with experience in blog writing, case studies, whitepapers, and SEO optimization. Knowledge of software development concepts (APIs, frameworks, cloud) and excellent English."
+  },
+  {
+    "id": 126,
+    "title": "GCP Cloud Architect",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cloud",
+    "description": "Seeking a GCP Cloud Architect with experience in Compute Engine, GKE, Cloud Run, IAM, VPC, Cloud Storage, and BigQuery. Professional Cloud Architect certification required."
+  },
+  {
+    "id": 127,
+    "title": "Ruby on Rails Developer",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Ruby on Rails developer with experience in MVC, ActiveRecord, REST APIs, RSpec, Sidekiq, and PostgreSQL. Knowledge of Hotwire/Stimulus is a plus."
+  },
+  {
+    "id": 128,
+    "title": "Digital Forensics Analyst",
+    "company": "Verisk Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Seeking a digital forensics analyst with experience in disk imaging, memory analysis, log analysis, FTK/EnCase, and chain of custody. Knowledge of incident response and malware analysis preferred."
+  },
+  {
+    "id": 129,
+    "title": "Business Development Manager (IT)",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Looking for a BDM for IT services with 5+ years experience, client acquisition in Nepal/US markets, proposal writing, and closing deals up to $100k+. Experience with government tenders is a plus."
+  },
+  {
+    "id": 130,
+    "title": "Kubernetes Security Specialist",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Seeking a Kubernetes security expert with experience in RBAC, network policies, pod security standards, OPA/Gatekeeper, image scanning (Trivy/Clair), and runtime security (Falco)."
+  },
+  {
+    "id": 131,
+    "title": "Mobile Game Developer (Unity)",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Game Development",
+    "description": "Looking for a Unity game developer for hyper-casual games. Experience with C#, 2D/3D physics, UI Toolkit, ad mediation (AdMob), in-app purchases, and Android/iOS build optimization."
+  },
+  {
+    "id": 132,
+    "title": "IT Operations Coordinator",
+    "company": "NCIT",
+    "location": "Lalitpur, Nepal",
+    "domain": "Operations",
+    "description": "Seeking an IT operations coordinator for educational institute. Experience with lab management, software licensing, inventory tracking, student IT support, and event coordination. Basic networking knowledge."
+  },
+  {
+    "id": 133,
+    "title": "Swagger/OpenAPI Specification Writer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Documentation",
+    "description": "Looking for a technical writer to create OpenAPI specifications for REST APIs. Experience with YAML/JSON, Swagger Editor, code generation tools, and collaboration with backend developers."
+  },
+  {
+    "id": 134,
+    "title": "IT Helpdesk Lead",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Seeking a Helpdesk Lead with 3+ years experience in managing L1/L2 teams, SLAs, ticketing systems (Jira Service Management), knowledge base creation, and user training. ITIL certification preferred."
+  },
+  {
+    "id": 135,
+    "title": "NestJS Backend Developer",
+    "company": "Yomari Inc",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a NestJS developer with TypeScript, modules, dependency injection, GraphQL/REST, TypeORM, and testing (Jest). Experience with microservices patterns and event-driven architecture."
+  },
+  {
+    "id": 136,
+    "title": "AI Ethics Consultant",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Seeking an AI ethics consultant to audit models for bias, fairness, transparency, and privacy. Experience with AI governance frameworks (OECD, EU AI Act), explainable AI (SHAP, LIME), and policy recommendations."
+  },
+  {
+    "id": 137,
+    "title": "Mobile QA Automation (Appium)",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Looking for a mobile QA automation engineer with Appium (Android/iOS), Java or Python, XCUITest/Espresso, Jenkins integration, and device farm management (BrowserStack)."
+  },
+  {
+    "id": 138,
+    "title": "IT Sourcing Specialist",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Human Resources",
+    "description": "Seeking an IT sourcing specialist with experience in Boolean search, LinkedIn Recruiter, talent mapping for hard-to-fill roles (AI/ML, DevOps), and employer branding. Strong English communication."
+  },
+  {
+    "id": 139,
+    "title": "PrestaShop Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "E-commerce",
+    "description": "Looking for a PrestaShop developer with PHP, Smarty templating, module development, payment gateway integration, and SEO. Experience with PrestaShop 1.7/8 and migration from other platforms."
+  },
+  {
+    "id": 140,
+    "title": "IT Project Coordinator",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Project Management",
+    "description": "Seeking an IT project coordinator with 2+ years experience, JIRA administration, meeting facilitation, status reporting, and resource tracking. PMP or CAPM certification is a plus."
+  },
+  {
+    "id": 141,
+    "title": "Haskell Functional Programmer",
+    "company": "Logpoint Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a Haskell developer with experience in functional programming, type systems, monads, and building high-assurance systems. Knowledge of Yesod or Servant is preferred."
+  },
+  {
+    "id": 142,
+    "title": "IT Inventory Specialist",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Seeking an IT inventory specialist to manage hardware assets (laptops, servers, networking gear), asset tagging, lifecycle tracking, and procurement coordination. Experience with Asset Panda or Snipe-IT."
+  },
+  {
+    "id": 143,
+    "title": "Deep Learning Researcher (PyTorch)",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Artificial Intelligence",
+    "description": "Looking for a PyTorch researcher to develop novel architectures for computer vision/NLP. Requires strong mathematics (linear algebra, calculus), publication record, and experience with distributed training."
+  },
+  {
+    "id": 144,
+    "title": "IT Service Desk Analyst",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Seeking a Service Desk analyst with experience in password resets, Outlook configuration, VPN troubleshooting, remote desktop support, and customer service. Fresh graduates with certifications welcome."
+  },
+  {
+    "id": 145,
+    "title": "Shopify Liquid Developer",
+    "company": "Sastodeal",
+    "location": "Kathmandu, Nepal",
+    "domain": "E-commerce",
+    "description": "Looking for a Shopify Liquid expert to customize themes. Requires Liquid, JavaScript, AJAX API, Shopify metafields, app integrations, and performance optimization (image lazy loading, minification)."
+  },
+  {
+    "id": 146,
+    "title": "IT Trainer (Data Science)",
+    "company": "Nepal College of Information Technology",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Seeking a data science trainer to teach Python, pandas, scikit-learn, and basic ML. Requires industry experience and passion for teaching. Curriculum development and mentorship provided."
+  },
+  {
+    "id": 147,
+    "title": "Technical Pre-sales Engineer",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Looking for a technical pre-sales engineer to support sales team with demos, RFP responses, solution design, and client presentations. Background in cloud/AI services and strong communication skills."
+  },
+  {
+    "id": 148,
+    "title": "C++ Embedded Developer",
+    "company": "Axial",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hardware",
+    "description": "Seeking an embedded C++ developer for real-time systems. Experience with microcontrollers (ARM Cortex), RTOS (FreeRTOS), peripheral drivers (I2C, SPI, UART), and debugging tools (JTAG, oscilloscope)."
+  },
+  {
+    "id": 149,
+    "title": "IT Compliance Analyst (ISO 27001)",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Looking for an ISO 27001 compliance analyst to maintain ISMS, conduct internal audits, risk assessments, and support certification audits. Experience with SOC2 is a plus. Lead Implementer certification preferred."
+  },
+  {
+    "id": 150,
+    "title": "WooCommerce Developer",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "E-commerce",
+    "description": "Seeking a WooCommerce developer with PHP, WordPress hooks, custom product types, payment gateway integration (Khalti, eSewa), and performance optimization. Experience with multivendor marketplace plugins."
+  },
+  {
+    "id": 151,
+    "title": "IT Change Manager",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT Service Management",
+    "description": "Looking for an IT Change Manager with ITIL experience, change advisory board facilitation, risk assessment, implementation planning, and post-implementation review. ITIL Foundation required."
+  },
+  {
+    "id": 152,
+    "title": "Three.js 3D Web Developer",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Web Development",
+    "description": "Seeking a Three.js developer for interactive 3D web experiences. Requires JavaScript, WebGL, 3D modeling (glTF/OBJ), animation, lighting, and camera controls. Experience with React Three Fiber is a plus."
+  },
+  {
+    "id": 153,
+    "title": "IT Vendor Manager",
+    "company": "Verisk Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Procurement",
+    "description": "Looking for an IT vendor manager with experience in contract negotiation, vendor performance metrics (SLAs), relationship management, and cost optimization. Knowledge of software licensing models."
+  },
+  {
+    "id": 154,
+    "title": "jQuery Legacy Code Maintainer",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a developer to maintain legacy jQuery applications. Requires JavaScript, jQuery, AJAX, HTML/CSS, and experience with refactoring to modern frameworks. Patience with legacy code essential."
+  },
+  {
+    "id": 155,
+    "title": "IT Recruitment Coordinator",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Human Resources",
+    "description": "Looking for an IT recruitment coordinator with experience in scheduling interviews, candidate sourcing (LinkedIn, job boards), offer letter preparation, and onboarding. Knowledge of ATS (Greenhouse) preferred."
+  },
+  {
+    "id": 156,
+    "title": "Odoo ERP Developer",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Enterprise Software",
+    "description": "Seeking an Odoo developer with Python, Odoo ORM, XML views, QWeb reports, custom module development, and integration with third-party APIs. Experience with Odoo 15/16 and community edition."
+  },
+  {
+    "id": 157,
+    "title": "IT Risk & Compliance Intern",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Internship for recent graduates in IT/Cybersecurity. Learn about ISO 27001, risk assessments, policy documentation, and audit support. Basic understanding of networking and security concepts required."
+  },
+  {
+    "id": 158,
+    "title": "Selenium Test Automation Engineer",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Looking for a Selenium automation engineer with Java or Python, TestNG/JUnit, page object model, cross-browser testing, and CI/CD integration (Jenkins). Experience with Dockerized Selenium Grid."
+  },
+  {
+    "id": 159,
+    "title": "IT Operations Analyst",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT Operations",
+    "description": "Seeking an IT Operations analyst to monitor systems, respond to alerts, perform health checks, and escalate issues. Experience with SolarWinds, PRTG, or Nagios. Rotational shifts required."
+  },
+  {
+    "id": 160,
+    "title": "Headless CMS Developer (Contentful)",
+    "company": "Yomari Inc",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a developer with Contentful experience, GraphQL/REST APIs, webhooks, and frontend integration (Next.js/Gatsby). Contentful certification and experience with migrations from legacy CMS."
+  },
+  {
+    "id": 161,
+    "title": "IT Financial Analyst",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Seeking an IT financial analyst to manage software budgets, cloud cost optimization (FinOps), ROI analysis for IT projects, and vendor invoice reconciliation. Experience with AWS Cost Explorer."
+  },
+  {
+    "id": 162,
+    "title": "Apache Spark Developer",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Engineering",
+    "description": "Looking for a Spark developer with Scala or PySpark, RDD/DataFrame APIs, Spark SQL, optimization techniques (broadcast joins, partitioning), and experience with Delta Lake or Hive."
+  },
+  {
+    "id": 163,
+    "title": "IT Asset Management Coordinator",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Seeking an IT Asset Management coordinator to track software licenses, hardware leases, compliance audits, and disposal. Experience with FlexNet or Snow License Manager preferred."
+  },
+  {
+    "id": 164,
+    "title": "JAMstack Developer",
+    "company": "Sochware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Looking for a JAMstack developer with experience in static site generators (Hugo, Eleventy), headless CMS (Decap CMS, Strapi), CDN deployment (Netlify/Vercel), and serverless functions."
+  },
+  {
+    "id": 165,
+    "title": "IT Disaster Recovery Specialist",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT Continuity",
+    "description": "Seeking a DR specialist to design and test recovery plans (RTO/RPO), backup strategies (Veeam, Commvault), failover automation, and conduct tabletop exercises. CBCP certification is a plus."
+  },
+  {
+    "id": 166,
+    "title": "Crystal Reports Developer",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Reporting",
+    "description": "Looking for a Crystal Reports developer with experience in SQL (stored procedures), parameterized reports, subreports, and integration with .NET applications. Knowledge of SAP BusinessObjects."
+  },
+  {
+    "id": 167,
+    "title": "IT Trainer (Cloud Computing)",
+    "company": "Nepal College of Information Technology",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Seeking a cloud computing trainer to teach AWS or Azure fundamentals, EC2, S3, IAM, and basic DevOps. Industry certification (AWS CCP or Azure Fundamentals) and teaching experience required."
+  },
+  {
+    "id": 168,
+    "title": "Remote IT Support (VPN Specialist)",
+    "company": "Deerwalk Services",
+    "location": "Remote (Nepal)",
+    "domain": "Technical Support",
+    "description": "Looking for remote IT support with expertise in VPN troubleshooting (WireGuard, OpenVPN, AnyConnect), remote desktop tools (TeamViewer, AnyDesk), and user authentication issues."
+  },
+  {
+    "id": 169,
+    "title": "WebRTC Developer",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Real-time Communication",
+    "description": "Seeking a WebRTC developer for video/audio calling applications. Requires JavaScript, STUN/TURN servers, signaling (Socket.io), peer connection management, and media stream handling."
+  },
+  {
+    "id": 170,
+    "title": "IT Quality Assurance Lead",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Looking for a QA Lead with 5+ years experience, test strategy, team management, automation frameworks (Selenium/Cypress), performance testing (JMeter), and defect lifecycle. ISTQB Advanced preferred."
+  },
+  {
+    "id": 171,
+    "title": "Bash/PowerShell Scripting Specialist",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Automation",
+    "description": "Seeking a scripting specialist to automate IT tasks (backups, log rotation, user provisioning). Experience with Bash (Linux) and PowerShell (Windows), regular expressions, and task schedulers (cron/Task Scheduler)."
+  },
+  {
+    "id": 172,
+    "title": "IT Service Catalog Manager",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "IT Service Management",
+    "description": "Looking for a Service Catalog manager to define and maintain IT services, request workflows, SLAs, and user portals in ServiceNow. Experience with Service Catalog module required."
+  },
+  {
+    "id": 173,
+    "title": "Magento 2 Developer",
+    "company": "Websurfer Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "E-commerce",
+    "description": "Seeking a Magento 2 developer with PHP, UI components, Knockout.js, GraphQL, module development, and performance optimization. Experience with Adobe Commerce Cloud and payment integrations."
+  },
+  {
+    "id": 174,
+    "title": "IT Procurement Assistant",
+    "company": "Bajra Technologies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Looking for an IT procurement assistant to process purchase orders, track deliveries, manage vendor communication, and maintain inventory spreadsheet. Bachelor's degree in management or IT."
+  },
+  {
+    "id": 175,
+    "title": "SonarQube Administrator",
+    "company": "Danphe Software Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Seeking a SonarQube admin to manage code quality gates, integrate with CI/CD pipelines, configure quality profiles, and analyze technical debt. Experience with SonarQube branching and plugins."
+  },
+  {
+    "id": 176,
+    "title": "IT Training Coordinator",
+    "company": "NCIT",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Looking for a training coordinator to schedule IT courses, manage trainers, handle student enrollment, and coordinate certification exams. Experience with LMS (Moodle, Canvas) is a plus."
+  },
+  {
+    "id": 177,
+    "title": "Cloud Migration Specialist",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cloud",
+    "description": "Seeking a cloud migration specialist to move on-prem workloads to AWS/Azure. Experience with discovery tools (CloudEndure, Azure Migrate), rehost/refactor strategies, and cutover planning."
+  },
+  {
+    "id": 178,
+    "title": "IT Support for ERP System",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Looking for an ERP support specialist for Tally or SAP Business One. Experience with troubleshooting, user access management, data integrity, and training end-users. Accounting knowledge is a plus."
+  },
+  {
+    "id": 179,
+    "title": "Postman API Tester",
+    "company": "Insight Workshop",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Assurance",
+    "description": "Seeking an API tester proficient in Postman, Newman CLI, collection runners, environment variables, pre-request scripts, and test automation (Chai assertions). Experience with API mocking."
+  },
+  {
+    "id": 180,
+    "title": "IT Contract Manager",
+    "company": "Verisk Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Legal",
+    "description": "Looking for an IT contract manager to draft, review, and negotiate software licenses, service agreements, NDAs, and data processing agreements. Background in IT law or paralegal experience."
+  },
+  {
+    "id": 181,
+    "title": "GraphQL Federation Specialist",
+    "company": "Yomari Inc",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a GraphQL federation expert to build Apollo Federation gateway. Experience with subgraph development (Node.js/Java), entity resolution, composition, and Apollo Studio monitoring."
+  },
+  {
+    "id": 182,
+    "title": "IT Benchmarking Analyst",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Consulting",
+    "description": "Looking for an IT benchmarking analyst to compare software development metrics (velocity, defect rates, cycle time) against industry standards. Experience with JIRA dashboards and Power BI reporting."
+  },
+  {
+    "id": 183,
+    "title": "Terraform Module Developer",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Seeking a Terraform module developer to build reusable infrastructure modules for AWS. Experience with module composition, versioning, testing (Terratest), and private module registry."
+  },
+  {
+    "id": 184,
+    "title": "IT Communications Specialist",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Communications",
+    "description": "Looking for an IT communications specialist to write internal newsletters, outage notifications, change announcements, and IT policy documentation. Experience with internal communication tools (Slack, MS Teams)."
+  },
+  {
+    "id": 185,
+    "title": "Arduino IoT Prototyper",
+    "company": "Axial",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hardware",
+    "description": "Seeking an Arduino prototyper to build proof-of-concept IoT devices. Experience with sensors (temperature, motion, gas), actuators, WiFi/Bluetooth modules, and basic cloud integration (MQTT, Blynk)."
+  },
+  {
+    "id": 186,
+    "title": "IT Security Awareness Trainer",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Cybersecurity",
+    "description": "Looking for a security awareness trainer to conduct phishing simulations, create training modules, and report metrics. Experience with KnowBe4 or similar platforms. Strong presentation skills."
+  },
+  {
+    "id": 187,
+    "title": "Software License Compliance Analyst",
+    "company": "Cotiviti Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Compliance",
+    "description": "Seeking a software license compliance analyst to audit usage of Microsoft, Adobe, and other enterprise software. Experience with SAM tools (Snow, Flexera) and true-up calculations."
+  },
+  {
+    "id": 188,
+    "title": "IT Knowledge Base Manager",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Knowledge Management",
+    "description": "Looking for a knowledge base manager to organize IT documentation, create how-to articles, maintain Confluence spaces, and ensure content freshness. Experience with technical writing."
+  },
+  {
+    "id": 189,
+    "title": "Electronics Repair Technician",
+    "company": "Mercantile Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hardware",
+    "description": "Seeking an electronics repair technician for laptops, desktops, and printers. Experience with motherboard troubleshooting, soldering, component-level repair, and replacement of parts."
+  },
+  {
+    "id": 190,
+    "title": "IT Vendor Risk Analyst",
+    "company": "Prabhu Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Risk Management",
+    "description": "Looking for a vendor risk analyst to assess third-party IT vendors, conduct security questionnaires, review SOC2 reports, and maintain risk register. Knowledge of supply chain security."
+  },
+  {
+    "id": 191,
+    "title": "Low-code Developer (Mendix)",
+    "company": "Spark Tech Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Software Development",
+    "description": "Seeking a Mendix developer with experience in domain modeling, microflows, nanoflows, and integrations. Mendix Rapid Developer certification preferred. Knowledge of Java actions is a plus."
+  },
+  {
+    "id": 192,
+    "title": "IT Dashboard Developer (Power BI)",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Visualization",
+    "description": "Looking for a Power BI developer to create IT operations dashboards (incident trends, SLA compliance, server health). Experience with DAX, Power Query, and publishing to Power BI Service."
+  },
+  {
+    "id": 193,
+    "title": "ITSM Process Owner (Incident Management)",
+    "company": "CloudFactory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT Service Management",
+    "description": "Seeking an ITSM process owner for Incident Management. Experience defining workflows, SLAs, escalation matrix, major incident process, and CSI. ITIL Intermediate certification required."
+  },
+  {
+    "id": 194,
+    "title": "Docker Image Optimizer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "DevOps",
+    "description": "Looking for a Docker expert to reduce image sizes, implement multi-stage builds, layer caching, and security scanning (Docker Bench, Trivy). Experience with distroless images and slim tools."
+  },
+  {
+    "id": 195,
+    "title": "IT Expense Analyst",
+    "company": "YoungInnovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Seeking an IT expense analyst to track cloud spend (AWS/Azure), software subscriptions, and hardware budgets. Experience with cloud cost management tools (CloudHealth, Vantage) and forecasting."
+  },
+  {
+    "id": 196,
+    "title": "Firewall Engineer (Palo Alto)",
+    "company": "Vianet Communications",
+    "location": "Kathmandu, Nepal",
+    "domain": "Networking",
+    "description": "Looking for a Palo Alto firewall engineer with experience in security policies, NAT, GlobalProtect VPN, threat prevention, URL filtering, and Panorama management. PCNSE certification preferred."
+  },
+  {
+    "id": 197,
+    "title": "IT Onboarding Specialist",
+    "company": "Deerwalk Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT Support",
+    "description": "Seeking an IT onboarding specialist to set up laptops, accounts (Microsoft 365, GitHub, JIRA), and conduct new hire IT orientation. Experience with automated onboarding scripts (Intune, JAMF)."
+  },
+  {
+    "id": 198,
+    "title": "Open Source Contributor Manager",
+    "company": "Nepware",
+    "location": "Kathmandu, Nepal",
+    "domain": "Open Source",
+    "description": "Looking for a manager to coordinate company's open source contributions, manage GitHub repositories, review pull requests, and engage with external contributors. Experience with open source governance."
+  },
+  {
+    "id": 199,
+    "title": "IT Sustainability Analyst",
+    "company": "Fusemachines Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sustainability",
+    "description": "Seeking an IT sustainability analyst to measure carbon footprint of cloud usage, recommend green computing practices, and report on e-waste management. Knowledge of cloud sustainability tools (AWS Carbon Footprint)."
+  },
+  {
+    "id": 200,
+    "title": "Technical Support for Fintech",
+    "company": "Khalti Digital Wallet",
+    "location": "Kathmandu, Nepal",
+    "domain": "Technical Support",
+    "description": "Looking for a fintech support specialist to handle payment gateway queries, transaction disputes, API integration issues, and UAT testing. Knowledge of banking APIs and PCI DSS basics."
+  },
+  {
+    "id": 201,
+    "title": "Digital Marketing Executive",
+    "company": "Daraz Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Marketing",
+    "description": "Manage social media campaigns, SEO/SEM strategies, and content creation for e-commerce platforms.",
+    "responsibilities": "Analyze market trends, coordinate with vendors for promotional events, and report on ROI."
+  },
+  {
+    "id": 202,
+    "title": "Human Resources Officer",
+    "company": "Chaudhary Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "HR & Administration",
+    "description": "Oversee recruitment, onboarding, and employee engagement initiatives for a multinational conglomerate.",
+    "responsibilities": "Maintain HRIS records, organize training sessions, and ensure compliance with labor laws."
+  },
+  {
+    "id": 203,
+    "title": "Financial Analyst",
+    "company": "Nabil Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Analyze financial data, prepare budget forecasts, and support investment decisions.",
+    "responsibilities": "Conduct market research, monitor cash flow, and assist in audit preparations."
+  },
+  {
+    "id": 204,
+    "title": "Content Writer (Nepali/English)",
+    "company": "Kantipur Media Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Media & Communications",
+    "description": "Write compelling articles, blogs, and social media captions in both Nepali and English.",
+    "responsibilities": "Conduct interviews, fact-check data, and manage editorial calendars."
+  },
+  {
+    "id": 205,
+    "title": "Operations Manager",
+    "company": "Foodmandu",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Oversee daily delivery logistics, vendor management, and supply chain efficiency.",
+    "responsibilities": "Optimize delivery routes, manage rider teams, and handle customer escalation issues."
+  },
+  {
+    "id": 206,
+    "title": "Customer Care Specialist",
+    "company": "Ncell Pvt. Ltd.",
+    "location": "Kathmandu, Nepal",
+    "domain": "Customer Service",
+    "description": "Handle customer inquiries, billing disputes, and service activations for telecom services.",
+    "responsibilities": "Maintain call logs, resolve complaints via CRM, and upsell value-added services."
+  },
+  {
+    "id": 207,
+    "title": "Business Development Officer",
+    "company": "eSewa",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales & Business",
+    "description": "Identify new business opportunities and partnerships for digital payment solutions.",
+    "responsibilities": "Build client relationships, negotiate contracts, and expand merchant networks."
+  },
+  {
+    "id": 208,
+    "title": "Graphic Designer",
+    "company": "Himalayan Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Creative Arts",
+    "description": "Design marketing collateral, digital ads, and branding materials for banking products.",
+    "responsibilities": "Use Adobe Creative Suite, maintain brand consistency, and create visual content for social media."
+  },
+  {
+    "id": 209,
+    "title": "Procurement Officer",
+    "company": "Unilever Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Supply Chain",
+    "description": "Manage sourcing of raw materials, negotiate with suppliers, and ensure inventory levels.",
+    "responsibilities": "Evaluate vendor performance, prepare purchase orders, and coordinate with logistics."
+  },
+  {
+    "id": 210,
+    "title": "Quality Assurance (QA) Tester (Manual)",
+    "company": "F1Soft International",
+    "location": "Kathmandu, Nepal",
+    "domain": "Quality Control",
+    "description": "Conduct manual testing of mobile apps and web portals to ensure user experience quality.",
+    "responsibilities": "Write test cases, report bugs, and perform regression testing."
+  },
+  {
+    "id": 211,
+    "title": "Project Coordinator",
+    "company": "SOS Children's Village Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Project Management",
+    "description": "Coordinate NGO projects, donor reporting, and field activities for child welfare.",
+    "responsibilities": "Track project budgets, schedule meetings, and prepare status reports."
+  },
+  {
+    "id": 212,
+    "title": "Compliance Officer",
+    "company": "Nepal Insurance Company",
+    "location": "Kathmandu, Nepal",
+    "domain": "Legal & Compliance",
+    "description": "Ensure regulatory compliance, KYC checks, and internal policy audits.",
+    "responsibilities": "Liaise with regulatory bodies, update compliance manuals, and conduct staff training."
+  },
+  {
+    "id": 213,
+    "title": "E-commerce Category Manager",
+    "company": "Sastodeal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Retail",
+    "description": "Oversee product categories, pricing strategies, and inventory management for the online store.",
+    "responsibilities": "Analyze sales data, manage seller relationships, and plan promotional campaigns."
+  },
+  {
+    "id": 214,
+    "title": "Interior Designer",
+    "company": "Shakti Construction",
+    "location": "Pokhara, Nepal",
+    "domain": "Design",
+    "description": "Create functional and aesthetic interior designs for residential and commercial spaces.",
+    "responsibilities": "Produce 2D/3D drawings, select materials, and supervise installation."
+  },
+  {
+    "id": 215,
+    "title": "Warehouse Supervisor",
+    "company": "Bhatbhateni Supermarket",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Manage warehouse operations, inventory control, and logistics coordination.",
+    "responsibilities": "Supervise staff, organize stock, and ensure safety standards."
+  },
+  {
+    "id": 216,
+    "title": "Public Relations Officer",
+    "company": "Yeti Airlines",
+    "location": "Kathmandu, Nepal",
+    "domain": "Communications",
+    "description": "Manage media relations, press releases, and crisis communication for the airline.",
+    "responsibilities": "Organize press events, craft messaging, and monitor media coverage."
+  },
+  {
+    "id": 217,
+    "title": "Tax Consultant",
+    "company": "KPMG Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Provide tax advisory services, prepare tax returns, and assist with tax planning.",
+    "responsibilities": "Advise clients on tax regulations, handle audits, and prepare reports."
+  },
+  {
+    "id": 218,
+    "title": "Education Counselor",
+    "company": "Ace Institute of Management",
+    "location": "Kathmandu, Nepal",
+    "domain": "Education",
+    "description": "Guide students on career paths, university admissions, and scholarship opportunities.",
+    "responsibilities": "Conduct career counseling sessions, maintain student records, and liaison with universities."
+  },
+  {
+    "id": 219,
+    "title": "Brand Manager",
+    "company": "CG Foods",
+    "location": "Kathmandu, Nepal",
+    "domain": "Marketing",
+    "description": "Manage brand positioning, marketing campaigns, and product launches for FMCG products.",
+    "responsibilities": "Conduct market research, oversee advertising, and manage brand budgets."
+  },
+  {
+    "id": 220,
+    "title": "Data Entry Operator",
+    "company": "Central Bureau of Statistics",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Enter census and survey data into databases, ensuring accuracy and confidentiality.",
+    "responsibilities": "Validate data, maintain digital records, and generate basic reports."
+  },
+  {
+    "id": 221,
+    "title": "Sales Representative (Pharmaceutical)",
+    "company": "Lomus Pharmaceuticals",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Promote medical products to hospitals, clinics, and pharmacies.",
+    "responsibilities": "Build relationships with doctors, manage territory sales, and meet targets."
+  },
+  {
+    "id": 222,
+    "title": "Front Desk Officer",
+    "company": "The Everest Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage front office operations, guest check-ins, and reservations.",
+    "responsibilities": "Handle guest queries, coordinate with housekeeping, and manage billing."
+  },
+  {
+    "id": 223,
+    "title": "Social Media Manager",
+    "company": "Muncha Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Digital Media",
+    "description": "Manage all social media platforms, create content calendars, and engage with audiences.",
+    "responsibilities": "Monitor trends, run ad campaigns, and track performance metrics."
+  },
+  {
+    "id": 224,
+    "title": "Accountant",
+    "company": "Deloitte Consulting Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Maintain books of accounts, prepare financial statements, and manage tax filings.",
+    "responsibilities": "Reconcile bank statements, handle payroll, and assist in audits."
+  },
+  {
+    "id": 225,
+    "title": "Market Research Analyst",
+    "company": "Gallup Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Research",
+    "description": "Design surveys, analyze consumer data, and prepare reports for clients.",
+    "responsibilities": "Collect data via field work, use statistical software, and present findings."
+  },
+  {
+    "id": 226,
+    "title": "Training & Development Specialist",
+    "company": "United Nations Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Human Resources",
+    "description": "Design and implement training programs for UN staff and partner NGOs.",
+    "responsibilities": "Assess training needs, develop modules, and evaluate program effectiveness."
+  },
+  {
+    "id": 227,
+    "title": "Event Planner",
+    "company": "A-One Event Management",
+    "location": "Pokhara, Nepal",
+    "domain": "Event Management",
+    "description": "Plan and execute corporate events, weddings, and promotional activities.",
+    "responsibilities": "Coordinate with vendors, manage budgets, and oversee onsite logistics."
+  },
+  {
+    "id": 228,
+    "title": "Risk Management Officer",
+    "company": "Nepal Credit & Commerce Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Assess financial risks, recommend mitigations, and monitor risk exposure.",
+    "responsibilities": "Conduct stress tests, prepare risk reports, and update policies."
+  },
+  {
+    "id": 229,
+    "title": "Translator (Nepali-English)",
+    "company": "British Council Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Language Services",
+    "description": "Translate official documents, educational materials, and website content.",
+    "responsibilities": "Ensure linguistic accuracy, maintain glossaries, and proofread translations."
+  },
+  {
+    "id": 230,
+    "title": "Logistics Coordinator",
+    "company": "DHL Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Logistics",
+    "description": "Coordinate shipping, customs clearance, and delivery scheduling.",
+    "responsibilities": "Track shipments, manage documentation, and coordinate with freight forwarders."
+  },
+  {
+    "id": 231,
+    "title": "UI/UX Designer",
+    "company": "Leapfrog Technology",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Design intuitive user interfaces for mobile and web applications.",
+    "responsibilities": "Conduct user research, create wireframes, and collaborate with developers."
+  },
+  {
+    "id": 232,
+    "title": "Bank Teller",
+    "company": "Nepal Bank Limited",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Handle cash transactions, deposit/withdrawal processing, and customer service.",
+    "responsibilities": "Count cash, manage teller audits, and assist customers with basic banking queries."
+  },
+  {
+    "id": 233,
+    "title": "Agriculture Field Officer",
+    "company": "National Tea & Coffee Development Board",
+    "location": "Jhapa, Nepal",
+    "domain": "Agriculture",
+    "description": "Work with farmers on tea/coffee cultivation, pest management, and sustainability.",
+    "responsibilities": "Conduct field visits, provide technical guidance, and organize training."
+  },
+  {
+    "id": 234,
+    "title": "Legal Assistant",
+    "company": "Pioneer Law Firm",
+    "location": "Kathmandu, Nepal",
+    "domain": "Legal",
+    "description": "Assist lawyers with case research, drafting legal documents, and client communication.",
+    "responsibilities": "Organize case files, attend court hearings, and prepare briefs."
+  },
+  {
+    "id": 235,
+    "title": "Sustainability Specialist",
+    "company": "WWF Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Environment",
+    "description": "Develop sustainability programs, monitor environmental impacts, and report on conservation efforts.",
+    "responsibilities": "Coordinate with communities, prepare grant proposals, and analyze ecological data."
+  },
+  {
+    "id": 236,
+    "title": "Executive Assistant",
+    "company": "World Bank Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Manage executive calendars, travel arrangements, and meeting coordination.",
+    "responsibilities": "Handle confidential documents, process expense reports, and act as liaison."
+  },
+  {
+    "id": 237,
+    "title": "Tourism Marketing Officer",
+    "company": "Nepal Tourism Board",
+    "location": "Kathmandu, Nepal",
+    "domain": "Tourism",
+    "description": "Promote Nepal as a travel destination through global marketing campaigns.",
+    "responsibilities": "Manage promotional materials, attend travel fairs, and manage online presence."
+  },
+  {
+    "id": 238,
+    "title": "Stock Broker / Dealer",
+    "company": "Nepal Stock Exchange (NEPSE)",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Facilitate buying and selling of securities for clients and manage portfolios.",
+    "responsibilities": "Execute trades, analyze market trends, and advise clients."
+  },
+  {
+    "id": 239,
+    "title": "Caregiver / Health Assistant",
+    "company": "Patan Hospital",
+    "location": "Lalitpur, Nepal",
+    "domain": "Healthcare",
+    "description": "Provide basic patient care, assist nurses, and manage ward logistics.",
+    "responsibilities": "Monitor patient vitals, assist in daily activities, and maintain hygiene."
+  },
+  {
+    "id": 240,
+    "title": "Sourcing Specialist (Garments)",
+    "company": "Garment Industries Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Supply Chain",
+    "description": "Source fabric and raw materials for garment production, manage supplier relations.",
+    "responsibilities": "Negotiate prices, manage quality control, and track inventory."
+  },
+  {
+    "id": 241,
+    "title": "Insurance Agent",
+    "company": "Nepal Life Insurance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Sell life and health insurance policies to individuals and groups.",
+    "responsibilities": "Build client base, process applications, and manage renewals."
+  },
+  {
+    "id": 242,
+    "title": "Microfinance Loan Officer",
+    "company": "Microfinance Development Bank",
+    "location": "Butwal, Nepal",
+    "domain": "Banking",
+    "description": "Disburse small loans to rural communities and monitor repayments.",
+    "responsibilities": "Conduct appraisals, collect installments, and organize group meetings."
+  },
+  {
+    "id": 243,
+    "title": "Archivist",
+    "company": "National Archives Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Preserve and catalog historical documents, photographs, and artifacts.",
+    "responsibilities": "Digitize records, maintain preservation standards, and assist researchers."
+  },
+  {
+    "id": 244,
+    "title": "Production Supervisor (Beverages)",
+    "company": "Coca-Cola Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Supervise beverage production lines, ensure quality standards, and manage staff.",
+    "responsibilities": "Monitor machinery, track production targets, and enforce safety protocols."
+  },
+  {
+    "id": 245,
+    "title": "E-Learning Content Developer",
+    "company": "Open Learning Exchange Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Develop interactive digital content for primary and secondary education.",
+    "responsibilities": "Create animations, quizzes, and storyboards for learning platforms."
+  },
+  {
+    "id": 246,
+    "title": "Air Ticketing Officer",
+    "company": "International Travel Agency",
+    "location": "Kathmandu, Nepal",
+    "domain": "Tourism",
+    "description": "Book flights, issue tickets, and advise tourists on travel itineraries.",
+    "responsibilities": "Use GDS systems (Amadeus), manage reservations, and assist with visa queries."
+  },
+  {
+    "id": 247,
+    "title": "Mechanical Procurement Engineer (Non-IT)",
+    "company": "Gorkha Steel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Supply Chain",
+    "description": "Procure heavy machinery and spare parts for manufacturing plants.",
+    "responsibilities": "Technical evaluation, vendor identification, and contract negotiation."
+  },
+  {
+    "id": 248,
+    "title": "Yoga Instructor",
+    "company": "Arogya Wellness Center",
+    "location": "Pokhara, Nepal",
+    "domain": "Wellness",
+    "description": "Lead yoga classes, teach meditation, and promote holistic health.",
+    "responsibilities": "Design class routines, ensure safety, and provide wellness advice."
+  },
+  {
+    "id": 249,
+    "title": "NGO Program Officer",
+    "company": "Plan International Nepal",
+    "location": "Surkhet, Nepal",
+    "domain": "Social Work",
+    "description": "Implement community development programs focused on children and women.",
+    "responsibilities": "Report to donors, manage field staff, and monitor program impact."
+  },
+  {
+    "id": 250,
+    "title": "Retail Store Manager",
+    "company": "Bigmart Retail",
+    "location": "Kathmandu, Nepal",
+    "domain": "Retail",
+    "description": "Manage store operations, sales targets, and customer service.",
+    "responsibilities": "Staff management, inventory control, and visual merchandising."
+  },
+  {
+    "id": 251,
+    "title": "Copy Editor",
+    "company": "Himalayan Times",
+    "location": "Kathmandu, Nepal",
+    "domain": "Media",
+    "description": "Edit and proofread news articles, features, and opinion pieces.",
+    "responsibilities": "Ensure grammar, style consistency, and factual accuracy."
+  },
+  {
+    "id": 252,
+    "title": "Lab Technician (Food Science)",
+    "company": "National Food Laboratory",
+    "location": "Kathmandu, Nepal",
+    "domain": "Science",
+    "description": "Test food samples for quality, additives, and contamination.",
+    "responsibilities": "Prepare reports, maintain lab equipment, and calibrate instruments."
+  },
+  {
+    "id": 253,
+    "title": "Career Counselor",
+    "company": "Education Consultancy Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Education",
+    "description": "Advise students on study abroad options, scholarships, and career planning.",
+    "responsibilities": "Process applications, prepare students for interviews, and host orientation sessions."
+  },
+  {
+    "id": 254,
+    "title": "Administrative Manager",
+    "company": "Nepal Red Cross Society",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Manage office operations, HR functions, and administrative support.",
+    "responsibilities": "Oversee procurement, manage facilities, and coordinate logistics."
+  },
+  {
+    "id": 255,
+    "title": "Digital Ad Specialist",
+    "company": "Mero Ads",
+    "location": "Kathmandu, Nepal",
+    "domain": "Digital Marketing",
+    "description": "Manage Google Ads, Facebook Ads, and programmatic advertising for clients.",
+    "responsibilities": "Optimize campaigns, analyze ROAS, and generate performance reports."
+  },
+  {
+    "id": 256,
+    "title": "Quantity Surveyor",
+    "company": "Civil Construction Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Construction",
+    "description": "Calculate construction costs, material quantities, and project timelines.",
+    "responsibilities": "Prepare BOQs, tender documents, and assist in cost estimation."
+  },
+  {
+    "id": 257,
+    "title": "Flight Attendant",
+    "company": "Himalaya Airlines",
+    "location": "Kathmandu, Nepal",
+    "domain": "Aviation",
+    "description": "Ensure safety and comfort of passengers during flights.",
+    "responsibilities": "Conduct safety demos, serve meals, and handle emergency situations."
+  },
+  {
+    "id": 258,
+    "title": "General Manager",
+    "company": "Soaltee Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Management",
+    "description": "Oversee overall hotel operations, strategic planning, and profitability.",
+    "responsibilities": "Lead department heads, manage budgets, and enhance guest experience."
+  },
+  {
+    "id": 259,
+    "title": "Biostatistician",
+    "company": "Tribhuvan University Hospital",
+    "location": "Kathmandu, Nepal",
+    "domain": "Data Analytics",
+    "description": "Analyze medical data for research, clinical trials, and epidemiological studies.",
+    "responsibilities": "Use SPSS/R, write reports, and collaborate with doctors."
+  },
+  {
+    "id": 260,
+    "title": "Recruiter (Non-IT)",
+    "company": "DiverseHR Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Human Resources",
+    "description": "Headhunt talent for finance, sales, and hospitality roles.",
+    "responsibilities": "Source candidates, conduct interviews, and manage onboarding."
+  },
+  {
+    "id": 261,
+    "title": "Inventory Planner",
+    "company": "Nepal Electronics",
+    "location": "Kathmandu, Nepal",
+    "domain": "Supply Chain",
+    "description": "Plan inventory levels, forecast demand, and manage stockouts.",
+    "responsibilities": "Coordinate with sales and procurement to balance inventory."
+  },
+  {
+    "id": 262,
+    "title": "Community Organizer",
+    "company": "Habitat for Humanity Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Social Work",
+    "description": "Mobilize communities for housing projects and advocacy.",
+    "responsibilities": "Organize meetings, conduct awareness campaigns, and manage volunteers."
+  },
+  {
+    "id": 263,
+    "title": "Business Analyst (Finance)",
+    "company": "KIST Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Analyze business performance, market trends, and profitability.",
+    "responsibilities": "Prepare dashboards, identify cost-saving opportunities, and support decision making."
+  },
+  {
+    "id": 264,
+    "title": "School Principal",
+    "company": "St. Mary's School",
+    "location": "Lalitpur, Nepal",
+    "domain": "Education",
+    "description": "Lead school administration, curriculum oversight, and staff management.",
+    "responsibilities": "Implement educational policies, manage budgets, and foster a positive learning environment."
+  },
+  {
+    "id": 265,
+    "title": "Audit Assistant",
+    "company": "Ernst & Young Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Assist in external and internal audits for various corporate clients.",
+    "responsibilities": "Review accounts, prepare working papers, and draft audit reports."
+  },
+  {
+    "id": 266,
+    "title": "Medical Billing Specialist",
+    "company": "Norvic Hospital",
+    "location": "Kathmandu, Nepal",
+    "domain": "Healthcare Administration",
+    "description": "Handle medical claims, insurance billing, and patient financial services.",
+    "responsibilities": "Code procedures, submit claims, and follow up on denials."
+  },
+  {
+    "id": 267,
+    "title": "Fashion Designer",
+    "company": "Nepal Fashion House",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Design traditional and contemporary clothing lines.",
+    "responsibilities": "Sketch designs, source textiles, and oversee production."
+  },
+  {
+    "id": 268,
+    "title": "Warehouse Picker",
+    "company": "Sastodeal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Pick and pack items for e-commerce orders accurately.",
+    "responsibilities": "Manage stock rotation, maintain cleanliness, and prepare packages for shipping."
+  },
+  {
+    "id": 269,
+    "title": "Visa Counselor",
+    "company": "Student Abroad Consultancy",
+    "location": "Kathmandu, Nepal",
+    "domain": "Consulting",
+    "description": "Guide students on visa application processes and documentation.",
+    "responsibilities": "Verify documents, conduct mock interviews, and track application status."
+  },
+  {
+    "id": 270,
+    "title": "Hydropower Project Administrator",
+    "company": "Nepal Electricity Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Provide administrative support for hydropower construction projects.",
+    "responsibilities": "Manage site offices, handle land acquisition paperwork, and coordinate meetings."
+  },
+  {
+    "id": 271,
+    "title": "Food & Beverage Manager",
+    "company": "Hyatt Regency Kathmandu",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage restaurant and bar operations, menu planning, and customer satisfaction.",
+    "responsibilities": "Oversee staff training, manage inventory, and ensure health standards."
+  },
+  {
+    "id": 272,
+    "title": "Legal Advisor",
+    "company": "Ministry of Finance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Legal",
+    "description": "Advise government on legal matters, draft legislation, and review contracts.",
+    "responsibilities": "Conduct legal research, prepare opinions, and assist in dispute resolution."
+  },
+  {
+    "id": 273,
+    "title": "Public Health Officer",
+    "company": "WHO Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Healthcare",
+    "description": "Work on public health programs, disease prevention, and health education.",
+    "responsibilities": "Implement immunization campaigns, conduct surveys, and prepare reports."
+  },
+  {
+    "id": 274,
+    "title": "Telemarketing Executive",
+    "company": "SmartPay Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Make outbound calls to promote digital payment products.",
+    "responsibilities": "Generate leads, handle objections, and maintain call logs."
+  },
+  {
+    "id": 275,
+    "title": "Secretary (Corporate)",
+    "company": "Siddhartha Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Provide high-level administrative support to the CEO and board.",
+    "responsibilities": "Manage board meetings, take minutes, and handle confidential correspondence."
+  },
+  {
+    "id": 276,
+    "title": "Textile Designer",
+    "company": "Nepal Handloom",
+    "location": "Patan, Nepal",
+    "domain": "Design",
+    "description": "Design patterns for handwoven textiles and carpets.",
+    "responsibilities": "Create weaving patterns, select yarn colors, and supervise production quality."
+  },
+  {
+    "id": 277,
+    "title": "Policy Analyst",
+    "company": "ICIMOD",
+    "location": "Kathmandu, Nepal",
+    "domain": "Research",
+    "description": "Analyze environmental policies, climate change strategies, and sustainable development.",
+    "responsibilities": "Write policy briefs, conduct stakeholder interviews, and present findings."
+  },
+  {
+    "id": 278,
+    "title": "Showroom Manager",
+    "company": "Honda Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Manage vehicle showroom, sales targets, and customer experience.",
+    "responsibilities": "Lead sales staff, maintain inventory, and oversee after-sales service."
+  },
+  {
+    "id": 279,
+    "title": "Nutritionist",
+    "company": "Patan Nutrition Center",
+    "location": "Lalitpur, Nepal",
+    "domain": "Healthcare",
+    "description": "Provide dietary advice to patients, plan meals, and conduct nutrition workshops.",
+    "responsibilities": "Assess nutritional needs, track patient progress, and create educational materials."
+  },
+  {
+    "id": 280,
+    "title": "Export Documentation Officer",
+    "company": "Nepal Tea Exporters",
+    "location": "Kathmandu, Nepal",
+    "domain": "Logistics",
+    "description": "Handle shipping documents, export licenses, and customs clearance for tea exports.",
+    "responsibilities": "Coordinate with banks for LCs, prepare trade documents, and track shipments."
+  },
+  {
+    "id": 281,
+    "title": "Customer Success Manager",
+    "company": "Cloud Factory Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Customer Service",
+    "description": "Ensure customer satisfaction, renewals, and upselling for SaaS products.",
+    "responsibilities": "Onboard clients, conduct check-ins, and resolve escalations."
+  },
+  {
+    "id": 282,
+    "title": "Radio Jockey",
+    "company": "Hits FM Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Media",
+    "description": "Host radio shows, engage listeners, and manage playlists.",
+    "responsibilities": "Interview guests, create content, and run promotional contests."
+  },
+  {
+    "id": 283,
+    "title": "Lab Assistant (Chemistry)",
+    "company": "Nepal Chemical Institute",
+    "location": "Kathmandu, Nepal",
+    "domain": "Science",
+    "description": "Assist in chemical experiments, maintain lab inventory, and prepare reagents.",
+    "responsibilities": "Clean equipment, record data, and assist faculty."
+  },
+  {
+    "id": 284,
+    "title": "Business Development Manager",
+    "company": "Ncell Corporate",
+    "location": "Kathmandu, Nepal",
+    "domain": "Sales",
+    "description": "Develop new corporate accounts and B2B relationships.",
+    "responsibilities": "Strategic planning, contract drafting, and revenue growth."
+  },
+  {
+    "id": 285,
+    "title": "Receptionist",
+    "company": "Max Hospital",
+    "location": "Kathmandu, Nepal",
+    "domain": "Administration",
+    "description": "Manage patient check-ins, appointments, and general inquiries.",
+    "responsibilities": "Maintain records, handle phone calls, and direct patients to departments."
+  },
+  {
+    "id": 286,
+    "title": "Financial Controller",
+    "company": "Aviation Company Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Oversee financial operations, budgeting, and reporting.",
+    "responsibilities": "Manage cash flow, liaise with auditors, and implement internal controls."
+  },
+  {
+    "id": 287,
+    "title": "Tour Guide",
+    "company": "Himalayan Holiday Tours",
+    "location": "Pokhara, Nepal",
+    "domain": "Tourism",
+    "description": "Guide tourists on hiking, cultural tours, and safaris.",
+    "responsibilities": "Provide historical context, ensure safety, and manage logistics."
+  },
+  {
+    "id": 288,
+    "title": "Material Planner",
+    "company": "Nepal Cement",
+    "location": "Hetauda, Nepal",
+    "domain": "Operations",
+    "description": "Plan raw material requirements for cement manufacturing.",
+    "responsibilities": "Coordinate with suppliers, maintain stock levels, and forecast needs."
+  },
+  {
+    "id": 289,
+    "title": "Social Worker",
+    "company": "Save the Children Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Social Work",
+    "description": "Work on child protection and welfare programs.",
+    "responsibilities": "Field visits, case documentation, and community mobilization."
+  },
+  {
+    "id": 290,
+    "title": "Marketing Analyst",
+    "company": "Himalayan Distillery",
+    "location": "Kathmandu, Nepal",
+    "domain": "Marketing",
+    "description": "Analyze market trends, consumer behavior, and competitor strategies.",
+    "responsibilities": "Prepare reports, track campaign performance, and provide insights."
+  },
+  {
+    "id": 291,
+    "title": "Internal Auditor",
+    "company": "Rastriya Banijya Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Conduct internal audits to ensure compliance and efficiency.",
+    "responsibilities": "Identify risks, prepare audit reports, and recommend improvements."
+  },
+  {
+    "id": 292,
+    "title": "Veterinary Assistant",
+    "company": "Kathmandu Animal Hospital",
+    "location": "Kathmandu, Nepal",
+    "domain": "Healthcare",
+    "description": "Assist veterinarians in surgeries, treatments, and animal care.",
+    "responsibilities": "Prepare instruments, monitor animals, and maintain records."
+  },
+  {
+    "id": 293,
+    "title": "Editor (Video/Film)",
+    "company": "Kantipur TV",
+    "location": "Kathmandu, Nepal",
+    "domain": "Creative Arts",
+    "description": "Edit video content for news, commercials, and documentaries.",
+    "responsibilities": "Use editing software, add graphics, and ensure quality output."
+  },
+  {
+    "id": 294,
+    "title": "Fleet Manager",
+    "company": "Transport Management Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Operations",
+    "description": "Manage vehicle fleet, maintenance schedules, and driver allocation.",
+    "responsibilities": "Track fuel usage, ensure road safety, and schedule inspections."
+  },
+  {
+    "id": 295,
+    "title": "Database Administrator (DBA)",
+    "company": "Nepal Rastra Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "IT/Finance",
+    "description": "Manage banking databases, backups, and performance tuning.",
+    "responsibilities": "Ensure data security, monitor system health, and handle migrations."
+  },
+  {
+    "id": 296,
+    "title": "Jewelry Designer",
+    "company": "Nepali Jewels",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Design traditional and modern jewelry pieces.",
+    "responsibilities": "Sketch designs, work with goldsmiths, and manage product catalogs."
+  },
+  {
+    "id": 297,
+    "title": "Corporate Trainer",
+    "company": "Leadership Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Education",
+    "description": "Deliver soft skills, leadership, and communication training.",
+    "responsibilities": "Design curriculum, conduct workshops, and measure training effectiveness."
+  },
+  {
+    "id": 298,
+    "title": "Underwriter",
+    "company": "Himalayan Insurance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Finance",
+    "description": "Assess insurance risks and determine policy premiums.",
+    "responsibilities": "Evaluate applications, calculate risk, and approve policies."
+  },
+  {
+    "id": 299,
+    "title": "Architectural Draftsman",
+    "company": "Studio 3D Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Design",
+    "description": "Create architectural drawings and 3D models for construction.",
+    "responsibilities": "Use AutoCAD, produce blueprints, and coordinate with engineers."
+  },
+  {
+    "id": 300,
+    "title": "Fundraising Officer",
+    "company": "UNICEF Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "NGO",
+    "description": "Plan fundraising events, donor outreach, and grant proposals.",
+    "responsibilities": "Build donor relations, write proposals, and track funding targets."
+  },
+  {
+    "id": 301,
+    "title": "Business Development Manager",
+    "company": "Nepal Ventures Pvt. Ltd.",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Identify new business opportunities and drive growth strategies.",
+    "responsibilities": "Conduct market research, negotiate partnerships, and develop sales pipelines."
+  },
+  {
+    "id": 302,
+    "title": "Marketing Executive",
+    "company": "Himalayan Brands",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Plan and execute marketing campaigns to increase brand awareness.",
+    "responsibilities": "Manage social media, create content, and analyze campaign performance."
+  },
+  {
+    "id": 303,
+    "title": "Operations Analyst",
+    "company": "Koshi Business Solutions",
+    "location": "Biratnagar, Nepal",
+    "domain": "Business",
+    "description": "Optimize business operations and improve efficiency.",
+    "responsibilities": "Analyze workflows, recommend improvements, and monitor KPIs."
+  },
+  {
+    "id": 304,
+    "title": "Sales Representative",
+    "company": "Nepal Trade Hub",
+    "location": "Pokhara, Nepal",
+    "domain": "Business",
+    "description": "Promote products and services to potential clients.",
+    "responsibilities": "Generate leads, close sales, and maintain client relationships."
+  },
+  {
+    "id": 305,
+    "title": "E-commerce Specialist",
+    "company": "Digital Bazaar Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage online store operations and digital sales channels.",
+    "responsibilities": "Update product listings, optimize SEO, and manage payment gateways."
+  },
+  {
+    "id": 306,
+    "title": "Business Analyst",
+    "company": "Fulbari Consulting",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Bridge IT and business to deliver data-driven solutions.",
+    "responsibilities": "Gather requirements, perform data analysis, and document processes."
+  },
+  {
+    "id": 307,
+    "title": "Entrepreneur in Residence",
+    "company": "Startup Nepal Network",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Support early-stage startups with mentorship and strategy.",
+    "responsibilities": "Coach founders, review business plans, and facilitate investor connections."
+  },
+  {
+    "id": 308,
+    "title": "Supply Chain Coordinator",
+    "company": "TransLogistics Nepal",
+    "location": "Birgunj, Nepal",
+    "domain": "Business",
+    "description": "Manage supply chain operations and logistics coordination.",
+    "responsibilities": "Track shipments, coordinate with vendors, and optimize inventory levels."
+  },
+  {
+    "id": 309,
+    "title": "Market Research Analyst",
+    "company": "Insight Nepal Research",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Gather and analyze market data to inform business decisions.",
+    "responsibilities": "Design surveys, interpret data, and present findings to stakeholders."
+  },
+  {
+    "id": 310,
+    "title": "Corporate Strategy Manager",
+    "company": "Siddhartha Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Develop and implement long-term corporate strategies.",
+    "responsibilities": "Analyze industry trends, evaluate mergers, and drive strategic initiatives."
+  },
+  {
+    "id": 311,
+    "title": "BBA Intern",
+    "company": "Nepal Chamber of Commerce",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Gain hands-on experience in business administration and management.",
+    "responsibilities": "Assist in administrative tasks, support event planning, and prepare reports."
+  },
+  {
+    "id": 312,
+    "title": "Management Trainee",
+    "company": "CG Holdings",
+    "location": "Lalitpur, Nepal",
+    "domain": "BBA",
+    "description": "Rotational program to develop future business leaders.",
+    "responsibilities": "Work across departments, complete projects, and present recommendations."
+  },
+  {
+    "id": 313,
+    "title": "HR Assistant",
+    "company": "PeopleFirst Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Support human resources functions and employee relations.",
+    "responsibilities": "Maintain employee records, assist in recruitment, and coordinate training."
+  },
+  {
+    "id": 314,
+    "title": "Administrative Officer",
+    "company": "Global Education Network",
+    "location": "Pokhara, Nepal",
+    "domain": "BBA",
+    "description": "Oversee office administration and support daily operations.",
+    "responsibilities": "Manage schedules, handle correspondence, and supervise support staff."
+  },
+  {
+    "id": 315,
+    "title": "Project Coordinator",
+    "company": "Everest Development Corp",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Coordinate project activities and ensure timely delivery.",
+    "responsibilities": "Track milestones, communicate with stakeholders, and prepare project documentation."
+  },
+  {
+    "id": 316,
+    "title": "Business Communication Specialist",
+    "company": "Nepal Corporate Trainings",
+    "location": "Lalitpur, Nepal",
+    "domain": "BBA",
+    "description": "Enhance internal and external business communication.",
+    "responsibilities": "Develop communication materials, conduct workshops, and manage newsletters."
+  },
+  {
+    "id": 317,
+    "title": "Entrepreneurship Facilitator",
+    "company": "Youth Innovation Lab",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Facilitate entrepreneurship programs for young professionals.",
+    "responsibilities": "Organize bootcamps, mentor participants, and coordinate with partners."
+  },
+  {
+    "id": 318,
+    "title": "Office Manager",
+    "company": "MediLife Hospital",
+    "location": "Biratnagar, Nepal",
+    "domain": "BBA",
+    "description": "Manage office operations and administrative staff.",
+    "responsibilities": "Oversee budgeting, procurement, and facility management."
+  },
+  {
+    "id": 319,
+    "title": "Business Ethics Consultant",
+    "company": "Ethical Business Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Advise organizations on ethical business practices.",
+    "responsibilities": "Conduct audits, develop policies, and deliver ethics training."
+  },
+  {
+    "id": 320,
+    "title": "Small Business Advisor",
+    "company": "SME Support Center",
+    "location": "Pokhara, Nepal",
+    "domain": "BBA",
+    "description": "Provide guidance to small and medium enterprises.",
+    "responsibilities": "Assess business needs, develop action plans, and monitor progress."
+  },
+  {
+    "id": 321,
+    "title": "MBA Strategy Consultant",
+    "company": "McKinsey Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Provide high-level strategic consulting to top companies.",
+    "responsibilities": "Analyze business problems, develop solutions, and present to C-suite."
+  },
+  {
+    "id": 322,
+    "title": "Finance Manager",
+    "company": "Nepal Investment Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Manage financial operations and investment portfolios.",
+    "responsibilities": "Oversee budgeting, financial reporting, and risk management."
+  },
+  {
+    "id": 323,
+    "title": "Marketing Director",
+    "company": "Himalayan Distillery",
+    "location": "Lalitpur, Nepal",
+    "domain": "MBA",
+    "description": "Lead marketing strategy and brand management.",
+    "responsibilities": "Develop campaigns, manage budgets, and analyze market trends."
+  },
+  {
+    "id": 324,
+    "title": "Operations Manager",
+    "company": "Nepal Logistics Group",
+    "location": "Birgunj, Nepal",
+    "domain": "MBA",
+    "description": "Oversee daily operations and improve efficiency.",
+    "responsibilities": "Manage teams, optimize processes, and ensure quality standards."
+  },
+  {
+    "id": 325,
+    "title": "Human Resources Director",
+    "company": "Global HR Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Lead HR strategy and talent management.",
+    "responsibilities": "Develop talent acquisition plans, manage performance reviews, and ensure compliance."
+  },
+  {
+    "id": 326,
+    "title": "Business Development Director",
+    "company": "Nepal Telecom",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Drive business expansion and revenue growth.",
+    "responsibilities": "Identify new markets, forge partnerships, and lead negotiation teams."
+  },
+  {
+    "id": 327,
+    "title": "Entrepreneurship Professor",
+    "company": "Kathmandu University",
+    "location": "Dhulikhel, Nepal",
+    "domain": "MBA",
+    "description": "Teach MBA courses and mentor graduate students.",
+    "responsibilities": "Deliver lectures, guide research, and publish academic papers."
+  },
+  {
+    "id": 328,
+    "title": "Supply Chain Manager",
+    "company": "Agro Nepal",
+    "location": "Chitwan, Nepal",
+    "domain": "MBA",
+    "description": "Manage end-to-end supply chain operations.",
+    "responsibilities": "Optimize logistics, negotiate with suppliers, and reduce costs."
+  },
+  {
+    "id": 329,
+    "title": "Risk Management Officer",
+    "company": "Nepal Insurance Company",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Identify and mitigate business risks.",
+    "responsibilities": "Conduct risk assessments, develop mitigation strategies, and monitor compliance."
+  },
+  {
+    "id": 330,
+    "title": "Corporate Social Responsibility Manager",
+    "company": "Surya Nepal Pvt. Ltd.",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Design and implement CSR initiatives.",
+    "responsibilities": "Manage community projects, report on impact, and engage stakeholders."
+  },
+  {
+    "id": 331,
+    "title": "Hotel Manager",
+    "company": "Hotel Yak & Yeti",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Oversee hotel operations and guest services.",
+    "responsibilities": "Manage staff, handle guest complaints, and ensure high service standards."
+  },
+  {
+    "id": 332,
+    "title": "Front Office Supervisor",
+    "company": "Dwarika's Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Supervise front desk operations and guest relations.",
+    "responsibilities": "Train staff, manage reservations, and resolve guest issues."
+  },
+  {
+    "id": 333,
+    "title": "Food & Beverage Manager",
+    "company": "Tiger Palace Resort",
+    "location": "Bhairahawa, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage food and beverage operations.",
+    "responsibilities": "Oversee restaurant menus, manage inventory, and ensure quality control."
+  },
+  {
+    "id": 334,
+    "title": "Event Coordinator",
+    "company": "Celebration Nepal",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Plan and coordinate events and conferences.",
+    "responsibilities": "Manage vendor relationships, handle logistics, and ensure seamless execution."
+  },
+  {
+    "id": 335,
+    "title": "Housekeeping Manager",
+    "company": "Soaltee Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage housekeeping department and cleanliness standards.",
+    "responsibilities": "Supervise staff, inspect rooms, and manage inventory of supplies."
+  },
+  {
+    "id": 336,
+    "title": "Tour Guide",
+    "company": "Nepal Adventure Tours",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Lead tours and provide cultural and historical information.",
+    "responsibilities": "Plan itineraries, ensure guest safety, and deliver engaging commentary."
+  },
+  {
+    "id": 337,
+    "title": "Spa Manager",
+    "company": "Himalayan Spa Retreat",
+    "location": "Lalitpur, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage spa operations and wellness services.",
+    "responsibilities": "Oversee therapists, manage bookings, and maintain equipment."
+  },
+  {
+    "id": 338,
+    "title": "Reservations Agent",
+    "company": "Nepal Resorts Network",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Handle guest reservations and inquiries.",
+    "responsibilities": "Manage booking systems, confirm reservations, and provide guest information."
+  },
+  {
+    "id": 339,
+    "title": "Restaurant Manager",
+    "company": "Thamel Kitchen",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage restaurant operations and customer service.",
+    "responsibilities": "Oversee staff, handle budgets, and ensure customer satisfaction."
+  },
+  {
+    "id": 340,
+    "title": "Guest Relations Officer",
+    "company": "Shangri-La Resort",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Ensure exceptional guest experiences.",
+    "responsibilities": "Greet guests, handle special requests, and resolve complaints."
+  },
+  {
+    "id": 341,
+    "title": "Bank Teller",
+    "company": "Nabil Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Process customer transactions and provide banking services.",
+    "responsibilities": "Handle deposits, withdrawals, and customer inquiries."
+  },
+  {
+    "id": 342,
+    "title": "Loan Officer",
+    "company": "Kumari Bank",
+    "location": "Lalitpur, Nepal",
+    "domain": "Banking",
+    "description": "Evaluate and approve loan applications.",
+    "responsibilities": "Assess creditworthiness, analyze financial statements, and manage loan portfolios."
+  },
+  {
+    "id": 343,
+    "title": "Investment Analyst",
+    "company": "Nepal Stock Exchange",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Analyze investment opportunities and market trends.",
+    "responsibilities": "Research stocks, prepare reports, and advise clients."
+  },
+  {
+    "id": 344,
+    "title": "Relationship Manager",
+    "company": "Himalayan Bank",
+    "location": "Pokhara, Nepal",
+    "domain": "Banking",
+    "description": "Manage relationships with high-value clients.",
+    "responsibilities": "Provide personalized banking advice, cross-sell products, and ensure client satisfaction."
+  },
+  {
+    "id": 345,
+    "title": "Credit Risk Analyst",
+    "company": "Global IME Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Assess and manage credit risk for the bank.",
+    "responsibilities": "Analyze borrower profiles, prepare risk reports, and recommend credit limits."
+  },
+  {
+    "id": 346,
+    "title": "Branch Manager",
+    "company": "Nepal Bank Limited",
+    "location": "Biratnagar, Nepal",
+    "domain": "Banking",
+    "description": "Oversee branch operations and staff.",
+    "responsibilities": "Manage budgets, drive sales, and ensure regulatory compliance."
+  },
+  {
+    "id": 347,
+    "title": "Wealth Management Advisor",
+    "company": "Prabhu Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Advise clients on wealth management and investment strategies.",
+    "responsibilities": "Develop financial plans, manage portfolios, and monitor market changes."
+  },
+  {
+    "id": 348,
+    "title": "Compliance Officer",
+    "company": "Nepal Rastra Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Ensure compliance with banking regulations.",
+    "responsibilities": "Conduct audits, update policies, and train staff on compliance."
+  },
+  {
+    "id": 349,
+    "title": "Digital Banking Specialist",
+    "company": "Citizens Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Drive digital banking initiatives and innovation.",
+    "responsibilities": "Develop mobile apps, improve user experience, and ensure cybersecurity."
+  },
+  {
+    "id": 350,
+    "title": "Trade Finance Officer",
+    "company": "Everest Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage trade finance operations and documentation.",
+    "responsibilities": "Process letters of credit, manage trade documents, and ensure compliance."
+  },
+  {
+    "id": 351,
+    "title": "Civil Engineer",
+    "company": "Nepal Engineering Consultants",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and oversee construction projects.",
+    "responsibilities": "Prepare designs, conduct site visits, and ensure quality standards."
+  },
+  {
+    "id": 352,
+    "title": "Structural Engineer",
+    "company": "Apex Construction",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design structural frameworks for buildings and infrastructure.",
+    "responsibilities": "Analyze loads, develop structural plans, and coordinate with architects."
+  },
+  {
+    "id": 353,
+    "title": "Site Supervisor",
+    "company": "Buddha Construction",
+    "location": "Pokhara, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Supervise construction sites and ensure project timelines.",
+    "responsibilities": "Monitor daily activities, manage workers, and report progress."
+  },
+  {
+    "id": 354,
+    "title": "Project Manager - Civil",
+    "company": "Kantipur Construction",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Manage civil engineering projects from conception to completion.",
+    "responsibilities": "Plan schedules, manage budgets, and coordinate with stakeholders."
+  },
+  {
+    "id": 355,
+    "title": "Transportation Engineer",
+    "company": "Nepal Highway Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and improve transportation infrastructure.",
+    "responsibilities": "Conduct traffic studies, design roads, and oversee construction."
+  },
+  {
+    "id": 356,
+    "title": "Geotechnical Engineer",
+    "company": "GeoConsult Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Evaluate soil and rock conditions for construction projects.",
+    "responsibilities": "Conduct site investigations, analyze data, and recommend foundation designs."
+  },
+  {
+    "id": 357,
+    "title": "Water Resources Engineer",
+    "company": "Nepal Water Board",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Manage water supply and irrigation projects.",
+    "responsibilities": "Design water systems, conduct feasibility studies, and oversee construction."
+  },
+  {
+    "id": 358,
+    "title": "Construction Estimator",
+    "company": "Shivam Construction",
+    "location": "Biratnagar, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Prepare cost estimates for construction projects.",
+    "responsibilities": "Analyze project plans, calculate material costs, and prepare bids."
+  },
+  {
+    "id": 359,
+    "title": "Environmental Engineer",
+    "company": "Green Nepal Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Address environmental challenges in construction projects.",
+    "responsibilities": "Conduct environmental assessments, design mitigation plans, and ensure compliance."
+  },
+  {
+    "id": 360,
+    "title": "Urban Planner",
+    "company": "Kathmandu Metropolitan City",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Plan and develop urban infrastructure projects.",
+    "responsibilities": "Create master plans, conduct zoning studies, and engage stakeholders."
+  },
+  {
+    "id": 361,
+    "title": "Business Operations Specialist",
+    "company": "Nepal Business Hub",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Streamline business operations and improve workflows.",
+    "responsibilities": "Analyze processes, implement improvements, and train staff."
+  },
+  {
+    "id": 362,
+    "title": "Procurement Officer",
+    "company": "Nepal Government Supplies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage procurement of goods and services.",
+    "responsibilities": "Source suppliers, negotiate contracts, and ensure timely delivery."
+  },
+  {
+    "id": 363,
+    "title": "Business Intelligence Analyst",
+    "company": "DataSense Nepal",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Transform data into actionable business insights.",
+    "responsibilities": "Develop dashboards, analyze data, and present recommendations."
+  },
+  {
+    "id": 364,
+    "title": "Export-Import Manager",
+    "company": "Nepal Trade Corporation",
+    "location": "Birgunj, Nepal",
+    "domain": "Business",
+    "description": "Manage international trade operations.",
+    "responsibilities": "Handle customs documentation, coordinate shipments, and manage trade compliance."
+  },
+  {
+    "id": 365,
+    "title": "Franchise Development Manager",
+    "company": "Nepal Franchise Network",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Expand franchise networks across Nepal.",
+    "responsibilities": "Identify franchise opportunities, negotiate agreements, and support franchisees."
+  },
+  {
+    "id": 366,
+    "title": "BBA Lecturer",
+    "company": "Tribhuvan University",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Teach business administration courses at university level.",
+    "responsibilities": "Deliver lectures, grade assignments, and mentor students."
+  },
+  {
+    "id": 367,
+    "title": "Student Affairs Coordinator",
+    "company": "Kathmandu College of Management",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Coordinate student activities and support services.",
+    "responsibilities": "Organize events, manage student records, and provide academic support."
+  },
+  {
+    "id": 368,
+    "title": "Business Research Associate",
+    "company": "Nepal Research Center",
+    "location": "Lalitpur, Nepal",
+    "domain": "BBA",
+    "description": "Conduct business research and publish findings.",
+    "responsibilities": "Design studies, collect data, and write research papers."
+  },
+  {
+    "id": 369,
+    "title": "Accounting Assistant",
+    "company": "Nepal Finance Services",
+    "location": "Pokhara, Nepal",
+    "domain": "BBA",
+    "description": "Support accounting operations and financial reporting.",
+    "responsibilities": "Process invoices, reconcile accounts, and assist with audits."
+  },
+  {
+    "id": 370,
+    "title": "Business Law Instructor",
+    "company": "Nepal Law Campus",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Teach business law to BBA students.",
+    "responsibilities": "Deliver lectures, develop curricula, and grade exams."
+  },
+  {
+    "id": 371,
+    "title": "MBA Dean",
+    "company": "Pokhara University",
+    "location": "Pokhara, Nepal",
+    "domain": "MBA",
+    "description": "Lead MBA program administration and academic strategy.",
+    "responsibilities": "Oversee curriculum, manage faculty, and ensure program quality."
+  },
+  {
+    "id": 372,
+    "title": "Corporate Finance Instructor",
+    "company": "Nepal Business School",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Teach corporate finance and investment courses.",
+    "responsibilities": "Develop course materials, deliver lectures, and advise students."
+  },
+  {
+    "id": 373,
+    "title": "MBA Program Coordinator",
+    "company": "Kathmandu University",
+    "location": "Dhulikhel, Nepal",
+    "domain": "MBA",
+    "description": "Coordinate MBA program activities and student services.",
+    "responsibilities": "Manage schedules, organize events, and support students."
+  },
+  {
+    "id": 374,
+    "title": "Organizational Development Consultant",
+    "company": "Nepal OD Network",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Help organizations improve performance through change management.",
+    "responsibilities": "Conduct assessments, design interventions, and facilitate workshops."
+  },
+  {
+    "id": 375,
+    "title": "International Business Manager",
+    "company": "Nepal Export Council",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Manage international business development and partnerships.",
+    "responsibilities": "Identify global markets, negotiate deals, and manage cross-cultural teams."
+  },
+  {
+    "id": 376,
+    "title": "Executive Chef",
+    "company": "The Everest Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Lead culinary operations and kitchen staff.",
+    "responsibilities": "Design menus, manage kitchen budget, and ensure food quality."
+  },
+  {
+    "id": 377,
+    "title": "Banquet Manager",
+    "company": "Annapurna Banquet Hall",
+    "location": "Lalitpur, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage banquet operations and events.",
+    "responsibilities": "Plan events, coordinate with clients, and oversee staff."
+  },
+  {
+    "id": 378,
+    "title": "Travel Consultant",
+    "company": "Nepal Travel Experts",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Plan travel itineraries and provide travel advice.",
+    "responsibilities": "Book flights, recommend hotels, and assist with visas."
+  },
+  {
+    "id": 379,
+    "title": "Bar Manager",
+    "company": "Karma Lounge",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage bar operations and beverage services.",
+    "responsibilities": "Develop cocktail menus, manage inventory, and train staff."
+  },
+  {
+    "id": 380,
+    "title": "Resort Activities Coordinator",
+    "company": "Himalayan Eco Resort",
+    "location": "Chitwan, Nepal",
+    "domain": "Hospitality",
+    "description": "Organize guest activities and recreational programs.",
+    "responsibilities": "Plan excursions, coordinate with vendors, and ensure guest satisfaction."
+  },
+  {
+    "id": 381,
+    "title": "Mortgage Specialist",
+    "company": "Nepal Housing Finance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage mortgage loan applications and approvals.",
+    "responsibilities": "Evaluate applications, process documents, and advise clients."
+  },
+  {
+    "id": 382,
+    "title": "Bank Auditor",
+    "company": "Nepal Audit Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Conduct internal audits for banks.",
+    "responsibilities": "Review financial records, assess risks, and recommend improvements."
+  },
+  {
+    "id": 383,
+    "title": "Treasury Officer",
+    "company": "NMB Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage bank treasury operations and liquidity.",
+    "responsibilities": "Monitor cash flows, manage investments, and conduct risk assessments."
+  },
+  {
+    "id": 384,
+    "title": "Customer Service Representative",
+    "company": "Standard Chartered Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Provide banking services and support to customers.",
+    "responsibilities": "Handle inquiries, resolve issues, and process transactions."
+  },
+  {
+    "id": 385,
+    "title": "Anti-Money Laundering Officer",
+    "company": "Nepal Financial Intelligence Unit",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Monitor and prevent money laundering activities.",
+    "responsibilities": "Review transactions, file reports, and train staff on AML policies."
+  },
+  {
+    "id": 386,
+    "title": "Highway Engineer",
+    "company": "Nepal Road Department",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and oversee highway construction projects.",
+    "responsibilities": "Conduct surveys, design alignments, and oversee construction."
+  },
+  {
+    "id": 387,
+    "title": "Building Inspector",
+    "company": "Kathmandu Building Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Inspect buildings for compliance with safety codes.",
+    "responsibilities": "Conduct inspections, issue permits, and enforce regulations."
+  },
+  {
+    "id": 388,
+    "title": "Hydropower Engineer",
+    "company": "Nepal Hydro Solutions",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and manage hydropower projects.",
+    "responsibilities": "Conduct feasibility studies, design structures, and oversee construction."
+  },
+  {
+    "id": 389,
+    "title": "Surveyor",
+    "company": "Nepal Survey Department",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Conduct land surveys for construction and mapping.",
+    "responsibilities": "Measure land, prepare maps, and verify legal boundaries."
+  },
+  {
+    "id": 390,
+    "title": "Materials Engineer",
+    "company": "Nepal Construction Materials Lab",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Test and evaluate construction materials.",
+    "responsibilities": "Conduct lab tests, analyze results, and ensure material quality."
+  },
+  {
+    "id": 391,
+    "title": "Business Continuity Planner",
+    "company": "Nepal Risk Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Develop business continuity and disaster recovery plans.",
+    "responsibilities": "Conduct risk assessments, develop plans, and conduct drills."
+  },
+  {
+    "id": 392,
+    "title": "Corporate Trainer",
+    "company": "Nepal Skill Development Center",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Deliver training programs to corporate clients.",
+    "responsibilities": "Design courses, facilitate workshops, and evaluate outcomes."
+  },
+  {
+    "id": 393,
+    "title": "Merchandising Manager",
+    "company": "Nepal Retail Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage product merchandising and visual displays.",
+    "responsibilities": "Plan displays, manage inventory, and analyze sales data."
+  },
+  {
+    "id": 394,
+    "title": "Customer Experience Manager",
+    "company": "Nepal Telecom Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Enhance customer experience across touchpoints.",
+    "responsibilities": "Analyze feedback, improve processes, and train staff."
+  },
+  {
+    "id": 395,
+    "title": "BBA Career Counselor",
+    "company": "Nepal Career Development Center",
+    "location": "Pokhara, Nepal",
+    "domain": "BBA",
+    "description": "Guide BBA students in career planning and job placement.",
+    "responsibilities": "Conduct assessments, organize job fairs, and provide coaching."
+  },
+  {
+    "id": 396,
+    "title": "BBA Thesis Advisor",
+    "company": "Kathmandu University",
+    "location": "Dhulikhel, Nepal",
+    "domain": "BBA",
+    "description": "Guide undergraduate students in their thesis projects.",
+    "responsibilities": "Supervise research, provide feedback, and evaluate theses."
+  },
+  {
+    "id": 397,
+    "title": "MBA Admissions Officer",
+    "company": "Pokhara University",
+    "location": "Pokhara, Nepal",
+    "domain": "MBA",
+    "description": "Manage MBA program admissions and recruitment.",
+    "responsibilities": "Review applications, conduct interviews, and coordinate enrollment."
+  },
+  {
+    "id": 398,
+    "title": "MBA Career Services Director",
+    "company": "Nepal Business School",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Lead career services for MBA students and alumni.",
+    "responsibilities": "Build employer relationships, organize recruitment events, and provide coaching."
+  },
+  {
+    "id": 399,
+    "title": "Resort General Manager",
+    "company": "Tiger Tops Jungle Lodge",
+    "location": "Chitwan, Nepal",
+    "domain": "Hospitality",
+    "description": "Oversee all resort operations and strategic planning.",
+    "responsibilities": "Manage budgets, lead staff, and ensure guest satisfaction."
+  },
+  {
+    "id": 400,
+    "title": "Sous Chef",
+    "company": "Gokarna Forest Resort",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Assist the executive chef in kitchen operations.",
+    "responsibilities": "Prepare dishes, manage kitchen staff, and ensure food safety."
+  },
+  {
+    "id": 401,
+    "title": "Bank Operations Manager",
+    "company": "Nepal SBI Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage day-to-day banking operations.",
+    "responsibilities": "Oversee transactions, manage teams, and ensure compliance."
+  },
+  {
+    "id": 402,
+    "title": "Credit Analyst",
+    "company": "NIC Asia Bank",
+    "location": "Lalitpur, Nepal",
+    "domain": "Banking",
+    "description": "Analyze creditworthiness of loan applicants.",
+    "responsibilities": "Review financial documents, prepare reports, and recommend credit limits."
+  },
+  {
+    "id": 403,
+    "title": "Bridge Engineer",
+    "company": "Nepal Bridge Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and oversee bridge construction projects.",
+    "responsibilities": "Conduct site surveys, design structures, and oversee construction."
+  },
+  {
+    "id": 404,
+    "title": "Construction Project Scheduler",
+    "company": "Nepal Project Management",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Develop and manage construction project schedules.",
+    "responsibilities": "Create timelines, monitor progress, and adjust schedules as needed."
+  },
+  {
+    "id": 405,
+    "title": "Business Development Executive",
+    "company": "Nepal Innovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Identify and pursue new business opportunities.",
+    "responsibilities": "Generate leads, develop proposals, and close deals."
+  },
+  {
+    "id": 406,
+    "title": "Logistics Manager",
+    "company": "Nepal Cargo Services",
+    "location": "Birgunj, Nepal",
+    "domain": "Business",
+    "description": "Manage logistics and supply chain operations.",
+    "responsibilities": "Coordinate shipments, manage warehouses, and optimize routes."
+  },
+  {
+    "id": 407,
+    "title": "BBA Program Administrator",
+    "company": "Tribhuvan University",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Administer BBA program activities and student services.",
+    "responsibilities": "Manage schedules, coordinate faculty, and support students."
+  },
+  {
+    "id": 408,
+    "title": "MBA Research Fellow",
+    "company": "Nepal Development Research Institute",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Conduct research on business and economic development.",
+    "responsibilities": "Design studies, collect data, and publish findings."
+  },
+  {
+    "id": 409,
+    "title": "Hotel Revenue Manager",
+    "company": "Shambala Hotel",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage revenue streams and pricing strategies.",
+    "responsibilities": "Analyze market data, set rates, and maximize profitability."
+  },
+  {
+    "id": 410,
+    "title": "Banking Compliance Analyst",
+    "company": "Nepal Financial Compliance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Ensure compliance with banking laws and regulations.",
+    "responsibilities": "Monitor transactions, prepare reports, and train staff."
+  },
+  {
+    "id": 411,
+    "title": "Water Supply Engineer",
+    "company": "Nepal Water Works",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and manage water supply systems.",
+    "responsibilities": "Conduct feasibility studies, design networks, and oversee construction."
+  },
+  {
+    "id": 412,
+    "title": "Transport Planner",
+    "company": "Nepal Transport Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Plan and improve urban transport systems.",
+    "responsibilities": "Conduct traffic studies, design transport networks, and recommend policies."
+  },
+  {
+    "id": 413,
+    "title": "Risk and Compliance Manager",
+    "company": "Nepal Financial Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage risk and compliance functions.",
+    "responsibilities": "Develop policies, conduct audits, and train staff."
+  },
+  {
+    "id": 414,
+    "title": "Construction Safety Officer",
+    "company": "Nepal Construction Safety",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Ensure safety on construction sites.",
+    "responsibilities": "Conduct safety inspections, train workers, and enforce regulations."
+  },
+  {
+    "id": 415,
+    "title": "Business Franchise Consultant",
+    "company": "Nepal Franchise Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Advise businesses on franchise development.",
+    "responsibilities": "Evaluate franchise opportunities, develop plans, and support clients."
+  },
+  {
+    "id": 416,
+    "title": "Hospitality Trainer",
+    "company": "Nepal Hospitality Institute",
+    "location": "Lalitpur, Nepal",
+    "domain": "Hospitality",
+    "description": "Train hospitality staff in service excellence.",
+    "responsibilities": "Develop training materials, conduct workshops, and assess performance."
+  },
+  {
+    "id": 417,
+    "title": "Bank Marketing Officer",
+    "company": "Nepal Bank Marketing",
+    "location": "Pokhara, Nepal",
+    "domain": "Banking",
+    "description": "Promote banking products and services.",
+    "responsibilities": "Develop campaigns, manage events, and analyze market trends."
+  },
+  {
+    "id": 418,
+    "title": "Environmental Compliance Officer",
+    "company": "Nepal Environmental Protection",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Ensure compliance with environmental regulations.",
+    "responsibilities": "Conduct audits, prepare reports, and recommend improvements."
+  },
+  {
+    "id": 419,
+    "title": "BBA Alumni Relations Officer",
+    "company": "Kathmandu College of Management",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Build relationships with BBA alumni.",
+    "responsibilities": "Organize events, manage alumni database, and support networking."
+  },
+  {
+    "id": 420,
+    "title": "MBA Corporate Liaison",
+    "company": "Nepal Business School",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Bridge MBA programs with corporate partners.",
+    "responsibilities": "Develop partnerships, organize internships, and coordinate projects."
+  },
+  {
+    "id": 421,
+    "title": "Restaurant Operations Manager",
+    "company": "Nepal Food Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage restaurant operations and profitability.",
+    "responsibilities": "Oversee staff, manage budgets, and ensure service quality."
+  },
+  {
+    "id": 422,
+    "title": "Payment Systems Analyst",
+    "company": "Nepal Payment Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Analyze and improve payment systems.",
+    "responsibilities": "Monitor transactions, recommend improvements, and ensure security."
+  },
+  {
+    "id": 423,
+    "title": "Structural Drafter",
+    "company": "Nepal Design Studio",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Create structural drawings for construction projects.",
+    "responsibilities": "Draft plans, coordinate with engineers, and update designs."
+  },
+  {
+    "id": 424,
+    "title": "Business Networking Coordinator",
+    "company": "Nepal Business Network",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Organize business networking events and forums.",
+    "responsibilities": "Plan events, manage memberships, and facilitate connections."
+  },
+  {
+    "id": 425,
+    "title": "Hotel Sales Manager",
+    "company": "Radisson Hotel Kathmandu",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage hotel sales and corporate accounts.",
+    "responsibilities": "Develop sales strategies, manage accounts, and achieve revenue targets."
+  },
+  {
+    "id": 426,
+    "title": "Islamic Banking Specialist",
+    "company": "Nepal Islamic Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage Islamic banking products and services.",
+    "responsibilities": "Develop Sharia-compliant products, train staff, and ensure compliance."
+  },
+  {
+    "id": 427,
+    "title": "Irrigation Engineer",
+    "company": "Nepal Irrigation Department",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and manage irrigation systems.",
+    "responsibilities": "Conduct feasibility studies, design systems, and oversee construction."
+  },
+  {
+    "id": 428,
+    "title": "BBA Study Abroad Coordinator",
+    "company": "Nepal Study Abroad",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Coordinate study abroad programs for BBA students.",
+    "responsibilities": "Manage applications, coordinate with partner universities, and support students."
+  },
+  {
+    "id": 429,
+    "title": "MBA Strategy Consultant",
+    "company": "Nepal Strategic Advisory",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Provide strategic advisory services to businesses.",
+    "responsibilities": "Analyze business challenges, develop strategies, and support implementation."
+  },
+  {
+    "id": 430,
+    "title": "Head Concierge",
+    "company": "The Malla Hotel",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Lead concierge services and guest assistance.",
+    "responsibilities": "Manage concierge team, handle guest requests, and coordinate services."
+  },
+  {
+    "id": 431,
+    "title": "Digital Banking Manager",
+    "company": "Nepal Digital Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Lead digital banking strategy and innovation.",
+    "responsibilities": "Develop digital products, improve user experience, and drive adoption."
+  },
+  {
+    "id": 432,
+    "title": "Coastal Engineering Specialist",
+    "company": "Nepal Coastal Development",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design coastal protection structures.",
+    "responsibilities": "Conduct site assessments, design barriers, and oversee construction."
+  },
+  {
+    "id": 433,
+    "title": "Business Continuity Specialist",
+    "company": "Nepal Resilience Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Develop business continuity strategies for organizations.",
+    "responsibilities": "Conduct risk assessments, develop plans, and test readiness."
+  },
+  {
+    "id": 434,
+    "title": "BBA Internship Coordinator",
+    "company": "Nepal Internship Network",
+    "location": "Lalitpur, Nepal",
+    "domain": "BBA",
+    "description": "Coordinate internships for BBA students.",
+    "responsibilities": "Connect students with employers, manage applications, and monitor progress."
+  },
+  {
+    "id": 435,
+    "title": "MBA Alumni Director",
+    "company": "Pokhara University",
+    "location": "Pokhara, Nepal",
+    "domain": "MBA",
+    "description": "Lead alumni relations for MBA programs.",
+    "responsibilities": "Develop engagement strategies, manage events, and support fundraising."
+  },
+  {
+    "id": 436,
+    "title": "Spa Operations Manager",
+    "company": "Nepal Spa Retreat",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage spa operations and wellness services.",
+    "responsibilities": "Oversee therapists, manage bookings, and ensure guest satisfaction."
+  },
+  {
+    "id": 437,
+    "title": "Credit Card Specialist",
+    "company": "Nepal Credit Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage credit card products and services.",
+    "responsibilities": "Develop products, manage campaigns, and monitor performance."
+  },
+  {
+    "id": 438,
+    "title": "Geodetic Engineer",
+    "company": "Nepal Geodetic Survey",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Conduct geodetic surveys and mapping.",
+    "responsibilities": "Measure earth's surface, prepare maps, and support construction."
+  },
+  {
+    "id": 439,
+    "title": "Business Plan Writer",
+    "company": "Nepal Business Writers",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Write business plans for startups and enterprises.",
+    "responsibilities": "Research markets, develop financial projections, and write comprehensive plans."
+  },
+  {
+    "id": 440,
+    "title": "Hotel Front Office Manager",
+    "company": "Hilton Kathmandu",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage front office operations and guest services.",
+    "responsibilities": "Oversee front desk, manage reservations, and ensure guest satisfaction."
+  },
+  {
+    "id": 441,
+    "title": "Investment Banking Analyst",
+    "company": "Nepal Investment Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Support investment banking transactions and analysis.",
+    "responsibilities": "Conduct financial modeling, prepare pitch books, and support deals."
+  },
+  {
+    "id": 442,
+    "title": "Waste Management Engineer",
+    "company": "Nepal Waste Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design waste management systems.",
+    "responsibilities": "Conduct studies, design facilities, and oversee operations."
+  },
+  {
+    "id": 443,
+    "title": "BBA Student Advisor",
+    "company": "Tribhuvan University",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Advise BBA students on academic and career matters.",
+    "responsibilities": "Provide guidance, monitor progress, and connect students to resources."
+  },
+  {
+    "id": 444,
+    "title": "MBA Executive Coach",
+    "company": "Nepal Leadership Academy",
+    "location": "Lalitpur, Nepal",
+    "domain": "MBA",
+    "description": "Coach executives and MBA students on leadership.",
+    "responsibilities": "Conduct assessments, provide one-on-one coaching, and facilitate workshops."
+  },
+  {
+    "id": 445,
+    "title": "Events Marketing Manager",
+    "company": "Nepal Events Hub",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Market events and manage event promotions.",
+    "responsibilities": "Develop campaigns, manage tickets, and coordinate media relations."
+  },
+  {
+    "id": 446,
+    "title": "Trade Finance Specialist",
+    "company": "Nepal Trade Finance",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage trade finance products and services.",
+    "responsibilities": "Process letters of credit, manage trade documents, and ensure compliance."
+  },
+  {
+    "id": 447,
+    "title": "Land Surveyor",
+    "company": "Nepal Land Services",
+    "location": "Pokhara, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Conduct land surveys for property and construction.",
+    "responsibilities": "Measure boundaries, prepare reports, and verify legal titles."
+  },
+  {
+    "id": 448,
+    "title": "Business Process Outsourcing Manager",
+    "company": "Nepal BPO Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage business process outsourcing operations.",
+    "responsibilities": "Oversee teams, manage client relationships, and ensure quality."
+  },
+  {
+    "id": 449,
+    "title": "Catering Manager",
+    "company": "Nepal Catering Services",
+    "location": "Lalitpur, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage catering operations and event food services.",
+    "responsibilities": "Plan menus, coordinate staff, and ensure quality service."
+  },
+  {
+    "id": 450,
+    "title": "Fintech Specialist",
+    "company": "Nepal Fintech Innovations",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Drive fintech innovation in banking.",
+    "responsibilities": "Develop digital products, manage partnerships, and ensure compliance."
+  },
+  {
+    "id": 451,
+    "title": "Construction Quality Control Manager",
+    "company": "Nepal Quality Construction",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Ensure quality standards in construction projects.",
+    "responsibilities": "Conduct inspections, manage testing, and enforce standards."
+  },
+  {
+    "id": 452,
+    "title": "Business Ethics Officer",
+    "company": "Nepal Ethical Business",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Promote ethical business practices in organizations.",
+    "responsibilities": "Develop policies, conduct training, and investigate violations."
+  },
+  {
+    "id": 453,
+    "title": "BBA Academic Advisor",
+    "company": "Kathmandu University",
+    "location": "Dhulikhel, Nepal",
+    "domain": "BBA",
+    "description": "Advise BBA students on academic planning and progress.",
+    "responsibilities": "Review schedules, guide course selection, and monitor performance."
+  },
+  {
+    "id": 454,
+    "title": "MBA Entrepreneurship Director",
+    "company": "Nepal Entrepreneurship Center",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Lead entrepreneurship programs for MBA students.",
+    "responsibilities": "Develop curriculum, mentor startups, and coordinate incubator programs."
+  },
+  {
+    "id": 455,
+    "title": "Valet Manager",
+    "company": "Parking Nepal",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage valet parking services for hotels and events.",
+    "responsibilities": "Supervise valet staff, ensure safety, and manage customer service."
+  },
+  {
+    "id": 456,
+    "title": "Private Banking Manager",
+    "company": "Nepal Private Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage private banking services for high-net-worth clients.",
+    "responsibilities": "Develop relationships, manage portfolios, and provide advisory services."
+  },
+  {
+    "id": 457,
+    "title": "Road Safety Engineer",
+    "company": "Nepal Road Safety",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and implement road safety measures.",
+    "responsibilities": "Conduct safety audits, design improvements, and enforce standards."
+  },
+  {
+    "id": 458,
+    "title": "Business Development Intern",
+    "company": "Nepal Startups",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Support business development activities.",
+    "responsibilities": "Assist in research, support campaigns, and help with outreach."
+  },
+  {
+    "id": 459,
+    "title": "BBA Faculty Member",
+    "company": "Pokhara University",
+    "location": "Pokhara, Nepal",
+    "domain": "BBA",
+    "description": "Teach BBA courses and support academic programs.",
+    "responsibilities": "Deliver lectures, grade assignments, and mentor students."
+  },
+  {
+    "id": 460,
+    "title": "MBA Program Director",
+    "company": "Nepal Business Institute",
+    "location": "Lalitpur, Nepal",
+    "domain": "MBA",
+    "description": "Lead MBA program development and administration.",
+    "responsibilities": "Develop curriculum, manage faculty, and ensure program quality."
+  },
+  {
+    "id": 461,
+    "title": "Laundry Manager",
+    "company": "Nepal Laundry Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage laundry operations for hotels.",
+    "responsibilities": "Oversee equipment, manage staff, and ensure quality."
+  },
+  {
+    "id": 462,
+    "title": "SME Relationship Manager",
+    "company": "Nepal SME Bank",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage relationships with small and medium enterprises.",
+    "responsibilities": "Provide banking advice, process applications, and monitor portfolios."
+  },
+  {
+    "id": 463,
+    "title": "Airport Engineer",
+    "company": "Nepal Airport Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design and maintain airport infrastructure.",
+    "responsibilities": "Conduct site assessments, design runways, and oversee construction."
+  },
+  {
+    "id": 464,
+    "title": "Business Intelligence Developer",
+    "company": "Nepal Data Insights",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Develop business intelligence dashboards and reports.",
+    "responsibilities": "Build data models, create visualizations, and support decision-making."
+  },
+  {
+    "id": 465,
+    "title": "Hotel IT Manager",
+    "company": "Nepal Hospitality IT",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage IT systems for hotel operations.",
+    "responsibilities": "Maintain networks, support systems, and ensure cybersecurity."
+  },
+  {
+    "id": 466,
+    "title": "Financial Controller",
+    "company": "Nepal Financial Management",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage financial controls and reporting.",
+    "responsibilities": "Oversee accounting, prepare financial statements, and manage audits."
+  },
+  {
+    "id": 467,
+    "title": "Drainage Engineer",
+    "company": "Nepal Drainage Systems",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design drainage and flood control systems.",
+    "responsibilities": "Conduct studies, design systems, and oversee construction."
+  },
+  {
+    "id": 468,
+    "title": "Business Development Analyst",
+    "company": "Nepal Growth Partners",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Analyze business opportunities and support growth strategies.",
+    "responsibilities": "Conduct research, develop plans, and support initiatives."
+  },
+  {
+    "id": 469,
+    "title": "BBA Exchange Coordinator",
+    "company": "Nepal Education Exchange",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Coordinate student exchange programs.",
+    "responsibilities": "Manage applications, coordinate with partners, and support students."
+  },
+  {
+    "id": 470,
+    "title": "MBA Career Coach",
+    "company": "Nepal Career Coaching",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Coach MBA students in career planning and job search.",
+    "responsibilities": "Conduct assessments, provide guidance, and support job placement."
+  },
+  {
+    "id": 471,
+    "title": "Guest House Manager",
+    "company": "Nepal Guest Houses",
+    "location": "Pokhara, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage guest house operations.",
+    "responsibilities": "Oversee reservations, manage staff, and ensure guest satisfaction."
+  },
+  {
+    "id": 472,
+    "title": "Mobile Banking Specialist",
+    "company": "Nepal Mobile Banking",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Develop and manage mobile banking services.",
+    "responsibilities": "Design apps, improve user experience, and ensure security."
+  },
+  {
+    "id": 473,
+    "title": "Structural Inspector",
+    "company": "Nepal Structural Inspection",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Inspect structures for safety and compliance.",
+    "responsibilities": "Conduct inspections, prepare reports, and enforce standards."
+  },
+  {
+    "id": 474,
+    "title": "Business Marketing Specialist",
+    "company": "Nepal Marketing Pros",
+    "location": "Lalitpur, Nepal",
+    "domain": "Business",
+    "description": "Develop and execute marketing strategies.",
+    "responsibilities": "Manage campaigns, analyze data, and support brand development."
+  },
+  {
+    "id": 475,
+    "title": "Hotel Procurement Officer",
+    "company": "Nepal Hotel Supplies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage procurement for hotel operations.",
+    "responsibilities": "Source suppliers, negotiate contracts, and ensure quality."
+  },
+  {
+    "id": 476,
+    "title": "Foreign Exchange Officer",
+    "company": "Nepal Forex Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage foreign exchange transactions and services.",
+    "responsibilities": "Process transactions, manage rates, and ensure compliance."
+  },
+  {
+    "id": 477,
+    "title": "Materials Testing Technician",
+    "company": "Nepal Testing Labs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Test construction materials for quality.",
+    "responsibilities": "Conduct tests, analyze results, and prepare reports."
+  },
+  {
+    "id": 478,
+    "title": "Sales Operations Manager",
+    "company": "Nepal Sales Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage sales operations and improve efficiency.",
+    "responsibilities": "Optimize processes, manage CRM, and support teams."
+  },
+  {
+    "id": 479,
+    "title": "BBA Program Evaluator",
+    "company": "Nepal Education Evaluation",
+    "location": "Kathmandu, Nepal",
+    "domain": "BBA",
+    "description": "Evaluate BBA programs and suggest improvements.",
+    "responsibilities": "Conduct assessments, analyze data, and recommend changes."
+  },
+  {
+    "id": 480,
+    "title": "MBA Guest Lecturer",
+    "company": "Nepal Business University",
+    "location": "Kathmandu, Nepal",
+    "domain": "MBA",
+    "description": "Deliver guest lectures on business topics.",
+    "responsibilities": "Prepare lectures, engage students, and share industry insights."
+  },
+  {
+    "id": 481,
+    "title": "Conference Planner",
+    "company": "Nepal Conference Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Plan and execute conferences and large events.",
+    "responsibilities": "Manage logistics, coordinate speakers, and ensure event success."
+  },
+  {
+    "id": 482,
+    "title": "Risk Assessment Analyst",
+    "company": "Nepal Risk Analytics",
+    "location": "Lalitpur, Nepal",
+    "domain": "Banking",
+    "description": "Conduct risk assessments for banking products.",
+    "responsibilities": "Analyze data, prepare reports, and recommend risk controls."
+  },
+  {
+    "id": 483,
+    "title": "Construction Document Controller",
+    "company": "Nepal Project Docs",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Manage construction project documentation.",
+    "responsibilities": "Organize documents, control versions, and ensure accuracy."
+  },
+  {
+    "id": 484,
+    "title": "Customer Retention Specialist",
+    "company": "Nepal Retention Strategies",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Develop strategies to retain business customers.",
+    "responsibilities": "Analyze feedback, implement programs, and monitor retention."
+  },
+  {
+    "id": 485,
+    "title": "Cruise Ship Manager",
+    "company": "Nepal Waterways",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Manage cruise ship operations and guest services.",
+    "responsibilities": "Oversee crew, manage logistics, and ensure guest satisfaction."
+  },
+  {
+    "id": 486,
+    "title": "Cash Management Specialist",
+    "company": "Nepal Cash Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage cash operations for banks.",
+    "responsibilities": "Monitor cash flows, manage liquidity, and ensure security."
+  },
+  {
+    "id": 487,
+    "title": "Seismic Engineer",
+    "company": "Nepal Seismic Design",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design structures resistant to seismic activity.",
+    "responsibilities": "Conduct seismic assessments, design solutions, and ensure compliance."
+  },
+  {
+    "id": 488,
+    "title": "Performance Management Officer",
+    "company": "Nepal Performance Metrics",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage performance management systems.",
+    "responsibilities": "Develop KPIs, conduct reviews, and drive improvements."
+  },
+  {
+    "id": 489,
+    "title": "Tourism Development Officer",
+    "company": "Nepal Tourism Board",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Promote tourism and develop tourism products.",
+    "responsibilities": "Develop campaigns, coordinate with stakeholders, and support businesses."
+  },
+  {
+    "id": 490,
+    "title": "Derivatives Trader",
+    "company": "Nepal Derivatives Exchange",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Trade derivatives and manage risk.",
+    "responsibilities": "Analyze markets, execute trades, and manage portfolios."
+  },
+  {
+    "id": 491,
+    "title": "Landscape Architect",
+    "company": "Nepal Green Spaces",
+    "location": "Lalitpur, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design landscapes for construction projects.",
+    "responsibilities": "Develop plans, coordinate with engineers, and oversee installation."
+  },
+  {
+    "id": 492,
+    "title": "Strategic Sourcing Manager",
+    "company": "Nepal Sourcing Group",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Manage strategic sourcing and procurement.",
+    "responsibilities": "Develop sourcing strategies, negotiate contracts, and manage suppliers."
+  },
+  {
+    "id": 493,
+    "title": "Wedding Planner",
+    "company": "Nepal Wedding Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Plan and coordinate weddings and events.",
+    "responsibilities": "Manage vendors, coordinate logistics, and ensure client satisfaction."
+  },
+  {
+    "id": 494,
+    "title": "Financial Planner",
+    "company": "Nepal Financial Planning",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Provide financial planning services to clients.",
+    "responsibilities": "Assess financial needs, develop plans, and provide advice."
+  },
+  {
+    "id": 495,
+    "title": "Fire Safety Engineer",
+    "company": "Nepal Fire Safety",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Design fire safety systems for buildings.",
+    "responsibilities": "Conduct assessments, design systems, and ensure compliance."
+  },
+  {
+    "id": 496,
+    "title": "Change Management Consultant",
+    "company": "Nepal Change Solutions",
+    "location": "Kathmandu, Nepal",
+    "domain": "Business",
+    "description": "Guide organizations through change management.",
+    "responsibilities": "Assess needs, develop plans, and support implementation."
+  },
+  {
+    "id": 497,
+    "title": "Transportation Planner",
+    "company": "Nepal Transit Authority",
+    "location": "Kathmandu, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Plan transportation systems and infrastructure.",
+    "responsibilities": "Conduct studies, design transit lines, and recommend policies."
+  },
+  {
+    "id": 498,
+    "title": "Bank Guarantee Specialist",
+    "company": "Nepal Guarantee Services",
+    "location": "Kathmandu, Nepal",
+    "domain": "Banking",
+    "description": "Manage bank guarantee products and services.",
+    "responsibilities": "Process guarantees, manage risks, and ensure compliance."
+  },
+  {
+    "id": 499,
+    "title": "Culinary Instructor",
+    "company": "Nepal Culinary Institute",
+    "location": "Kathmandu, Nepal",
+    "domain": "Hospitality",
+    "description": "Teach culinary arts to hospitality students.",
+    "responsibilities": "Deliver classes, develop curricula, and mentor students."
+  },
+  {
+    "id": 500,
+    "title": "Construction Site Engineer",
+    "company": "Nepal Site Services",
+    "location": "Pokhara, Nepal",
+    "domain": "Civil Engineering",
+    "description": "Manage construction site operations and engineering.",
+    "responsibilities": "Oversee daily activities, ensure quality, and resolve issues."
+  }
+]

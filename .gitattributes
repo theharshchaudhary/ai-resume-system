@@ -1,0 +1,3 @@
+# Keep launcher line endings right in GitHub's Download ZIP on every OS.
+*.bat text eol=crlf
+*.sh  text eol=lf

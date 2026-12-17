@@ -1,0 +1,9 @@
+*.log
+/backend/logs
+
+# Word lock/temp files
+~$*
+*.tmp
+
+# Raw resume text dumps (contain real contacts' PII - never commit)
+backend/scripts/raw_text_dump.txt
