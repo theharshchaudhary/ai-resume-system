@@ -15,7 +15,7 @@ Built as a Major Project for the Bachelor of Software Engineering at Nepal Colle
 ![Ollama](https://img.shields.io/badge/Ollama-LLaMA%203.2-000000?logo=ollama&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF6F00)
 ![SQLite](https://img.shields.io/badge/SQLite-default%20·%20MySQL%20optional-003B57?logo=sqlite&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-66%20backend%20%C2%B7%2014%20frontend-brightgreen)
+![Tests](https://img.shields.io/badge/tests-69%20backend%20%C2%B7%2014%20frontend-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </div>
@@ -262,7 +262,7 @@ curl -X POST http://127.0.0.1:8000/api/v1/resume/upload \
 cd backend
 pytest tests/ -v      # needs requirements-dev.txt
 ```
-**66 tests**, run against an isolated SQLite database (see `tests/conftest.py`) — no MariaDB connection required. Covers registration/login flows, cross-user authorization (IDOR) checks, refresh-token rotation and revocation, brute-force lockout, resume endpoints, PDF/OCR/Word text extraction, ATS matching, recruiter ranking, the resume rewrite and cover letter fallbacks, Word file output, and agent unit tests. Tests never call an AI model.
+**69 tests**, run against an isolated SQLite database (see `tests/conftest.py`) — no MariaDB connection required. Covers registration/login flows, cross-user authorization (IDOR) checks, refresh-token rotation and revocation, brute-force lockout, resume endpoints, PDF/OCR/Word text extraction, ATS matching, recruiter ranking, the resume rewrite and cover letter fallbacks, Word file output, and agent unit tests. Tests never call an AI model.
 
 ### Frontend
 ```bash
