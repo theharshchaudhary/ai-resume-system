@@ -2,7 +2,7 @@
 
 # AI Multi-Agent Resume Analysis & Job Recommendation System
 
-**A privacy-first, four-agent AI platform that parses, scores, critiques, and matches resumes to jobs — running entirely on your own computer with a local LLM (or, optionally, a cloud API of your choice).**
+**A privacy-first, four-agent AI platform that parses, scores, critiques, rewrites and matches resumes to jobs, writes cover letters and ranks CVs for recruiters — running entirely on your own computer with a local LLM (or, optionally, a cloud API of your choice).**
 
 **Windows: download, double-click `START.bat`, follow the setup page.** [How to install ↓](#️-installation)
 
@@ -15,7 +15,7 @@ Built as a Major Project for the Bachelor of Software Engineering at Nepal Colle
 ![Ollama](https://img.shields.io/badge/Ollama-LLaMA%203.2-000000?logo=ollama&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF6F00)
 ![SQLite](https://img.shields.io/badge/SQLite-default%20·%20MySQL%20optional-003B57?logo=sqlite&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-50%20backend%20%C2%B7%2012%20frontend-brightgreen)
+![Tests](https://img.shields.io/badge/tests-66%20backend%20%C2%B7%2014%20frontend-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </div>
@@ -47,7 +47,7 @@ Every year, over **500,000 young Nepalis** enter a job market with almost no str
 
 What candidates are left with is **silence** — no structured feedback, no sense of where they fell short, no guidance on what to fix.
 
-This project is a remedy: a four-agent AI pipeline — **Parser → Profiler → Critique → Recommendation** — that turns a raw PDF resume into structured data, a behavioral trait profile, a prioritized improvement plan against a real job description, and explainable job matches, entirely on **locally-hosted infrastructure** (LLaMA 3.2 via Ollama) so it works regardless of connectivity or cloud access — a deliberate design response to the same infrastructure gap the problem statement describes.
+This project is a remedy: a four-agent AI pipeline — **Parser → Profiler → Critique → Recommendation** — that turns a raw resume (PDF, scanned PDF or Word) into structured data, a behavioral trait profile, a prioritized improvement plan against a real job description, and explainable job matches, entirely on **locally-hosted infrastructure** (LLaMA 3.2 via Ollama) so it works regardless of connectivity or cloud access — a deliberate design response to the same infrastructure gap the problem statement describes.
 
 ---
 
@@ -59,7 +59,12 @@ This project is a remedy: a four-agent AI pipeline — **Parser → Profiler →
 - **Works when the AI is offline** — every agent has a rule-based fallback, so analysis still completes (with simpler wording) if the model is unavailable
 - **Deterministic behavioral scoring** — Leadership, Problem Solving, Communication, Adaptability, and Technical Depth scored via a custom weighted algorithm over linguistic signals (action verbs, quantified outcomes, sentence complexity) — not an LLM guess, and scored from stable rule-extracted text so the same resume scores identically on every run
 - **Rule-based parsing** — section detection plus a word-boundary-matched controlled skill vocabulary extract skills, tools, institutions, degrees, and job titles (a spaCy NER trainer is included in `backend/app/ner/` for future use)
-- **JD gap analysis** — critiques a resume against any job description and prioritizes missing requirements as High/Medium/Low by lexical-overlap proximity
+- **ATS match %** — paste a job description and get a score plus a checklist of every requirement: found, partly there, or missing (nice-to-have items count half). Rule-based, so the same resume and job always give the same score; gaps are prioritized High/Medium/Low from the same checklist
+- **Fix my resume** — rewrites experience and project bullets and writes a summary (tailored to a job post if you paste one), shows before/after side by side, lets you edit everything, and downloads a clean one-column **Word (.docx)** resume. Without AI it still applies rule-based fixes (strong opening verbs, tips to add numbers)
+- **Cover letter generator** — company, job title and tone (professional / friendly / confident); built only from facts in the resume and told which requirements the candidate lacks so it never claims them. Copy it or download it as .docx; a template letter is used when no AI is set up
+- **Recruiter mode** — paste one job description, drop up to 20 CVs, get them ranked by match % with found/missing requirements per candidate and a CSV export. CVs are parsed from temp files and never stored
+- **PDF, scanned PDF and Word uploads** — text PDFs are read directly, scanned/photo PDFs go through bundled OCR (RapidOCR, no extra install), and `.docx` files are read in reading order including tables and links
+- **Search real openings** — every job match links to the same search on Merojob, JobsNepal, Kumarijob and LinkedIn (Nepal)
 - **Explainable job recommendations** — TF-IDF cosine similarity (α=0.70) blended with behavioral fit (β=0.30) against a curated job corpus, with each match citing the actual overlapping skills driving its compatibility score — and an honest "no real match" fallback instead of a fabricated explanation
 - **AI interview-prep and resume-comparison tools** — generates candidate-specific interview questions and diffs two of a user's own analysed resumes
 - **Guest mode** — analyze a resume with no signup required, including a guest chat endpoint
@@ -105,7 +110,7 @@ Each agent receives the validated output of its predecessor and is also a plain 
 | Auth | `python-jose` (JWT), `passlib` + `bcrypt` |
 | Rate limiting | `slowapi` (per-route limits for auth, guest, upload, and agent-invoking endpoints) |
 | AI / ML | Ollama (LLaMA 3.2), CrewAI, scikit-learn; optional cloud APIs via `openai` / `anthropic` SDKs |
-| Document parsing | `pdfplumber`, `python-docx` |
+| Document parsing | `pdfplumber`, `python-docx`, `rapidocr` + `pypdfium2` (OCR for scanned PDFs) |
 | Testing | `pytest`, `pytest-asyncio`, `locust` (load testing) |
 
 ### Frontend
@@ -201,10 +206,15 @@ cd frontend && npm run dev                       # page on :5173
 | POST | `/api/v1/auth/refresh` | Rotate a refresh token for a new pair |
 | POST | `/api/v1/auth/logout` | Revoke a refresh token |
 | GET/PUT | `/api/v1/auth/profile` | Get / update the current user's profile |
-| POST | `/api/v1/resume/upload` | Upload a PDF resume for full analysis |
+| POST | `/api/v1/resume/upload` | Upload a resume (PDF, scanned PDF or .docx) for full analysis |
 | GET | `/api/v1/resume/my-resumes` | Paginated resume/analysis history |
 | GET | `/api/v1/resume/results/{result_id}` | Fetch a previously analysed result |
-| POST | `/api/v1/resume/critique` | Critique a resume against a job description |
+| POST | `/api/v1/resume/critique` | ATS match % and gap analysis against a job description |
+| POST | `/api/v1/resume/improve` | Rewritten bullets and summary (before/after) |
+| POST | `/api/v1/resume/improve/docx` | Download the (edited) resume as a Word file |
+| POST | `/api/v1/resume/cover-letter` | Write a cover letter for a job |
+| POST | `/api/v1/resume/cover-letter/docx` | Download a cover letter as a Word file |
+| POST | `/api/v1/recruiter/rank` | Rank up to 20 CVs against one job description (nothing stored) |
 | POST | `/api/v1/resume/recommend` | Get explainable job recommendations |
 | POST | `/api/v1/resume/interview-prep` | Generate AI interview questions for an analysed resume |
 | GET | `/api/v1/resume/compare` | Compare two of the user's own analysed resumes |
@@ -238,12 +248,12 @@ curl -X POST http://127.0.0.1:8000/api/v1/resume/upload \
 cd backend
 pytest tests/ -v      # needs requirements-dev.txt
 ```
-**50 tests**, run against an isolated SQLite database (see `tests/conftest.py`) — no MariaDB connection required. Covers registration/login flows, cross-user authorization (IDOR) checks, refresh-token rotation and revocation, brute-force lockout, resume endpoints, and agent unit tests.
+**66 tests**, run against an isolated SQLite database (see `tests/conftest.py`) — no MariaDB connection required. Covers registration/login flows, cross-user authorization (IDOR) checks, refresh-token rotation and revocation, brute-force lockout, resume endpoints, PDF/OCR/Word text extraction, ATS matching, recruiter ranking, the resume rewrite and cover letter fallbacks, Word file output, and agent unit tests. Tests never call an AI model.
 
 ### Frontend
 ```bash
 cd frontend
-npm run test        # Vitest unit tests (12 tests)
+npm run test        # Vitest unit tests (14 tests)
 npm run typecheck   # tsc --noEmit
 npm run lint        # ESLint
 npm run build       # production build sanity check
@@ -381,8 +391,9 @@ Documented deliberately, not discovered by a reviewer — the [Evaluation & Resu
 - **Resume parsing does not generalize past clean, single-column, software-engineer-style resumes.** F1 = 0.508 against a > 0.85 target. Real hand-collected resumes across 8 domains scored measurably lower (F1 = 0.498) than clean synthetic ones (F1 = 0.532) — the rule-based section- and experience-entry detection is the bottleneck, not skill-vocabulary coverage.
 - **Trait scoring (Cohen's Kappa = 0.123 against a > 0.70 target) is upstream-bottlenecked by parsing, not the scoring lexicon.** The Profiler Agent only sees the experience text the Parser Agent successfully extracted — when extraction misses a candidate's leadership/achievement language, no amount of lexicon tuning recovers it. See the Trait Scoring section above for a concrete example.
 - **Job recommendation compatibility % blends two signals unevenly at the extremes.** `compute_job_matches` combines TF-IDF similarity (70%) with overall resume quality (30%) by design — a resume with a high composite score but zero keyword overlap can still show a non-trivial compatibility percentage, since the quality term doesn't gate on relevance.
-- **No OCR — text-layer PDFs only.** Scanned or image-based resumes are out of scope for the current parser.
-- **The job corpus is static**, not live-integrated with real job portals (e.g. Merojob).
+- **OCR is slower and reads only the first 5 pages.** A scanned PDF takes about 3 seconds per page; old `.doc` files are not supported (save as `.docx` or PDF).
+- **AI rewrites and cover letters must be checked.** Prompts forbid invented facts and the cover letter is told what the candidate lacks, but small local models still sometimes reword a fact wrongly; the UI says so next to every result.
+- **The job corpus is static.** Each match links to a live search on Merojob, JobsNepal, Kumarijob and LinkedIn, but the matches themselves come from the curated corpus, not live listings.
 - **Chat context is device-local, not server-persisted.** Conversation history for the floating assistant is scoped per-resume in `localStorage`, not a database table — a deliberate scope decision, not a bug.
 - **Trait-band ground truth (used for the Kappa measurement) has not yet had independent inter-rater validation** — it reflects one structured, rubric-based coding pass.
 
@@ -393,8 +404,8 @@ Documented deliberately, not discovered by a reviewer — the [Evaluation & Resu
 Directions identified directly by the evaluation in this report, in priority order:
 
 1. **Robustify experience-entry and section-boundary detection** — title-first vs. company-first ordering, keyword-less job titles, dense single-line multi-role entries, non-standard section headers. Identified as the single highest-leverage fix: it's the upstream root cause limiting *both* parsing F1 and trait-scoring Kappa, ahead of further lexicon tuning.
-2. **OCR support** for scanned and image-based PDF resumes.
-3. **Live job-portal integration** (e.g. Merojob) to replace the static curated corpus.
+2. **Live job-portal data** (e.g. Merojob) to replace the static curated corpus (today the app links out to search pages).
+3. **Template choice for the Word resume** (two-column, compact) and PDF export.
 4. **System Usability Scale (SUS) study** with a 15–20 participant student cohort.
 5. **Independent inter-rater validation** of the 57-resume trait-band ground truth, plus continued collection of real (non-synthetic) resumes in currently-thin domains (civil engineering, development sector, banking).
 6. **Formal hardware-tier benchmarking** (entry-level / mid-range / high-spec) to establish minimum viable deployment requirements.
