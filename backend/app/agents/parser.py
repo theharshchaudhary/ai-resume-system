@@ -237,7 +237,7 @@ def normalize_github(raw: str) -> str:
     return ""
 
 def extract_contact_info(text: str) -> dict:
-    emails = re.findall(r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b', text)
+    emails = re.findall(r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b', text)
     email = emails[0] if emails else ""
 
     phones = re.findall(r'(?:\+977[-\s]?)?(?:9[678]\d{8}|\d{10}|\d{3}[-\s]\d{3}[-\s]\d{4})', text)
@@ -1054,7 +1054,9 @@ def apply_descriptions(projects: list, experiences: list, descriptions: dict) ->
 
 # ─── Main Agent Runner ────────────────────────────────────────────────────────
 
-def run_parser_agent(file_path: str) -> dict:
+def run_parser_agent(file_path: str, use_llm: bool = True) -> dict:
+    """Rule-based parse; use_llm=False skips the AI-polished descriptions
+    (recruiter mode ranks many CVs and needs speed, not prose)."""
     log_agent("Parser", f"Processing: {file_path}")
 
     text = extract_text(file_path)
@@ -1089,8 +1091,8 @@ def run_parser_agent(file_path: str) -> dict:
     leadership_text = sections.get("leadership", "").strip()
     log_agent("Parser", f"Leadership/extracurricular text: {len(leadership_text)} chars")
 
-    descriptions = generate_descriptions_with_llm(projects, experiences, text)
-    log_agent("Parser", "LLM description generation complete")
+    descriptions = generate_descriptions_with_llm(projects, experiences, text) if use_llm else {}
+    log_agent("Parser", "LLM description generation complete" if use_llm else "Descriptions skipped (fast mode)")
 
     projects, experiences = apply_descriptions(projects, experiences, descriptions)
 

@@ -9,6 +9,7 @@ import { GuestPage } from '@/pages/GuestPage';
 import { ResultsPage } from '@/pages/ResultsPage';
 import { DashboardLayout } from '@/components/layout/DashboardLayout';
 import { UploadPage } from '@/pages/dashboard/UploadPage';
+import { RecruiterPage } from '@/pages/dashboard/RecruiterPage';
 import { MyResumesPage } from '@/pages/dashboard/MyResumesPage';
 import { ProfilePage } from '@/pages/dashboard/ProfilePage';
 import { ChatWidget } from '@/components/chat/ChatWidget';
@@ -60,6 +61,7 @@ function RoutedContent() {
       <>
         <DashboardLayout section={route.section}>
           {route.section === 'upload' && <UploadPage />}
+          {route.section === 'recruiter' && <RecruiterPage />}
           {route.section === 'resumes' && <MyResumesPage />}
           {route.section === 'profile' && <ProfilePage />}
         </DashboardLayout>

@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { FileText, Upload, User as UserIcon, LogOut, Menu, X } from 'lucide-react';
+import { FileText, Upload, Users, User as UserIcon, LogOut, Menu, X } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useRouter, type Route } from '@/context/RouterContext';
 import { useToast } from '@/context/ToastContext';
@@ -7,12 +7,13 @@ import { resolveAssetUrl } from '@/lib/api';
 import { Logo } from '@/components/ui/Logo';
 
 interface DashboardLayoutProps {
-  section: 'upload' | 'resumes' | 'profile';
+  section: 'upload' | 'recruiter' | 'resumes' | 'profile';
   children: ReactNode;
 }
 
-const NAV_ITEMS: { key: 'upload' | 'resumes' | 'profile'; label: string; icon: typeof Upload; route: Route }[] = [
+const NAV_ITEMS: { key: 'upload' | 'recruiter' | 'resumes' | 'profile'; label: string; icon: typeof Upload; route: Route }[] = [
   { key: 'upload', label: 'Upload New Resume', icon: Upload, route: { name: 'dashboard', section: 'upload' } },
+  { key: 'recruiter', label: 'Rank CVs (Recruiter)', icon: Users, route: { name: 'dashboard', section: 'recruiter' } },
   { key: 'resumes', label: 'My Resumes', icon: FileText, route: { name: 'dashboard', section: 'resumes' } },
   { key: 'profile', label: 'Profile', icon: UserIcon, route: { name: 'dashboard', section: 'profile' } },
 ];

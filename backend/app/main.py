@@ -10,6 +10,7 @@ from app.routes.guest import router as guest_router
 from app.routes.chatbot import router as chatbot_router
 from app.routes.setup import router as setup_router
 from app.routes.site import router as site_router
+from app.routes.recruiter import router as recruiter_router
 from app.middleware.rate_limit import limiter, rate_limit_exceeded_handler
 from app.utils.logger import log_info, log_error
 from app.constants import APP_NAME, APP_VERSION, API_V1_PREFIX
@@ -77,6 +78,7 @@ app.include_router(guest_router, prefix=API_V1_PREFIX)
 app.include_router(chatbot_router, prefix=API_V1_PREFIX)
 app.include_router(setup_router, prefix=API_V1_PREFIX)
 app.include_router(site_router, prefix=API_V1_PREFIX)
+app.include_router(recruiter_router, prefix=API_V1_PREFIX)
 
 @app.on_event("startup")
 async def startup_event():

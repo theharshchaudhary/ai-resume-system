@@ -3,7 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 export type Route =
   | { name: 'home' }
   | { name: 'landing' }
-  | { name: 'dashboard'; section: 'upload' | 'resumes' | 'profile' }
+  | { name: 'dashboard'; section: 'upload' | 'recruiter' | 'resumes' | 'profile' }
   | { name: 'results'; source: 'history' | 'upload' | 'guest' }
   | { name: 'guest' }
   | { name: 'setup' };
@@ -21,8 +21,8 @@ function parseHash(): Route {
   if (hash === '/setup') return { name: 'setup' };
   if (hash === '/login') return { name: 'landing' };
   if (hash.startsWith('/dashboard')) {
-    const section = (hash.split('/')[2] || 'upload') as 'upload' | 'resumes' | 'profile';
-    return { name: 'dashboard', section: ['upload', 'resumes', 'profile'].includes(section) ? section : 'upload' };
+    const section = (hash.split('/')[2] || 'upload') as 'upload' | 'recruiter' | 'resumes' | 'profile';
+    return { name: 'dashboard', section: ['upload', 'recruiter', 'resumes', 'profile'].includes(section) ? section : 'upload' };
   }
   if (hash === '/results' || hash.startsWith('/results')) {
     const source = (hash.split('/')[2] || 'upload') as 'history' | 'upload' | 'guest';

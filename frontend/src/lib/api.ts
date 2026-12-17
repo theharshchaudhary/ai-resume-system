@@ -305,6 +305,16 @@ export const api = {
       isFormData: true,
     });
   },
+  rankCvs(jobDescription: string, files: File[]) {
+    const form = new FormData();
+    form.append('job_description', jobDescription);
+    files.forEach((f) => form.append('files', f));
+    return request<import('../types').RankResult>('/recruiter/rank', {
+      method: 'POST',
+      body: form,
+      isFormData: true,
+    });
+  },
   myResumes(page = 1, pageSize = 10) {
     return request<{ 
       items: import('../types').ResumeListItem[];

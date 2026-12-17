@@ -194,3 +194,27 @@ export const TRAIT_KEYS: { key: keyof Pick<Scores, 'leadership' | 'problem_solvi
   { key: 'adaptability', label: 'Adaptability' },
   { key: 'technical_depth', label: 'Technical Depth' },
 ];
+
+/** Recruiter mode: one row per CV, best match first. */
+export interface RankedCandidate {
+  rank: number;
+  file: string;
+  name: string;
+  email: string;
+  phone: string;
+  score: number;
+  verdict: string;
+  found: number;
+  total: number;
+  matched: string[];
+  partial: string[];
+  missing: string[];
+  skills: string[];
+  experience_count: number;
+}
+
+export interface RankResult {
+  requirements: { text: string; optional: boolean }[];
+  candidates: RankedCandidate[];
+  failed: { file: string; error: string }[];
+}
