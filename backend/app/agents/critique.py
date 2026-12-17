@@ -1,8 +1,6 @@
 import json
 import re
 import time
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
 from app.llm import LLMUnavailable, chat as llm_chat
 from app.utils.logger import log_agent, log_error
 from app.constants import LLM_MAX_RETRIES, LLM_RETRY_DELAY, OLLAMA_MODEL, OLLAMA_BASE_URL
@@ -53,46 +51,7 @@ Return only JSON array:
         # Fallback — split JD by comma/newline
         return [r.strip() for r in re.split(r'[,;\n]', job_description) if r.strip()]
 
-# ─── Cosine Similarity ────────────────────────────────────────────────────────
-
-def compute_similarity(requirement: str, candidate_text: str) -> float:
-    """Check if requirement keywords exist in candidate text."""
-    req_words = set(re.findall(r'[a-zA-Z0-9\+#\.]+', requirement.lower()))
-    candidate_lower = candidate_text.lower()
-    if not req_words:
-        return 0.0
-    matches = sum(1 for word in req_words if word in candidate_lower)
-    return round(matches / len(req_words), 4)
-
-# ─── Gap Analysis ─────────────────────────────────────────────────────────────
-
-def analyze_gaps(jd_requirements: list, parsed_data: dict) -> dict:
-    candidate_skills = " ".join(parsed_data.get("skills", []))
-    candidate_experience = " ".join([
-        exp.get("description", "") + " " + exp.get("title", "")
-        for exp in parsed_data.get("experience", [])
-    ])
-    candidate_projects = " ".join([
-        proj.get("description", "") + " " + proj.get("name", "")
-        for proj in parsed_data.get("projects", [])
-    ])
-    candidate_text = f"{candidate_skills} {candidate_experience} {candidate_projects}"
-
-    gaps = {"high": [], "medium": [], "low": []}
-    for i, requirement in enumerate(jd_requirements):
-        sim = compute_similarity(requirement, candidate_text)
-        if sim >= 0.7:
-            # Already covered — not a gap, skip
-            continue
-        elif sim >= 0.3:
-            gaps["medium"].append({"requirement": requirement, "similarity": sim})
-        else:
-            # Top 5 missing requirements are high priority
-            if i < 5:
-                gaps["high"].append({"requirement": requirement, "similarity": sim})
-            else:
-                gaps["medium"].append({"requirement": requirement, "similarity": sim})
-    return gaps
+# Matching and gap priorities: see app/agents/ats.py and gaps_from_match below.
 
 # ─── Generate Suggestions ─────────────────────────────────────────────────────
 
@@ -178,14 +137,41 @@ Return only JSON array:
 
 # ─── Main Agent Runner ────────────────────────────────────────────────────────
 
+def gaps_from_match(match: dict) -> dict:
+    """Priorities from the ATS match, so the gap list and the score never disagree:
+    high = a required item that's missing, medium = a required item only partly
+    shown (or a missing nice-to-have), low = a nice-to-have only partly shown."""
+    gaps = {"high": [], "medium": [], "low": []}
+    for item in match["missing"]:
+        gaps["medium" if item["optional"] else "high"].append(item)
+    for item in match["partial"]:
+        gaps["low" if item["optional"] else "medium"].append(item)
+    for bucket in gaps.values():
+        for item in bucket:
+            item["similarity"] = item["coverage"]  # the field the frontend reads
+    return gaps
+
+
 def run_critique_agent(parsed_data: dict, job_description: str) -> dict:
-    log_agent("Critique", "Extracting JD requirements...")
-    jd_requirements = extract_jd_requirements(job_description)
-    log_agent("Critique", f"Found {len(jd_requirements)} requirements")
-    log_agent("Critique", "Analyzing gaps...")
-    gaps = analyze_gaps(jd_requirements, parsed_data)
-    log_agent("Critique", f"High: {len(gaps['high'])}, Medium: {len(gaps['medium'])}, Low: {len(gaps['low'])}")
+    from app.agents.ats import compute_match, extract_requirements
+
+    log_agent("Critique", "Reading the job description's requirements...")
+    requirements = extract_requirements(job_description)
+    if not requirements:
+        # No bullet list and no known skills in it: let the AI pick them out.
+        requirements = [{"text": r, "optional": False} for r in extract_jd_requirements(job_description)]
+    log_agent("Critique", f"Found {len(requirements)} requirements")
+
+    match = compute_match(requirements, parsed_data)
+    gaps = gaps_from_match(match)
+    log_agent("Critique", f"ATS match {match['score']}% - high {len(gaps['high'])}, medium {len(gaps['medium'])}, low {len(gaps['low'])}")
+
     log_agent("Critique", "Generating suggestions...")
     suggestions = generate_suggestions(gaps, job_description, parsed_data)
     log_agent("Critique", "Done!")
-    return {"jd_requirements": jd_requirements, "gaps": gaps, "suggestions": suggestions}
+    return {
+        "jd_requirements": [r["text"] for r in requirements],
+        "match": match,
+        "gaps": gaps,
+        "suggestions": suggestions,
+    }

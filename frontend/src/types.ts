@@ -84,11 +84,30 @@ export interface ResumeListItem {
 
 export interface CritiqueItem {
   requirement: string;
+  /** 0-1: share of the requirement found in the resume */
   similarity: number;
+  optional?: boolean;
+}
+
+export interface MatchItem {
+  requirement: string;
+  optional: boolean;
+  coverage: number;
+}
+
+/** ATS match: deterministic, same resume + same job description = same score. */
+export interface AtsMatch {
+  score: number;
+  verdict: string;
+  total: number;
+  matched: MatchItem[];
+  partial: MatchItem[];
+  missing: MatchItem[];
 }
 
 export interface Critique {
   jd_requirements: string[];
+  match?: AtsMatch;
   gaps: {
     high: CritiqueItem[];
     medium: CritiqueItem[];

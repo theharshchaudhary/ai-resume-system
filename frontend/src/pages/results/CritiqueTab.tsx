@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Search, AlertTriangle, AlertCircle, CheckCircle2, Lightbulb } from 'lucide-react';
+import { AtsMatchCard } from '@/components/results/AtsMatchCard';
 import { api, ApiError } from '@/lib/api';
 import { useToast } from '@/context/ToastContext';
 import { Card, CardBody } from '@/components/ui/Card';
@@ -25,6 +26,7 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
   const [loading, setLoading] = useState(true);
   const [analysing, setAnalysing] = useState(false);
   const [critique, setCritique] = useState<Critique | null>(null);
+  const [usedJd, setUsedJd] = useState(false);
   const { toast } = useToast();
   const initialLoad = useRef(false);
   const mountedRef = useRef(true);
@@ -39,7 +41,10 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
     else setAnalysing(true);
     try {
       const data = await api.critique(resultId, jobDescription);
-      if (mountedRef.current) setCritique(data);
+      if (mountedRef.current) {
+        setCritique(data);
+        setUsedJd(Boolean(jobDescription));
+      }
     } catch (err) {
       if (!mountedRef.current) return;
       const msg = err instanceof ApiError ? err.detail : 'Could not load critique. Make sure the backend is running.';
@@ -107,6 +112,10 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
           ))}
         </div>
       ) : critique ? (
+        <>
+        {critique.match && critique.match.total > 0 && (
+          <AtsMatchCard match={critique.match} againstOwnJd={usedJd} />
+        )}
         <div className="grid md:grid-cols-3 gap-4">
           {levels.map((level) => {
             const meta = LEVEL_META[level];
@@ -128,12 +137,13 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
                       <div key={i} className={`rounded-xl bg-white border ${meta.border} p-3 shadow-sm`}>
                         <div className="flex items-start justify-between gap-2 mb-1.5">
                           <p className="text-sm font-medium text-slate-900 leading-snug">{g.requirement}</p>
+                          {g.optional && <span className="shrink-0 text-[10px] uppercase tracking-wide text-slate-400">nice to have</span>}
                         </div>
                         <div className="flex items-center gap-2 mb-1">
                           <div className="flex-1 h-1.5 rounded-full bg-slate-100 overflow-hidden">
-                            <div className={`h-full rounded-full ${meta.text.replace('text', 'bg')}`} style={{ width: `${Math.round(g.similarity)}%` }} />
+                            <div className={`h-full rounded-full ${meta.text.replace('text', 'bg')}`} style={{ width: `${Math.round(g.similarity * 100)}%` }} />
                           </div>
-                          <span className={`text-xs font-semibold ${meta.text}`}>{Math.round(g.similarity)}%</span>
+                          <span className={`text-xs font-semibold ${meta.text}`}>{Math.round(g.similarity * 100)}% found</span>
                         </div>
                         {suggestions[i] && (
                           <div className="flex items-start gap-1.5 mt-2 pt-2 border-t border-slate-100">
@@ -149,6 +159,7 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
             );
           })}
         </div>
+        </>
       ) : (
         <Card className="p-12 text-center">
           <p className="text-slate-500 text-sm">No critique available. Try analysing again.</p>

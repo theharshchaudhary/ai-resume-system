@@ -1,6 +1,7 @@
 import { useCallback, useRef, useState, type DragEvent } from 'react';
 import { UploadCloud, FileText, X, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
+import { RESUME_ACCEPT, resumeFileProblem } from '@/lib/files';
 
 interface UploadZoneProps {
   onUpload: (file: File) => void;
@@ -10,11 +11,7 @@ interface UploadZoneProps {
   subtitle?: string;
 }
 
-const ACCEPTED = '.pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document';
-
-export function isResumeFile(name: string) {
-  return /\.(pdf|docx)$/i.test(name);
-}
+const ACCEPTED = RESUME_ACCEPT;
 
 export function UploadZone({ onUpload, loading = false, maxSizeMB = 5, title = 'Drop your resume here', subtitle = 'PDF or Word (.docx), up to 5MB. Scanned PDFs work too.' }: UploadZoneProps) {
   const [file, setFile] = useState<File | null>(null);
@@ -22,18 +19,7 @@ export function UploadZone({ onUpload, loading = false, maxSizeMB = 5, title = '
   const [error, setError] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const validate = (f: File): string | null => {
-    if (/\.doc$/i.test(f.name)) {
-      return 'Old .doc files aren\u2019t supported. In Word use File > Save As > .docx (or PDF).';
-    }
-    if (!isResumeFile(f.name)) {
-      return 'Upload a PDF or a Word (.docx) file.';
-    }
-    if (f.size > maxSizeMB * 1024 * 1024) {
-      return `File is too large. Maximum size is ${maxSizeMB}MB.`;
-    }
-    return null;
-  };
+  const validate = (f: File): string | null => resumeFileProblem(f, maxSizeMB);
 
   const pick = (f: File | null) => {
     if (!f) return;

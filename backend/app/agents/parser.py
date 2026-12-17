@@ -595,6 +595,13 @@ def extract_projects_rules(projects_text: str) -> list:
                     "technologies": [],
                     "_bullet_lines": []
                 }
+                continue
+
+        # Anything else under a project is its description: many PDFs draw
+        # list bullets as graphics, so the text has no "•" and these sentences
+        # (often longer than a title) were silently dropped.
+        if current_project is not None and not is_blacklisted and len(line.split()) >= 3:
+            current_project["_bullet_lines"].append(line)
 
     if current_project:
         projects.append(current_project)
