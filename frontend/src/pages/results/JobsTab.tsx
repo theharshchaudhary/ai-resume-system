@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { Building2, MapPin, Briefcase, Sparkles } from 'lucide-react';
+import { Building2, MapPin, Briefcase, Sparkles, ExternalLink } from 'lucide-react';
 import { api, ApiError } from '@/lib/api';
 import { useToast } from '@/context/ToastContext';
 import { Card, CardBody } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import { Skeleton, SkeletonText } from '@/components/ui/Skeleton';
 import { compatBand, SCORE_COLORS } from '@/lib/scores';
+import { JOB_SITES, searchTerm } from '@/lib/jobSites';
 import type { JobRecommendation, Recommend } from '@/types';
 
 interface JobsTabProps {
@@ -110,6 +111,20 @@ export function JobsTab({ resultId }: JobsTabProps) {
                       ))}
                     </div>
                   )}
+                  <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-2 text-xs">
+                    <span className="text-slate-500">Find real “{searchTerm(job.title)}” openings:</span>
+                    {JOB_SITES.map((site) => (
+                      <a
+                        key={site.name}
+                        href={site.url(searchTerm(job.title))}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 rounded-full border border-slate-200 px-2.5 py-1 font-medium text-sky-700 hover:border-sky-300 hover:bg-sky-50"
+                      >
+                        {site.name} <ExternalLink size={11} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
                 </div>
               </div>
             </CardBody>
