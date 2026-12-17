@@ -44,9 +44,9 @@ DEFAULTS = TeamSettings(
                   "(NCIT), affiliated with Pokhara University.",
     team=[
         Member(name="Harsh Chaudhary", role="AI Engineer & Backend Developer", photo="/team/harsh.jpg"),
-        Member(name="Kaushal Sah", role="Backend Developer", photo="/team/kaushal.jpg"),
-        Member(name="Pranil Poudel", role="Frontend Developer", photo="/team/pranil.jpg"),
-        Member(name="Khushnuda Ansari", role="Documentation & QA", photo="/team/khusnuda.jpeg"),
+        Member(name="Kaushal Sah", role="Backend Developer", photo=""),
+        Member(name="Pranil Poudel", role="Frontend Developer", photo=""),
+        Member(name="Khushnuda Ansari", role="Documentation & QA", photo=""),
     ],
 )
 

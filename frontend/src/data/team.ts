@@ -12,9 +12,9 @@ export const DEFAULT_SITE: SiteSettings = {
     'A final-year capstone team at Nepal College of Information Technology (NCIT), affiliated with Pokhara University.',
   team: [
     { name: 'Harsh Chaudhary', role: 'AI Engineer & Backend Developer', photo: '/team/harsh.jpg', url: '' },
-    { name: 'Kaushal Sah', role: 'Backend Developer', photo: '/team/kaushal.jpg', url: '' },
-    { name: 'Pranil Poudel', role: 'Frontend Developer', photo: '/team/pranil.jpg', url: '' },
-    { name: 'Khushnuda Ansari', role: 'Documentation & QA', photo: '/team/khusnuda.jpeg', url: '' },
+    { name: 'Kaushal Sah', role: 'Backend Developer', photo: '', url: '' },
+    { name: 'Pranil Poudel', role: 'Frontend Developer', photo: '', url: '' },
+    { name: 'Khushnuda Ansari', role: 'Documentation & QA', photo: '', url: '' },
   ],
 };
 

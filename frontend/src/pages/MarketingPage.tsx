@@ -2,6 +2,7 @@ import { useEffect, useRef, type ReactNode } from 'react';
 import {
   Sparkles, ArrowRight, Bot, ShieldCheck, BarChart3, Briefcase, GraduationCap,
   GitCompare, CheckCircle2,
+  Target, Wand2, Users,
 } from 'lucide-react';
 import { useRouter } from '@/context/RouterContext';
 import { Logo } from '@/components/ui/Logo';
@@ -56,7 +57,7 @@ function TiltCard({ children, className = '', maxTilt = 8 }: { children: ReactNo
   };
 
   return (
-    <div className="tilt-perspective">
+    <div className="tilt-perspective h-full">
       <div ref={ref} onMouseMove={handleMove} onMouseLeave={handleLeave} className={`tilt-card ${className}`}>
         {children}
       </div>
@@ -68,7 +69,10 @@ const FEATURES = [
   { icon: Bot, title: 'Multi-Agent AI Pipeline', desc: 'Parser, Profiler, Critique, and Recommendation agents each do one job well — no black-box monolith.' },
   { icon: ShieldCheck, title: '100% Local & Private', desc: 'Powered by Ollama + LLaMA 3.2 on your own machine. Your resume never touches an external API.' },
   { icon: BarChart3, title: 'Deterministic Trait Scoring', desc: 'Leadership, Problem Solving, Communication, Adaptability, and Technical Depth — scored consistently, not guessed.' },
-  { icon: Briefcase, title: 'Explainable Job Matching', desc: 'TF-IDF-backed recommendations that show exactly which skills drove each match.' },
+  { icon: Target, title: 'ATS Match Score', desc: 'Paste a job post and see your match % with a checklist of every requirement: found, partly there, or missing.' },
+  { icon: Wand2, title: 'Fix My Resume + Cover Letter', desc: 'Stronger bullets, a summary and a cover letter built only from your real experience. Download both as Word files.' },
+  { icon: Users, title: 'Recruiter Mode', desc: 'Drop up to 20 CVs against one job post and get them ranked, with a CSV export. Nothing is stored.' },
+  { icon: Briefcase, title: 'Explainable Job Matching', desc: 'Recommendations that show which skills drove each match, with one-click searches on Merojob, JobsNepal, Kumarijob and LinkedIn.' },
   { icon: GraduationCap, title: 'AI Interview Prep', desc: 'Technical and behavioral questions generated from your actual skills and projects.' },
   { icon: GitCompare, title: 'Version Comparison', desc: 'Track how your score and skills evolve across every resume revision.' },
 ];
@@ -138,8 +142,8 @@ export function MarketingPage() {
           </div>
 
           {/* 3D-ish hero mockup */}
-          <div className="relative hidden md:block h-[420px]">
-            <TiltCard className="absolute inset-0 rounded-3xl bg-white border border-slate-200 shadow-2xl p-6">
+          <div className="relative hidden md:block h-[300px] mt-6">
+            <TiltCard className="h-full rounded-3xl bg-white border border-slate-200 shadow-2xl p-6">
               <div className="flex items-center justify-between mb-5">
                 <div>
                   <p className="text-xs text-slate-400 uppercase tracking-wider">Composite Score</p>
@@ -187,7 +191,7 @@ export function MarketingPage() {
       <section id="features" className="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-24 scroll-mt-20">
         <Reveal className="text-center max-w-2xl mx-auto mb-12">
           <h2 className="text-3xl font-bold text-slate-900">Everything a resume review should be</h2>
-          <p className="mt-3 text-slate-500">Six agents. One pipeline. Zero external API calls.</p>
+          <p className="mt-3 text-slate-500">One pipeline, on your own computer. Your resume stays with you.</p>
         </Reveal>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {FEATURES.map((f, i) => {

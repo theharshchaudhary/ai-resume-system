@@ -6,6 +6,7 @@ import { useToast } from '@/context/ToastContext';
 import { Card, CardBody } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Textarea } from '@/components/ui/Input';
+import { rememberJd } from '@/lib/download';
 import { Skeleton, SkeletonText } from '@/components/ui/Skeleton';
 import type { Critique, CritiqueItem } from '@/types';
 
@@ -66,6 +67,7 @@ export function CritiqueTab({ resultId }: CritiqueTabProps) {
   }, [resultId]);
 
   const handleAnalyse = () => {
+    rememberJd(jd);
     fetchCritique(jd.trim(), false);
   };
 

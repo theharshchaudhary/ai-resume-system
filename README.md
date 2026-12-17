@@ -26,6 +26,7 @@ Built as a Major Project for the Bachelor of Software Engineering at Nepal Colle
 
 - [🎯 The Problem](#-the-problem)
 - [🚀 Features](#-features)
+- [📸 Screenshots](#-screenshots)
 - [🏗️ Architecture](#️-architecture)
 - [📦 Tech Stack](#-tech-stack)
 - [⚙️ Installation](#️-installation)
@@ -73,6 +74,19 @@ This project is a remedy: a four-agent AI pipeline — **Parser → Profiler →
 - **Full audit trail** — login, upload, analysis, and chat events persisted to the database
 - **AI career-coach chatbot** — grounded in the user's own scores and critique history
 - **Auto-generated API docs** — interactive Swagger UI and ReDoc via FastAPI's OpenAPI schema
+
+---
+
+## 📸 Screenshots
+
+All screenshots use the made-up sample files in [`samples/`](samples/).
+
+| | |
+|---|---|
+| ![Home page](docs/screenshots/home.png) **Home page** | ![Setup page](docs/screenshots/setup.png) **Setup page:** system check, local or cloud AI, your own team |
+| ![ATS match](docs/screenshots/ats.png) **ATS match %** with a checklist of every requirement | ![Fix my resume](docs/screenshots/fix-my-resume.png) **Fix My Resume:** before/after, editable, Word download |
+| ![Cover letter](docs/screenshots/cover-letter.png) **Cover letter** from the resume's own facts | ![Recruiter mode](docs/screenshots/recruiter.png) **Recruiter mode:** 20 CVs ranked against one job |
+| ![Resume summary](docs/screenshots/summary.png) **Parsed resume summary** | ![Job matches](docs/screenshots/job-matches.png) **Job matches** with Merojob, JobsNepal, Kumarijob and LinkedIn searches |
 
 ---
 

@@ -1,9 +1,5 @@
-Drop team photos here, named exactly:
+Default team photos live here. Only the original author's photo ships with
+the project; everyone else in the default team shows their initials.
 
-- harsh.jpg
-- kaushal.jpg
-- pranil.jpg
-- khushnuda.jpg
-
-Square images work best (they're cropped to a circle). Any member without a
-matching file just shows their initials instead — nothing breaks either way.
+To use your own team, open the setup page (Team step): you can upload photos
+there and they're saved on your computer, not in this folder.
