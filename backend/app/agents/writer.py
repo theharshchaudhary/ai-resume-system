@@ -221,9 +221,11 @@ def improve_resume(parsed: dict, jd: str = "") -> dict:
     items = []
     for e in entries:
         ai_after = (ai or {}).get("entries", {}).get(e["id"])
-        if ai_after and not _numbers(" ".join(ai_after)) <= _numbers(" ".join(e["bullets"])):
-            log_agent("Writer", f"AI changed a number in {e['id']}, keeping the original bullets")
-            ai_after = None
+        if ai_after:
+            # a rewritten bullet may not bring in a number the CV never had (e.g. a made-up "87%")
+            known = _numbers(" ".join(e["bullets"]))
+            ai_after = [b if _numbers(b) <= known or i >= len(e["bullets"]) else e["bullets"][i]
+                        for i, b in enumerate(ai_after)]
         # never more bullets than the CV had: extra ones are things the AI made up
         after = [polish_bullet(b) for b in ai_after[:len(e["bullets"]) or None]] if ai_after else [polish_bullet(b) for b in e["bullets"]]
         items.append({

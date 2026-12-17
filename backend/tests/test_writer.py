@@ -125,4 +125,4 @@ def test_ai_cannot_change_numbers(monkeypatch):
                         % (first["id"], __import__("json").dumps(changed)))
     item = writer.improve_resume(parsed)["items"][0]
     assert not any("87%" in b for b in item["after"])
-    assert len(item["after"]) == len(item["before"])
+    assert item["after"][0] == writer.polish_bullet(item["before"][0])  # that bullet falls back to the CV's own
